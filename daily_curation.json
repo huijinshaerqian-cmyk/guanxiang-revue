@@ -2,6 +2,61 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 02 期",
+      "date": "2026-11-30",
+      "editorNote": "本期《观象》聚焦于德国观念论的文本脉络与当代欧陆哲学的回响，同时深入日本动画的最前沿作画现场与大师访谈，在思辨与视听的张力中探寻影像的本质。",
+      "items": [
+        {
+          "tag": "德国观念论 · 经典文献",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "zhTitle": "德国属地哲学评论集（1668-1799）第三卷",
+          "origTitle": "New release: L. A. Macor (ed.), &#8220;Philosophical Reviews in German Territories (1668-1799) (Vol.III)&#8221; (Firenze University Press, 2026)",
+          "summary": "本书精选并结集了近代早期至18世纪末德国哲学腹地的珍贵文献与批判书评。它不仅全景式地展现了康德前批判时期及德国启蒙运动的复杂思想光谱，更为我们重新理解现代主体性确立前夜的哲学论争提供了不可替代的文本基石。",
+          "url": "https://www.hegelpd.it/new-release-l-a-macor-ed-philosophical-reviews-in-german-territories-1668-1799-volume-iii-firenze-university-press-2026/"
+        },
+        {
+          "tag": "费希特研究 · 时代诊断",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "zhTitle": "Workshop: &#8220;Was ist eine zeitgemäße Auseinandersetzung mit Fichtes „Grundzügen des gegenwärtigen Zeitalters“?&#8221; (Jena, 26-27 November)",
+          "origTitle": "Workshop: &#8220;Was ist eine zeitgemäße Auseinandersetzung mit Fichtes „Grundzügen des gegenwärtigen Zeitalters“?&#8221; (Jena, 26-27 November)",
+          "summary": "当我们在今天重新审视费希特的《当代时代的根本特征》时，意味着什么？本文深入探讨了费希特对自身时代的激进诊断，并试图在当代政治与文化危机的语境下，唤醒其关于绝对自由与道德唤召的哲学批判潜能。",
+          "url": "https://www.hegelpd.it/workshop-was-ist-eine-zeitgemase-auseinandersetzung-mit-fichtes-grundzugen-des-gegenwartigen-zeitalters-jena-26-27-november/"
+        },
+        {
+          "tag": "动画美学 · 剧场版批评",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "zhTitle": "Shingo Natsume&#8217;s Ghost And Madoka Magica: Walpurgisnacht Rising Shake Up The Status Quo For High-Profile Theatrical Anime",
+          "origTitle": "Shingo Natsume&#8217;s Ghost And Madoka Magica: Walpurgisnacht Rising Shake Up The Status Quo For High-Profile Theatrical Anime",
+          "summary": "夏目真悟的新作与《魔法少女小圆：魔女之夜回旋曲》正彻底打破当代商业动画剧场版的保守惯例。文章深度剖析了这些高瞩目作品如何拒绝沦为单纯的粉丝向敷衍改编，而是通过先锋的动画语言开辟出全新的叙事空间与美学可能。",
+          "url": "https://blog.sakugabooru.com/2026/10/31/ghost-madoka-walpurgisnacht-rising/"
+        },
+        {
+          "tag": "御宅文化 · 监督深度访谈",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "zhTitle": "Shiboyugi: Playing Death Games To Put Food On The Table And Souta Ueno&#8217;s Deranged World",
+          "origTitle": "Shiboyugi: Playing Death Games To Put Food On The Table And Souta Ueno&#8217;s Deranged World",
+          "summary": "作为当今商业动画界最激进的新星之一，上野壮大在其作品《死地游戏》中将法国印象主义与现代先锋电影的异质美学熔于一炉。本文剖析了其如何通过颠覆性的视听实验，精准映射出当代边缘少女在极端机制下的破碎心理与精神狂态。",
+          "url": "https://blog.sakugabooru.com/2026/04/10/shiboyugi-souta-ueno/"
+        },
+        {
+          "tag": "作画批评 · 影像本体",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "zhTitle": "Chainsaw Man: Reze Arc &#8211; The Movie Of The Moment",
+          "origTitle": "Chainsaw Man: Reze Arc &#8211; The Movie Of The Moment",
+          "summary": "备受瞩目的《电锯人 蕾塞篇》剧场版绝非仅仅是一场感官狂欢。文章犀利指出，该片将当前高端商业动画的制作方法论推向了荒诞极致的巅峰，堪称捕捉这个时代焦虑症候与影像制造逻辑的最佳切片。",
+          "url": "https://blog.sakugabooru.com/2026/01/06/chainsaw-man-reze-the-movie-of-the-moment/"
+        },
+        {
+          "tag": "大师访谈 · 动画哲学",
+          "source": "Full Frontal · 动画深度访谈",
+          "zhTitle": "Ideon is the Ego’s death &#8211; Yoshiyuki Tomino Interview [Niigata International Animation Film Festival 2024]",
+          "origTitle": "Ideon is the Ego’s death &#8211; Yoshiyuki Tomino Interview [Niigata International Animation Film Festival 2024]",
+          "summary": "在新潟国际动画电影节的深度对谈中，富野由悠季抛出了“《传说巨神伊迪安》即自我（Ego）的死亡”这一震撼论断。本文记录了这位巨匠对战争、虚无与人类终极宿命的冷峻洞察，直面现代动画叙事中罕有的哲学悲剧厚度。",
+          "url": "https://fullfrontal.moe/yoshiyuki-tomino/"
+        }
+      ]
+    },
+    {
       "issue": "第 01 期",
       "date": "2026-11-30",
       "editorNote": "本期深潜（已全部直达文章正文）：帕多瓦黑格尔研究中心 2025–2026 德国观念论前沿、NDPR 评皮平与海德格尔、东京独立刊 Sabukaru 评今敏与《攻壳机动队》、以及学术刊 Rhizomes 评拉马尔《动画机器》与东浩纪。",
