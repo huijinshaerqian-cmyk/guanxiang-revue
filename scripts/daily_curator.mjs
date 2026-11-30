@@ -103,6 +103,20 @@ function getBeijingDate() {
   return now.toISOString().slice(0, 10);
 }
 
+async function listAvailableModels() {
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(GEMINI_API_KEY)}`);
+    if (!res.ok) return [];
+    const data = await res.json();
+    return (data.models || [])
+      .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes("generateContent"))
+      .map((m) => m.name.replace(/^models\//, ""))
+      .filter((name) => /gemini/i.test(name) && !/embedding|vision|tts|image|audio|aqa/i.test(name));
+  } catch {
+    return [];
+  }
+}
+
 async function curateWithGemini(candidates, todayStr, issueLabel) {
   const numbered = candidates
     .map((c, idx) => `[${idx}] (${c.source}) ${c.title}\nURL: ${c.url}\nExcerpt: ${c.excerpt || "N/A"}`)
@@ -136,7 +150,6 @@ async function curateWithGemini(candidates, todayStr, issueLabel) {
 候选文章池：
 ${numbered}`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
   const bodyStr = JSON.stringify({
     contents: [{ role: "user", parts: [{ text: prompt }] }],
     generationConfig: {
@@ -145,29 +158,42 @@ ${numbered}`;
     }
   });
 
-  let data = null;
-  const maxAttempts = 5;
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: bodyStr
-    });
+  const discovered = await listAvailableModels();
+  const flashModels = discovered.filter((m) => /flash/i.test(m));
+  const proModels = discovered.filter((m) => /pro/i.test(m) && !/flash/i.test(m));
+  const modelQueue = [...new Set([GEMINI_MODEL, ...flashModels, ...proModels])].slice(0, 6);
+  console.log("Model fallback queue:", modelQueue.join(" -> "));
 
-    if (res.ok) {
-      data = await res.json();
+  let data = null;
+  let lastErr = "";
+  for (const model of modelQueue) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      console.log(`Calling ${model} (attempt ${attempt}/2)...`);
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: bodyStr
+      });
+      if (res.ok) {
+        data = await res.json();
+        console.log(`Succeeded with model: ${model}`);
+        break;
+      }
+      lastErr = `${model} (${res.status}): ${await res.text()}`;
+      if ((res.status === 429 || res.status === 503 || res.status === 500) && attempt < 2) {
+        console.log(`${model} busy (${res.status}), waiting 12s before retry...`);
+        await new Promise((r) => setTimeout(r, 12000));
+        continue;
+      }
+      console.log(`Switching away from ${model} due to ${res.status}`);
       break;
     }
+    if (data) break;
+  }
 
-    const errText = await res.text();
-    const retryable = res.status === 429 || res.status === 500 || res.status === 503;
-    if (retryable && attempt < maxAttempts) {
-      const waitSec = attempt * 15;
-      console.log(`Gemini API busy (${res.status}), retrying in ${waitSec}s (attempt ${attempt}/${maxAttempts})...`);
-      await new Promise((r) => setTimeout(r, waitSec * 1000));
-      continue;
-    }
-    throw new Error(`Gemini API error ${res.status}: ${errText}`);
+  if (!data) {
+    throw new Error(`All Gemini models failed. Last error: ${lastErr}`);
   }
 
   const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
