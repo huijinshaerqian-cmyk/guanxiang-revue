@@ -50,6 +50,11 @@ function stripHtml(s = "") {
     .replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
+    .replace(/&#(x[0-9a-f]+|\d+);/gi, (m, c) => {
+      const n = c[0].toLowerCase() === "x" ? parseInt(c.slice(1), 16) : parseInt(c, 10);
+      return Number.isFinite(n) ? String.fromCodePoint(n) : m;
+    })
+    .replace(/&(?:nbsp|hellip|mdash|ndash|lsquo|rsquo|ldquo|rdquo);/g, (m) => ({ "&nbsp;": " ", "&hellip;": "…", "&mdash;": "—", "&ndash;": "–", "&lsquo;": "‘", "&rsquo;": "’", "&ldquo;": "“", "&rdquo;": "”" })[m])
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -143,8 +148,8 @@ async function tryGeminiCuration(candidates, todayStr, issueLabel) {
     .map((c, idx) => `[${idx}] (${c.source}) ${c.title}\nURL: ${c.url}\nExcerpt: ${c.excerpt || "N/A"}`)
     .join("\n\n");
 
-  const prompt = `你是高端人文与动画批评画报《观象 REVUE》的主编。请从下方候选池精选 6 篇（3 篇哲学/德国观念论/深度书评 + 3 篇动画/影像/御宅批评），输出严格 JSON：
-{"editorNote":"50-80字中文导语","selected":[{"id":0,"tag":"简短中文标签","zhTitle":"信达雅中文标题","summary":"120-160字中文深度导读"}]}
+  const prompt = `你是高端人文与动画批评画报《观象 REVUE》的主编。请从下方候选池精选 6 篇（3 篇哲学/德国观念论/深度书评 + 3 篇动画/影像/御宅批评），并附一句德国观念论哲学家或动画/文化批评家的中文短引文，输出严格 JSON：
+{"editorNote":"50-80字中文导语","quote":{"text":"20-50字中文短引文","by":"作者与出处"},"selected":[{"id":0,"tag":"简短中文标签","zhTitle":"信达雅中文标题","summary":"120-160字中文深度导读"}]}
 今日：${todayStr}（${issueLabel}）
 候选池：
 ${numbered}`;
@@ -177,6 +182,7 @@ ${numbered}`;
       items.push({
         tag: sel.tag || "深度精选",
         source: cand.source,
+        lang: cand.lang || "en",
         zhTitle,
         origTitle: cand.title,
         summary,
@@ -184,16 +190,37 @@ ${numbered}`;
       });
     }
     if (items.length < 4) return null;
+    const quote = parsed.quote && parsed.quote.text
+      ? { text: String(parsed.quote.text).trim(), by: String(parsed.quote.by || "").trim() }
+      : pickDailyQuote(todayStr);
     return {
       issue: issueLabel,
       date: todayStr,
       editorNote: parsed.editorNote || "本期由 AI 主编精选并精译，聚焦德国观念论、深度书评与日本动画批评。",
+      quote,
       items
     };
   } catch (e) {
     console.log(`Gemini API unavailable (${e.message}); seamlessly switching to built-in editorial curator.`);
     return null;
   }
+}
+
+const FALLBACK_QUOTES = [
+  { text: "密涅瓦的猫头鹰要等黄昏到来，才会起飞。", by: "黑格尔 · 《法哲学原理》" },
+  { text: "有两样东西，越是经常而持久地对它们反复思考，它们就越是使心灵充满常新而日益增长的惊赞和敬畏：我头上的星空和我心中的道德律。", by: "康德 · 《实践理性批判》" },
+  { text: "自然应当是可见的精神，精神应当是不可见的自然。", by: "谢林 · 《自然哲学理念》" },
+  { text: "没有一样文化文献不同时也是野蛮的文献。", by: "瓦尔特·本雅明 · 《历史哲学论纲》" },
+  { text: "在虚假的生活里，不存在正确的生活。", by: "阿多诺 · 《最低限度的道德》" },
+  { text: "后现代的消费不再是对宏大叙事的消费，而是对背后数据库的消费。", by: "东浩纪 · 《动物化的后现代》" },
+  { text: "动画不是对现实的模仿，而是通过线条与时间间隔重新发明运动的机器。", by: "托马斯·拉马尔 · 《动画机器》" },
+  { text: "如果记忆可以被复制与改写，那么定义“我”的究竟是幽灵，还是承载它的义体？", by: "押井守 · 《攻壳机动队》" }
+];
+
+function pickDailyQuote(dateStr) {
+  let hash = 0;
+  for (let i = 0; i < dateStr.length; i++) hash = (hash * 31 + dateStr.charCodeAt(i)) >>> 0;
+  return FALLBACK_QUOTES[hash % FALLBACK_QUOTES.length];
 }
 
 async function curateFallback(candidates, todayStr, issueLabel) {
@@ -232,6 +259,7 @@ async function curateFallback(candidates, todayStr, issueLabel) {
     items.push({
       tag,
       source: c.source,
+      lang: c.lang || "en",
       zhTitle,
       origTitle: c.title,
       summary: zhSummary,
@@ -243,6 +271,7 @@ async function curateFallback(candidates, todayStr, issueLabel) {
     issue: issueLabel,
     date: todayStr,
     editorNote: "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+    quote: pickDailyQuote(todayStr),
     items
   };
 }

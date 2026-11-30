@@ -4,10 +4,34 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="referrer" content="no-referrer" />
-  <title>观象 · Apple News 风格思想与动画画报</title>
+  <title>观象 REVUE</title>
+  <meta name="description" content="观象 REVUE · 德国观念论、欧陆思想与日本动画批评的个人起始页与每日画报" />
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0A0A0D" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="观象 REVUE" />
+  <meta property="og:description" content="德国观念论 · 欧陆思想 · 日本动画批评 —— 个人起始页与每日画报" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="观象" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <script>
+    // 首帧前确定主题，避免闪白；首次访问跟随系统深浅色
+    (function () {
+      try {
+        var t = localStorage.getItem("apple_revue_theme");
+        if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
   <style>
     :root {
       /* Apple News Light Mode (Default) */
@@ -17,7 +41,7 @@
       --nav-bg: rgba(245, 245, 247, 0.80);
       --ink: #1D1D1F;
       --ink-secondary: #515154;
-      --ink-muted: #86868B;
+      --ink-muted: #6E6E73;
       --hairline: rgba(29, 29, 31, 0.09);
       --hairline-strong: rgba(29, 29, 31, 0.18);
       --accent: #FA243C;
@@ -28,10 +52,10 @@
       --ambient-opacity: 0.24;
       --drawer-bg: rgba(250, 250, 252, 0.90);
       --modal-bg: #FFFFFF;
-      --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Noto Sans SC", sans-serif;
-      --font-serif: "Noto Serif SC", "Songti SC", Georgia, serif;
-      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Noto Sans SC", "PingFang SC", sans-serif;
-      --font-mono: "JetBrains Mono", Consolas, monospace;
+      --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
     }
 
     [data-theme="dark"] {
@@ -42,7 +66,7 @@
       --nav-bg: rgba(10, 10, 13, 0.74);
       --ink: #F5F5F7;
       --ink-secondary: rgba(235, 235, 245, 0.74);
-      --ink-muted: rgba(235, 235, 245, 0.44);
+      --ink-muted: rgba(235, 235, 245, 0.6);
       --hairline: rgba(255, 255, 255, 0.10);
       --hairline-strong: rgba(255, 255, 255, 0.22);
       --accent: #FF4D64;
@@ -1034,6 +1058,145 @@
       .modal { border-radius: 22px 22px 0 0; max-height: 90vh; }
       .modal-body { padding: 20px 20px 30px; }
     }
+
+    /* ============================================================
+       START HERO: 问候 · 今日一句 · 主搜索 · 常用站点
+       ============================================================ */
+    .start-hero { position: relative; z-index: 5; margin: 6px auto 40px; max-width: 860px; }
+    .start-hero.compact { margin-bottom: 28px; }
+    .start-hero.compact .greet-row, .start-hero.compact .quick-wrap, .start-hero.compact .quote-line { display: none; }
+    .greet-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+    .greet-title { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.6vw, 2.05rem); font-weight: 700; letter-spacing: 0.01em; }
+    .greet-meta { font-size: 0.8rem; color: var(--ink-muted); font-weight: 500; }
+    .quote-line {
+      margin: 18px 2px 0; font-family: var(--font-serif); font-size: 0.95rem; line-height: 1.75;
+      color: var(--ink-secondary); cursor: pointer; text-align: center;
+    }
+    .quote-line .quote-by { font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-muted); margin-left: 8px; white-space: nowrap; }
+    .quote-line:hover { color: var(--ink); }
+
+    .search-shell { position: relative; }
+    .search-box {
+      display: flex; align-items: center; gap: 10px;
+      background: var(--surface); border: 1px solid var(--hairline-strong); border-radius: 18px;
+      padding: 8px 10px 8px 18px; box-shadow: var(--shadow-soft); transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .search-box:focus-within { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft), var(--shadow-soft); }
+    .search-engine-tag {
+      flex-shrink: 0; font-size: 0.74rem; font-weight: 700; color: var(--accent); background: var(--accent-soft);
+      padding: 4px 10px; border-radius: 999px; white-space: nowrap; border: none; cursor: pointer;
+    }
+    .main-search {
+      flex: 1; min-width: 0; background: transparent; border: none; outline: none; color: var(--ink);
+      font-family: var(--font-sans); font-size: 1.08rem; font-weight: 500; padding: 8px 0;
+    }
+    .main-search::placeholder { color: var(--ink-muted); font-weight: 400; }
+    .search-go { flex-shrink: 0; background: var(--ink); color: var(--bg-base); border: none; border-radius: 12px; padding: 9px 16px; font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+    .engine-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; align-items: center; }
+    .engine-pill {
+      background: transparent; border: 1px solid var(--hairline); color: var(--ink-secondary);
+      padding: 4px 11px; border-radius: 999px; font-size: 0.76rem; cursor: pointer; transition: all 0.15s;
+    }
+    .engine-pill:hover { border-color: var(--hairline-strong); color: var(--ink); }
+    .engine-pill.active { background: var(--ink); color: var(--bg-base); border-color: var(--ink); font-weight: 600; }
+    .engine-pill kbd { font-family: var(--font-mono); font-size: 0.66rem; opacity: 0.6; margin-left: 4px; }
+    .search-hint { margin-left: auto; font-size: 0.72rem; color: var(--ink-muted); }
+
+    .suggest-panel {
+      position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 40;
+      background: var(--modal-bg); border: 1px solid var(--hairline-strong); border-radius: 16px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18); padding: 8px; display: none; max-height: 62vh; overflow-y: auto;
+    }
+    .suggest-panel.open { display: block; }
+    .suggest-head { display: flex; justify-content: space-between; align-items: center; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; color: var(--ink-muted); padding: 8px 10px 4px; }
+    .suggest-head button { background: none; border: none; color: var(--ink-muted); font-size: 0.72rem; cursor: pointer; }
+    .suggest-item {
+      display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: transparent;
+      border: none; color: var(--ink); padding: 9px 10px; border-radius: 10px; cursor: pointer; font-size: 0.9rem;
+    }
+    .suggest-item.hl, .suggest-item:hover { background: var(--hairline); }
+    .suggest-kind { flex-shrink: 0; font-size: 0.66rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 2px 7px; border-radius: 6px; min-width: 44px; text-align: center; }
+    .suggest-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .suggest-sub { flex-shrink: 0; font-size: 0.72rem; color: var(--ink-muted); max-width: 36%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .suggest-item mark { background: transparent; color: var(--accent); font-weight: 700; }
+
+    .quick-wrap { margin-top: 22px; }
+    .quick-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .quick-head span { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; color: var(--ink-muted); }
+    .quick-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+    .quick-tile {
+      position: relative; display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 12px 6px 10px;
+      border-radius: 14px; text-decoration: none; color: var(--ink); background: var(--surface-soft);
+      border: 1px solid var(--hairline); transition: all 0.18s;
+    }
+    .quick-tile:hover { border-color: var(--hairline-strong); transform: translateY(-2px); }
+    .quick-icon { width: 32px; height: 32px; border-radius: 9px; display: flex; align-items: center; justify-content: center; overflow: hidden; background: var(--bg-base); font-weight: 700; font-size: 0.92rem; color: var(--accent); }
+    .quick-icon img { width: 22px; height: 22px; }
+    .quick-name { font-size: 0.74rem; font-weight: 500; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .quick-del { position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; border-radius: 50%; border: none; background: var(--ink); color: var(--bg-base); font-size: 0.72rem; cursor: pointer; display: none; }
+    .quick-grid.editing .quick-del { display: block; }
+    .quick-grid.editing .quick-tile { animation: wiggle 0.5s ease-in-out infinite alternate; }
+    @keyframes wiggle { from { transform: rotate(-1deg); } to { transform: rotate(1deg); } }
+    .quick-add-form { display: none; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    .quick-add-form.open { display: flex; }
+    .quick-add-form input { flex: 1; min-width: 140px; }
+    @media (max-width: 860px) { .quick-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 480px) { .quick-grid { grid-template-columns: repeat(4, 1fr); gap: 8px; } .quick-tile { padding: 10px 4px 8px; } .search-hint { display: none; } }
+
+    /* ============================================================
+       READ / LATER / FAVORITE 状态与书架
+       ============================================================ */
+    .is-read .stream-title, .is-read .rail-title, .is-read .wire-title, .is-read .curation-title, .is-read .feature-essay-title, .is-read .statement-title { color: var(--ink-muted); }
+    .is-read .stream-img, .is-read .feature-essay-img { opacity: 0.6; }
+    .read-tag { font-size: 0.66rem; font-weight: 600; color: var(--ink-muted); border: 1px solid var(--hairline-strong); border-radius: 5px; padding: 0 5px; display: none; }
+    .is-read .read-tag { display: inline-block; }
+    .card-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .act-btn { background: none; border: none; color: var(--ink-muted); font-size: 0.74rem; font-weight: 600; cursor: pointer; padding: 2px 0; transition: color 0.15s; }
+    .act-btn:hover { color: var(--accent); }
+    .act-btn.on { color: var(--accent); }
+    .sec-tools { display: flex; align-items: center; gap: 10px; }
+    .toggle-pill { background: transparent; border: 1px solid var(--hairline); color: var(--ink-secondary); padding: 4px 11px; border-radius: 999px; font-size: 0.74rem; cursor: pointer; }
+    .toggle-pill.on { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
+    .tab-badge { display: inline-block; min-width: 17px; padding: 0 5px; margin-left: 5px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 0.66rem; font-weight: 700; line-height: 17px; text-align: center; }
+
+    .lib-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .lib-toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; padding-bottom: 16px; border-bottom: 1px solid var(--hairline); }
+    .lib-empty { padding: 60px 10px; text-align: center; color: var(--ink-muted); font-size: 0.92rem; line-height: 1.9; }
+    .lib-row { display: grid; grid-template-columns: 1fr auto; gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--hairline); align-items: center; }
+    .lib-row .stream-title { font-size: 1.08rem; margin: 4px 0 6px; cursor: pointer; }
+    .lib-row .stream-title:hover { color: var(--accent); }
+    .lib-thumb { width: 120px; height: 80px; border-radius: 10px; object-fit: cover; }
+    .backup-card { margin-top: 48px; padding: 24px 26px; border-radius: 18px; background: var(--surface-soft); border: 1px solid var(--hairline); }
+    .backup-card p { font-size: 0.86rem; color: var(--ink-secondary); line-height: 1.75; margin: 6px 0 14px; }
+    .muted-chip { display: inline-flex; align-items: center; gap: 6px; }
+
+    .modal-actions-sub { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--hairline); }
+    .btn-ghost.on { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+    .kbd-hint { font-size: 0.7rem; color: var(--ink-muted); margin-top: 12px; }
+    .new-items-pill {
+      position: fixed; top: 74px; left: 50%; transform: translateX(-50%); z-index: 70; display: none;
+      background: var(--accent); color: #fff; border: none; border-radius: 999px; padding: 8px 18px; font-size: 0.82rem; font-weight: 600;
+      box-shadow: 0 10px 30px rgba(250, 36, 60, 0.35); cursor: pointer;
+    }
+    .new-items-pill.show { display: block; }
+    .todo-when { font-size: 0.68rem; color: var(--accent); margin-left: 4px; white-space: nowrap; }
+    .stale-note { font-size: 0.72rem; color: var(--ink-muted); }
+
+    /* 可访问性 */
+    body.modal-open { overflow: hidden; }
+    [data-card]:focus-visible, button:focus-visible, a:focus-visible, .quick-tile:focus-visible {
+      outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px;
+    }
+    @media (max-width: 680px) {
+      :root, [data-theme="dark"] { --ambient-filter: blur(36px) saturate(1.3) brightness(0.9); }
+      [data-theme="dark"] { --ambient-filter: blur(36px) saturate(1.3) brightness(0.4); }
+      .start-hero { margin-bottom: 30px; }
+      .lib-thumb { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+      .hero-carousel:hover .hero-slide-img, .feature-essay:hover .feature-essay-img img { transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -1042,16 +1205,18 @@
     <div class="ambient-vignette"></div>
   </div>
 
+  <button class="new-items-pill" id="newItemsPill" type="button">发现新文章 · 点击更新</button>
+
   <header class="header-wrap">
     <div class="header-inner">
-      <div class="brand">
+      <div class="brand" id="brandHome" role="button" tabindex="0" title="回到今日特刊">
         <span class="brand-dot"></span>
         <span class="brand-cn">观象</span>
         <span class="brand-date" id="headerDate"></span>
       </div>
-      <nav class="nav-tabs" id="navTabs"></nav>
+      <nav class="nav-tabs" id="navTabs" aria-label="频道导航"></nav>
       <div class="header-tools">
-        <button class="pill-btn" id="exploreBtn" type="button" title="快捷键 /">探索</button>
+        <button class="pill-btn" id="exploreBtn" type="button" title="专题深挖">探索</button>
         <a class="pill-btn hide-sm" href="https://notebooklm.google.com/" target="_blank" rel="noopener">NotebookLM ↗</a>
         <button class="pill-btn" id="themeBtn" type="button">夜间</button>
         <button class="pill-btn" id="refreshBtn" type="button">刷新</button>
@@ -1060,14 +1225,52 @@
     </div>
   </header>
 
-  <main class="page" id="appRoot">
-    <div class="loading-state">正在编排今日特刊……</div>
+  <main class="page">
+    <!-- Persistent Start Hero: Greeting, Search, Quick Sites, Quote -->
+    <section class="start-hero" id="startHero" aria-label="起始页搜索与快捷站点">
+      <div class="greet-row">
+        <div class="greet-title" id="greetTitle">观象 REVUE</div>
+        <div class="greet-meta" id="greetMeta"></div>
+      </div>
+
+      <div class="search-shell" id="searchShell">
+        <form class="search-box" id="mainSearchForm" autocomplete="off">
+          <button class="search-engine-tag" id="searchEngineTag" type="button" title="点击或按 Tab 切换搜索引擎">Google</button>
+          <input class="main-search" id="mainSearch" type="search" placeholder="搜索全网、哲学词条、动画批评或站内文章……（按 / 聚焦，Tab 切引擎）" aria-label="主搜索框" />
+          <button class="search-go" type="submit">搜索</button>
+        </form>
+        <div class="engine-row" id="engineRow"></div>
+        <div class="suggest-panel" id="suggestPanel" role="listbox" aria-label="搜索建议"></div>
+      </div>
+
+      <div class="quick-wrap" id="quickWrap">
+        <div class="quick-head">
+          <span>常用站点</span>
+          <div style="display:flex; gap:10px;">
+            <button class="act-btn" id="quickAddToggle" type="button">+ 添加</button>
+            <button class="act-btn" id="quickEditToggle" type="button">编辑</button>
+          </div>
+        </div>
+        <div class="quick-grid" id="quickGrid"></div>
+        <form class="quick-add-form" id="quickAddForm">
+          <input class="drawer-input" id="quickNameInput" type="text" placeholder="站点名称（如：PhilPapers）" required />
+          <input class="drawer-input" id="quickUrlInput" type="url" placeholder="网址（如：https://philpapers.org/）" required />
+          <button class="pill-btn" type="submit">保存</button>
+        </form>
+      </div>
+
+      <div class="quote-line" id="quoteLine" title="点击换一句"></div>
+    </section>
+
+    <div id="appRoot">
+      <div class="loading-state">正在编排今日特刊……</div>
+    </div>
   </main>
 
   <!-- Reader Modal -->
-  <div class="modal-backdrop" id="modalBackdrop">
-    <div class="modal">
-      <button class="modal-close" id="modalClose" type="button">×</button>
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal" id="readerModal">
+      <button class="modal-close" id="modalClose" type="button" aria-label="关闭预览">×</button>
       <img class="modal-cover" id="modalCover" src="" alt="" referrerpolicy="no-referrer" style="display:none;" />
       <div class="modal-body">
         <div class="meta-line">
@@ -1083,19 +1286,27 @@
           <button class="btn-ghost" id="modalCopy" type="button">送入 NotebookLM</button>
           <button class="btn-ghost" id="modalDeepDive" type="button">深挖该话题 ↗</button>
         </div>
+        <div class="modal-actions-sub">
+          <button class="act-btn" id="modalLaterBtn" type="button">＋ 稍后读</button>
+          <button class="act-btn" id="modalFavBtn" type="button">☆ 收藏</button>
+          <button class="act-btn" id="modalReadBtn" type="button">标为未读</button>
+          <button class="act-btn" id="modalMuteSrcBtn" type="button">少推此来源</button>
+          <button class="act-btn" id="modalMuteKwBtn" type="button">屏蔽关键词</button>
+        </div>
+        <div class="kbd-hint">快捷键：Esc 关闭弹窗 · / 聚焦搜索 · K 打开中枢</div>
       </div>
     </div>
   </div>
 
   <!-- Personal Command Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
-  <aside class="drawer" id="commandDrawer" aria-label="个人中枢">
+  <aside class="drawer" id="commandDrawer" role="dialog" aria-modal="true" aria-label="个人中枢" aria-hidden="true">
     <div class="drawer-head">
       <div>
         <div class="drawer-time" id="drawerClock">--:--</div>
         <div class="drawer-date" id="drawerDate"></div>
       </div>
-      <button class="drawer-close" id="drawerClose" type="button">×</button>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="关闭中枢">×</button>
     </div>
 
     <div>
@@ -1124,12 +1335,23 @@
       </div>
       <textarea class="drawer-memo" id="drawerMemo" placeholder="刷画报时冒出的念头、想查的概念或随手备忘……"></textarea>
     </div>
+
+    <div>
+      <div class="drawer-sec-title"><span>三端数据备份与同步</span></div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button class="pill-btn" id="drawerExportBtn" type="button">导出 JSON</button>
+        <button class="pill-btn" id="drawerImportBtn" type="button">导入 JSON</button>
+        <button class="pill-btn" id="drawerCopySyncBtn" type="button">复制同步码</button>
+        <button class="pill-btn" id="drawerPasteSyncBtn" type="button">粘贴同步码</button>
+      </div>
+      <input id="importFileInput" type="file" accept="application/json,.json" style="display:none;" />
+    </div>
   </aside>
 
-  <div class="toast" id="toast">已复制</div>
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
 
   <!-- Spotlight Topic Explorer Modal -->
-  <div class="explore-backdrop" id="exploreBackdrop">
+  <div class="explore-backdrop" id="exploreBackdrop" role="dialog" aria-modal="true" aria-label="专题深挖" aria-hidden="true">
     <div class="explore-box">
       <div class="explore-input-row">
         <input class="explore-input" id="exploreInput" type="text" placeholder="输入想深挖的话题、哲学家或动画名（如：黑格尔、东浩纪、穹庐下的魔女）" autocomplete="off" />
@@ -1153,15 +1375,76 @@
   </div>
 
   <script>
+    // ============================================================
+    // 0. 安全工具（防 XSS 与非法协议）
+    // ============================================================
+    const ESC_MAP = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+    function escapeHtml(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, (ch) => ESC_MAP[ch]);
+    }
+    function safeUrl(u) {
+      const s = String(u || "").trim();
+      if (/^https?:\/\//i.test(s)) return s;
+      return "#";
+    }
+    function todayKey() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+    function isChineseText(s = "") {
+      return /[\u4e00-\u9fff]/.test(String(s));
+    }
+
+    // ============================================================
+    // 1. 常量与配置
+    // ============================================================
     const TABS = [
       { id: "all", label: "今日特刊" },
       { id: "book", label: "书评" },
       { id: "criticism", label: "动画批评" },
       { id: "news", label: "业界现场" },
-      { id: "intl", label: "域外画报" }
+      { id: "intl", label: "域外画报" },
+      { id: "library", label: "书架" }
     ];
 
-    const SOURCES = [
+    const SEARCH_ENGINES = [
+      { id: "google", label: "Google", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(q)}` },
+      { id: "bili", label: "B 站", url: (q) => `https://search.bilibili.com/all?keyword=${encodeURIComponent(q)}` },
+      { id: "douban", label: "豆瓣", url: (q) => `https://search.douban.com/book/subject_search?search_text=${encodeURIComponent(q)}` },
+      { id: "sep", label: "SEP 哲学", url: (q) => `https://plato.stanford.edu/search/searcher.py?query=${encodeURIComponent(q)}` },
+      { id: "phil", label: "PhilPapers", url: (q) => `https://philpapers.org/s/${encodeURIComponent(q)}` },
+      { id: "bgm", label: "Bangumi", url: (q) => `https://bgm.tv/subject_search/${encodeURIComponent(q)}` },
+      { id: "sakuga", label: "Sakuga", url: (q) => `https://blog.sakugabooru.com/?s=${encodeURIComponent(q)}` }
+    ];
+
+    const DEFAULT_QUICK_SITES = [
+      { name: "NotebookLM", url: "https://notebooklm.google.com/" },
+      { name: "Gemini", url: "https://gemini.google.com/" },
+      { name: "Claude", url: "https://claude.ai/" },
+      { name: "哔哩哔哩", url: "https://www.bilibili.com/" },
+      { name: "豆瓣读书", url: "https://book.douban.com/" },
+      { name: "Bangumi", url: "https://bgm.tv/" },
+      { name: "SEP 哲学百科", url: "https://plato.stanford.edu/" },
+      { name: "PhilPapers", url: "https://philpapers.org/" },
+      { name: "Google Scholar", url: "https://scholar.google.com/" },
+      { name: "爱思想", url: "https://www.aisixiang.com/" },
+      { name: "Sakuga Blog", url: "https://blog.sakugabooru.com/" },
+      { name: "GitHub", url: "https://github.com/" }
+    ];
+
+    const BUILTIN_QUOTES = [
+      { text: "密涅瓦的猫头鹰要等黄昏到来，才会起飞。", by: "黑格尔 · 《法哲学原理》" },
+      { text: "有两样东西，越是经常而持久地对它们反复思考，它们就越是使心灵充满常新而日益增长的惊赞和敬畏：我头上的星空和我心中的道德律。", by: "康德 · 《实践理性批判》" },
+      { text: "自然应当是可见的精神，精神应当是不可见的自然。", by: "谢林 · 《自然哲学理念》" },
+      { text: "没有一样文化文献不同时也是野蛮的文献。", by: "瓦尔特·本雅明 · 《历史哲学论纲》" },
+      { text: "在虚假的生活里，不存在正确的生活。", by: "阿多诺 · 《最低限度的道德》" },
+      { text: "后现代的消费不再是对宏大叙事的消费，而是对背后数据库的消费。", by: "东浩纪 · 《动物化的后现代》" },
+      { text: "动画不是对现实的模仿，而是通过线条与时间间隔重新发明运动的机器。", by: "托马斯·拉马尔 · 《动画机器》" },
+      { text: "一切实体同时也必须是主体。", by: "黑格尔 · 《精神现象学》" }
+    ];
+
+    // 仅在 feed.json 不可用时的兜底 RSS 源列表
+    const FALLBACK_SOURCES = [
       { name: "机核 GCORES", cat: "criticism", lang: "zh", limit: 9, url: "https://www.gcores.com/rss" },
       { name: "游研社", cat: "criticism", lang: "zh", limit: 5, url: "https://www.yystv.cn/rss/feed" },
       { name: "豆瓣书评", cat: "book", lang: "zh", limit: 10, url: "https://www.douban.com/feed/review/book" },
@@ -1184,230 +1467,6 @@
       { name: "LARB 书评 (英)", url: "https://lareviewofbooks.org/" },
       { name: "Sakuga Blog (英)", url: "https://blog.sakugabooru.com/" }
     ];
-
-    const BOOST_IDEALISM = /黑格尔|康德|谢林|费希特|观念论|辩证|齐泽克|现象学|存在主义|法兰克福|阿多诺|本雅明|福柯|马克思|阿伦特|哲学|思想史|现代性|主体性|社会评论|社会学|政治哲学|美学|伦理|形而上学|hegel|kant|schelling|fichte|idealism|dialectic|philosophy|philosoph|zizek|adorno|benjamin|critical theory|modernity|subjectivity|social/i;
-    const BOOST_ANIME_OTAKU = /动画|番剧|新番|剧场版|监督|作画|演出|御宅|宅文化|东浩纪|漫画|轻小说|宫崎骏|押井守|庵野|汤浅|今敏|京阿尼|科学猴|细田守|新海诚|声优|anime|otaku|sakuga|manga|animation|director|studio|ghibli|yuasa|anno|shinkai|アニメ|監督|作画|オタク|漫画|映画/i;
-    const DOWNWEIGHT_NOISE = /神经科学|脑科学|神经元|大脑机制|建筑设计|摩天大楼|恐龙|化石|基因编辑|量子计算|显卡|越狱主机|手游|抽卡|氪金|赛季上线|neuroscience|brain scan|architecture|architectural|dinosaur|fossil|biology|evolutionary|smartphone|gpu|ps5 pro/i;
-
-    function computeTasteScore(art) {
-      const text = `${art.title} ${art.excerpt || ""} ${art.source}`;
-      let score = 0;
-      if (BOOST_IDEALISM.test(text)) score += 45;
-      if (BOOST_ANIME_OTAKU.test(text)) score += 40;
-      if (art.source === "Sakuga Blog" || art.source === "Full Frontal" || art.source === "Daily Nous 哲学界") score += 20;
-      if (art.source === "豆瓣书评") score += 16;
-      if (DOWNWEIGHT_NOISE.test(text)) score -= 38;
-      return score;
-    }
-
-    let allItems = [];
-    let curationIssues = [];
-    let activeIssueIdx = 0;
-    let activeTab = "all";
-    let currentModalLink = "";
-    let currentModalTitle = "";
-    let currentModalOrigTitle = "";
-    let heroSlides = [];
-    let heroSlideIdx = 0;
-    let streamLimit = 14;
-
-    // Header Date (Apple News style)
-    const nowInit = new Date();
-    document.getElementById("headerDate").textContent = `${nowInit.getMonth() + 1}月${nowInit.getDate()}日`;
-
-    // Light / Dark Mode Toggle (Defaults to crisp Apple News Light)
-    const themeBtn = document.getElementById("themeBtn");
-    function applyTheme(t) {
-      document.documentElement.setAttribute("data-theme", t);
-      localStorage.setItem("apple_revue_theme", t);
-      themeBtn.textContent = t === "light" ? "夜间" : "日间";
-    }
-    themeBtn.addEventListener("click", () => {
-      applyTheme(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light");
-    });
-    applyTheme(localStorage.getItem("apple_revue_theme") || "light");
-
-    // Translation Cache
-    const TRANS_CACHE_KEY = "guanxiang_trans_cache_v1";
-    let transCache = JSON.parse(localStorage.getItem(TRANS_CACHE_KEY) || "{}");
-    let transSaveTimer = null;
-
-    function saveTransCache() {
-      clearTimeout(transSaveTimer);
-      transSaveTimer = setTimeout(() => {
-        try {
-          const keys = Object.keys(transCache);
-          if (keys.length > 400) {
-            const trimmed = {};
-            keys.slice(-300).forEach((k) => (trimmed[k] = transCache[k]));
-            transCache = trimmed;
-          }
-          localStorage.setItem(TRANS_CACHE_KEY, JSON.stringify(transCache));
-        } catch {}
-      }, 400);
-    }
-
-    async function translateToZh(text) {
-      if (!text || !text.trim()) return "";
-      const key = text.slice(0, 260);
-      if (transCache[key]) return transCache[key];
-      try {
-        const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=${encodeURIComponent(key)}`;
-        const res = await fetch(url);
-        if (!res.ok) return text;
-        const data = await res.json();
-        const translated = Array.isArray(data?.[0]) ? data[0].map((seg) => seg[0]).join("") : text;
-        if (translated) {
-          transCache[key] = translated;
-          saveTransCache();
-          return translated;
-        }
-      } catch {}
-      return text;
-    }
-
-    const toastEl = document.getElementById("toast");
-    let toastTimer;
-    function showToast(msg) {
-      toastEl.textContent = msg;
-      toastEl.classList.add("show");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1800);
-    }
-
-    const ambientImgEl = document.getElementById("ambientImg");
-    function setAmbientBackdrop(imgUrl) {
-      if (!imgUrl || ambientImgEl.src === imgUrl) return;
-      ambientImgEl.classList.remove("visible");
-      const preload = new Image();
-      preload.referrerPolicy = "no-referrer";
-      preload.onload = () => {
-        ambientImgEl.src = imgUrl;
-        requestAnimationFrame(() => ambientImgEl.classList.add("visible"));
-      };
-      preload.src = imgUrl;
-    }
-
-    const navTabsEl = document.getElementById("navTabs");
-    TABS.forEach((tab) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "nav-tab" + (tab.id === activeTab ? " active" : "");
-      btn.textContent = tab.label;
-      btn.addEventListener("click", () => {
-        activeTab = tab.id;
-        heroSlideIdx = 0;
-        streamLimit = 14;
-        document.querySelectorAll(".nav-tab").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-      navTabsEl.appendChild(btn);
-    });
-
-    function extractImage(item) {
-      if (item.enclosure && item.enclosure.link && /\.(jpe?g|png|webp|gif)/i.test(item.enclosure.link)) return item.enclosure.link;
-      if (item.thumbnail && item.thumbnail.startsWith("http")) return item.thumbnail;
-      const html = (item.content || "") + " " + (item.description || "");
-      const m = html.match(/<img[^>]+src=["']([^"']+)["']/i);
-      if (m && m[1] && m[1].startsWith("http") && !/pixel|tracker|gravatar|emoji|icon/i.test(m[1])) return m[1];
-      return "";
-    }
-
-    function cleanText(html) {
-      if (!html) return "";
-      const div = document.createElement("div");
-      div.innerHTML = html;
-      div.querySelectorAll("script, style, figure").forEach((el) => el.remove());
-      return (div.textContent || div.innerText || "").replace(/\s+/g, " ").trim();
-    }
-
-    function formatTime(str) {
-      const d = new Date(str);
-      if (isNaN(d.getTime())) return "";
-      const diffHrs = Math.floor((Date.now() - d.getTime()) / 3600000);
-      if (diffHrs >= 0 && diffHrs < 24) return `${Math.max(1, diffHrs)} 小时前`;
-      return `${d.getMonth() + 1}月${d.getDate()}日`;
-    }
-
-    function displayTitle(art) { return art.zhTitle || art.title; }
-    function displayExcerpt(art) { return art.zhExcerpt || art.excerpt; }
-
-    function openModal(art) {
-      currentModalLink = art.link;
-      currentModalTitle = displayTitle(art);
-      currentModalOrigTitle = art.title || "";
-      const cover = document.getElementById("modalCover");
-      if (art.image) { cover.src = art.image; cover.style.display = "block"; }
-      else { cover.style.display = "none"; }
-      document.getElementById("modalSource").textContent = art.source + (art.lang !== "zh" ? " · 自动中译" : "");
-      document.getElementById("modalDate").textContent = formatTime(art.pubDate);
-      document.getElementById("modalTitle").textContent = displayTitle(art);
-
-      const origEl = document.getElementById("modalOrig");
-      if (art.lang !== "zh" && art.zhTitle && art.zhTitle !== art.title) {
-        origEl.textContent = `原标题：${art.title}`;
-        origEl.style.display = "block";
-      } else {
-        origEl.style.display = "none";
-      }
-
-      document.getElementById("modalText").textContent = displayExcerpt(art) || "点击下方按钮打开原网页阅读完整全文。";
-      document.getElementById("modalOriginal").href = art.link;
-      document.getElementById("modalBackdrop").classList.add("open");
-    }
-
-    document.getElementById("modalClose").addEventListener("click", () => document.getElementById("modalBackdrop").classList.remove("open"));
-    document.getElementById("modalBackdrop").addEventListener("click", (e) => {
-      if (e.target.id === "modalBackdrop") document.getElementById("modalBackdrop").classList.remove("open");
-    });
-    document.getElementById("modalCopy").addEventListener("click", async () => {
-      await navigator.clipboard.writeText(currentModalLink);
-      showToast("链接已复制，可直接导入 NotebookLM");
-    });
-
-    async function copyLink(e, link) {
-      e.stopPropagation();
-      await navigator.clipboard.writeText(link);
-      showToast("链接已复制，可直接送入 NotebookLM");
-    }
-
-    // Update Hero Carousel Slide smoothly without re-rendering whole page
-    function updateHeroSlide() {
-      const slide = heroSlides[heroSlideIdx];
-      if (!slide) return;
-      const imgEl = document.getElementById("heroSlideImg");
-      const badgeEl = document.getElementById("heroBadge");
-      const titleEl = document.getElementById("heroTitle");
-      const excerptEl = document.getElementById("heroExcerpt");
-      const counterEl = document.getElementById("heroCounter");
-
-      if (imgEl && slide.image) {
-        imgEl.style.opacity = "0.25";
-        setTimeout(() => {
-          imgEl.src = slide.image;
-          imgEl.style.opacity = "1";
-        }, 120);
-      }
-      if (badgeEl) badgeEl.textContent = `今日特刊 · ${slide.source}`;
-      if (titleEl) titleEl.textContent = displayTitle(slide);
-      if (excerptEl) excerptEl.textContent = displayExcerpt(slide) || "点击展开今日特刊全文预览……";
-      if (counterEl) counterEl.textContent = `0${heroSlideIdx + 1} / 0${heroSlides.length}`;
-
-      document.querySelectorAll(".carousel-dot").forEach((d, idx) => {
-        d.classList.toggle("active", idx === heroSlideIdx);
-      });
-
-      // Cross-fade the full-screen blurred ambient background to match the active slide!
-      setAmbientBackdrop(slide.image || allItems.find((a) => a.image)?.image);
-    }
-
-    function stepHero(delta) {
-      if (heroSlides.length <= 1) return;
-      heroSlideIdx = (heroSlideIdx + delta + heroSlides.length) % heroSlides.length;
-      updateHeroSlide();
-    }
 
     const CRITIC_PRESETS = ["穹庐下的魔女", "东浩纪", "宇野常宽", "攻壳机动队", "阿基拉", "Science SARU", "押井守", "新世纪福音战士", "世界系", "今敏"];
 
@@ -1486,20 +1545,1109 @@
       }
     ];
 
+    // ============================================================
+    // 2. 持久化状态（阅读记录 / 稍后读 / 收藏 / 屏蔽 / 常用站点 / 缓存）
+    // ============================================================
+    const KEYS = {
+      cache: "guanxiang_revue_cache_v5",
+      curationCache: "guanxiang_curation_cache_v1",
+      trans: "guanxiang_trans_cache_v1",
+      theme: "apple_revue_theme",
+      todos: "guanxiang_todos_v1",
+      memo: "guanxiang_memo_v1",
+      quick: "guanxiang_quick_sites_v1",
+      read: "guanxiang_read_v1",
+      later: "guanxiang_later_v1",
+      fav: "guanxiang_fav_v1",
+      muted: "guanxiang_muted_v1",
+      hideRead: "guanxiang_hide_read_v1"
+    };
+
+    function loadJson(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+    function saveJson(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+    }
+
+    let readLinks = new Set(loadJson(KEYS.read, []));
+    let laterList = loadJson(KEYS.later, []);
+    let favList = loadJson(KEYS.fav, []);
+    let mutedState = loadJson(KEYS.muted, { sources: [], keywords: [] });
+    if (!Array.isArray(mutedState.sources)) mutedState.sources = [];
+    if (!Array.isArray(mutedState.keywords)) mutedState.keywords = [];
+    let quickSites = loadJson(KEYS.quick, null) || DEFAULT_QUICK_SITES.slice();
+    let hideRead = loadJson(KEYS.hideRead, false);
+
+    function persistRead() {
+      const arr = Array.from(readLinks).slice(-500);
+      readLinks = new Set(arr);
+      saveJson(KEYS.read, arr);
+    }
+    function isRead(link) { return readLinks.has(link); }
+    function isLater(link) { return laterList.some((x) => x.link === link); }
+    function isFav(link) { return favList.some((x) => x.link === link); }
+
+    function snapshotArt(art) {
+      return {
+        title: art.title || "",
+        zhTitle: art.zhTitle || "",
+        excerpt: art.excerpt || "",
+        zhExcerpt: art.zhExcerpt || "",
+        link: art.link || "",
+        source: art.source || "",
+        pubDate: art.pubDate || "",
+        lang: art.lang || "zh",
+        image: art.image || "",
+        savedAt: new Date().toISOString()
+      };
+    }
+
+    function markRead(link, val = true) {
+      if (!link) return;
+      if (val) readLinks.add(link);
+      else readLinks.delete(link);
+      persistRead();
+      syncCardStates();
+    }
+    function toggleLater(art) {
+      if (!art?.link) return false;
+      const idx = laterList.findIndex((x) => x.link === art.link);
+      if (idx >= 0) {
+        laterList.splice(idx, 1);
+        saveJson(KEYS.later, laterList);
+        updateNavBadges();
+        syncCardStates();
+        showToast("已移出稍后读");
+        return false;
+      } else {
+        laterList.unshift(snapshotArt(art));
+        saveJson(KEYS.later, laterList);
+        updateNavBadges();
+        syncCardStates();
+        showToast("已加入稍后读（可在「书架」一键批量导入 NotebookLM）");
+        return true;
+      }
+    }
+    function toggleFav(art) {
+      if (!art?.link) return false;
+      const idx = favList.findIndex((x) => x.link === art.link);
+      if (idx >= 0) {
+        favList.splice(idx, 1);
+        saveJson(KEYS.fav, favList);
+        syncCardStates();
+        showToast("已取消收藏");
+        return false;
+      } else {
+        favList.unshift(snapshotArt(art));
+        saveJson(KEYS.fav, favList);
+        syncCardStates();
+        showToast("已加入收藏夹");
+        return true;
+      }
+    }
+
+    function isMutedItem(art) {
+      if (mutedState.sources.includes(art.source)) return true;
+      if (mutedState.keywords.length === 0) return false;
+      const text = `${art.title || ""} ${art.zhTitle || ""} ${art.excerpt || ""} ${art.zhExcerpt || ""}`.toLowerCase();
+      return mutedState.keywords.some((kw) => kw && text.includes(kw.toLowerCase()));
+    }
+
+    // ============================================================
+    // 3. 应用运行态与 URL Hash 路由
+    // ============================================================
+    let allItems = [];
+    let pendingFreshItems = null;
+    let feedGeneratedAt = "";
+    let curationIssues = [];
+    let activeIssueIdx = 0;
+    let activeTab = "all";
+    let activeLibSub = "later";
+    let currentModalArt = null;
+    let lastFocusedEl = null;
+    let heroSlides = [];
+    let heroSlideIdx = 0;
+    let streamLimit = 14;
+    let currentStreamPool = [];
+    let activeEngineIdx = 0;
+    let quoteIdx = Math.floor(Date.now() / 86400000) % BUILTIN_QUOTES.length;
+    let quoteUserCycled = false;
+
+    function parseTabFromHash() {
+      const h = (location.hash || "").replace(/^#/, "").trim();
+      if (TABS.some((t) => t.id === h)) return h;
+      return "all";
+    }
+    activeTab = parseTabFromHash();
+
+    // Header Date & Greeting
+    function updateHeaderAndGreeting() {
+      const now = new Date();
+      const h = now.getHours();
+      const greet = h < 6 ? "夜深了" : h < 12 ? "早安" : h < 18 ? "午安" : "晚安";
+      document.getElementById("headerDate").textContent = `${now.getMonth() + 1}月${now.getDate()}日`;
+      const dateStr = now.toLocaleDateString("zh-CN", { month: "long", day: "numeric", weekday: "long" });
+      document.getElementById("greetTitle").textContent = `${greet} · ${dateStr}`;
+      updateGreetMeta();
+    }
+    function updateGreetMeta() {
+      const el = document.getElementById("greetMeta");
+      if (!el) return;
+      if (feedGeneratedAt) {
+        const mins = Math.max(0, Math.round((Date.now() - new Date(feedGeneratedAt).getTime()) / 60000));
+        const ago = mins < 2 ? "刚刚更新" : mins < 60 ? `${mins} 分钟前更新` : `${Math.round(mins / 60)} 小时前更新`;
+        el.innerHTML = `<span class="stale-note">云端预编排 · ${escapeHtml(ago)} · 共 ${allItems.length} 篇</span>`;
+      } else if (allItems.length > 0) {
+        el.innerHTML = `<span class="stale-note">本地缓存秒开 · 共 ${allItems.length} 篇</span>`;
+      } else {
+        el.textContent = "德国观念论 · 欧陆思想 · 日本动画批评";
+      }
+    }
+    updateHeaderAndGreeting();
+
+    // Theme Toggle (Respects system preference on first visit)
+    const themeBtn = document.getElementById("themeBtn");
+    function applyTheme(t, persist = true) {
+      document.documentElement.setAttribute("data-theme", t);
+      if (persist) localStorage.setItem(KEYS.theme, t);
+      themeBtn.textContent = t === "light" ? "夜间" : "日间";
+    }
+    const storedTheme = localStorage.getItem(KEYS.theme);
+    const initialTheme = storedTheme || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    applyTheme(initialTheme, false);
+    themeBtn.addEventListener("click", () => {
+      applyTheme(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light", true);
+    });
+
+    // Toast
+    const toastEl = document.getElementById("toast");
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
+    }
+
+    // Ambient Backdrop
+    const ambientImgEl = document.getElementById("ambientImg");
+    function setAmbientBackdrop(imgUrl) {
+      if (!imgUrl || ambientImgEl.src === imgUrl) return;
+      ambientImgEl.classList.remove("visible");
+      const preload = new Image();
+      preload.referrerPolicy = "no-referrer";
+      preload.onload = () => {
+        ambientImgEl.src = imgUrl;
+        requestAnimationFrame(() => ambientImgEl.classList.add("visible"));
+      };
+      preload.src = imgUrl;
+    }
+
+    // Translation Cache (仅用于兜底或未预译的往期)
+    let transCache = loadJson(KEYS.trans, {});
+    let transSaveTimer = null;
+    function saveTransCache() {
+      clearTimeout(transSaveTimer);
+      transSaveTimer = setTimeout(() => {
+        const keys = Object.keys(transCache);
+        if (keys.length > 400) {
+          const trimmed = {};
+          keys.slice(-300).forEach((k) => (trimmed[k] = transCache[k]));
+          transCache = trimmed;
+        }
+        saveJson(KEYS.trans, transCache);
+      }, 400);
+    }
+    async function translateToZh(text) {
+      if (!text || !text.trim()) return "";
+      const key = text.slice(0, 260);
+      if (transCache[key]) return transCache[key];
+      try {
+        const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=${encodeURIComponent(key)}`;
+        const res = await fetch(url);
+        if (!res.ok) return text;
+        const data = await res.json();
+        const translated = Array.isArray(data?.[0]) ? data[0].map((seg) => seg[0]).join("") : text;
+        if (translated) {
+          transCache[key] = translated;
+          saveTransCache();
+          return translated;
+        }
+      } catch {}
+      return text;
+    }
+
+    // ============================================================
+    // 4. 顶部导航与 URL Hash 联动
+    // ============================================================
+    const navTabsEl = document.getElementById("navTabs");
+    function buildNavTabs() {
+      navTabsEl.innerHTML = "";
+      TABS.forEach((tab) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "nav-tab" + (tab.id === activeTab ? " active" : "");
+        btn.dataset.tab = tab.id;
+        btn.innerHTML = escapeHtml(tab.label) + (tab.id === "library" ? `<span class="tab-badge" id="laterBadge" style="display:none;">0</span>` : "");
+        btn.addEventListener("click", () => switchTab(tab.id, true));
+        navTabsEl.appendChild(btn);
+      });
+      updateNavBadges();
+    }
+    function updateNavBadges() {
+      const badge = document.getElementById("laterBadge");
+      if (!badge) return;
+      const n = laterList.length;
+      badge.textContent = String(n);
+      badge.style.display = n > 0 ? "inline-block" : "none";
+    }
+    function switchTab(tabId, pushHash = false) {
+      if (!TABS.some((t) => t.id === tabId)) tabId = "all";
+      activeTab = tabId;
+      heroSlideIdx = 0;
+      streamLimit = 14;
+      document.querySelectorAll(".nav-tab").forEach((b) => {
+        b.classList.toggle("active", b.dataset.tab === activeTab);
+      });
+      if (pushHash && location.hash !== `#${tabId}`) {
+        history.pushState(null, "", `#${tabId}`);
+      }
+      const startHero = document.getElementById("startHero");
+      if (startHero) {
+        startHero.style.display = activeTab === "library" ? "none" : "block";
+        startHero.classList.toggle("compact", activeTab !== "all");
+      }
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    window.addEventListener("hashchange", () => {
+      const next = parseTabFromHash();
+      if (next !== activeTab) switchTab(next, false);
+    });
+    const brandHome = document.getElementById("brandHome");
+    brandHome.addEventListener("click", () => switchTab("all", true));
+    brandHome.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); switchTab("all", true); }
+    });
+    buildNavTabs();
+
+    // ============================================================
+    // 5. 起始页：主搜索框 + Tab 切引擎 + 即时建议 + 常用站点 + 今日一句
+    // ============================================================
+    const mainSearch = document.getElementById("mainSearch");
+    const searchEngineTag = document.getElementById("searchEngineTag");
+    const engineRow = document.getElementById("engineRow");
+    const suggestPanel = document.getElementById("suggestPanel");
+    let suggestItems = [];
+    let suggestIdx = -1;
+
+    function renderEngines() {
+      const eng = SEARCH_ENGINES[activeEngineIdx];
+      searchEngineTag.textContent = eng.label;
+      engineRow.innerHTML = SEARCH_ENGINES.map((e, i) =>
+        `<button class="engine-pill${i === activeEngineIdx ? " active" : ""}" data-eng="${i}" type="button">${escapeHtml(e.label)}</button>`
+      ).join("") + `<span class="search-hint">Tab 切换引擎 · / 聚焦</span>`;
+      engineRow.querySelectorAll(".engine-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeEngineIdx = Number(btn.dataset.eng);
+          renderEngines();
+          mainSearch.focus();
+        });
+      });
+    }
+    searchEngineTag.addEventListener("click", () => {
+      activeEngineIdx = (activeEngineIdx + 1) % SEARCH_ENGINES.length;
+      renderEngines();
+      mainSearch.focus();
+    });
+    renderEngines();
+
+    function highlightMatch(text, q) {
+      const safe = escapeHtml(text);
+      if (!q) return safe;
+      const escQ = escapeHtml(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      try {
+        return safe.replace(new RegExp(`(${escQ})`, "gi"), "<mark>$1</mark>");
+      } catch {
+        return safe;
+      }
+    }
+
+    function updateSuggestions() {
+      const q = mainSearch.value.trim();
+      if (!q) {
+        suggestPanel.classList.remove("open");
+        suggestItems = [];
+        suggestIdx = -1;
+        return;
+      }
+      const ql = q.toLowerCase();
+      const hits = [];
+
+      // 1. Quick sites match
+      quickSites.forEach((s) => {
+        if (s.name.toLowerCase().includes(ql) || s.url.toLowerCase().includes(ql)) {
+          hits.push({ kind: "站点", text: s.name, sub: s.url.replace(/^https?:\/\//, "").replace(/\/$/, ""), action: () => window.open(safeUrl(s.url), "_blank", "noopener") });
+        }
+      });
+
+      // 2. Loaded articles match
+      let artHits = 0;
+      for (const a of allItems) {
+        if (artHits >= 6) break;
+        const t = displayTitle(a);
+        if (t.toLowerCase().includes(ql) || (a.title || "").toLowerCase().includes(ql) || (a.source || "").toLowerCase().includes(ql)) {
+          hits.push({ kind: "文章", text: t, sub: a.source, action: () => openModal(a) });
+          artHits++;
+        }
+      }
+
+      // 3. Direct search action
+      const eng = SEARCH_ENGINES[activeEngineIdx];
+      hits.unshift({ kind: eng.label, text: `在 ${eng.label} 搜索「${q}」`, sub: "回车直达", action: () => window.open(eng.url(q), "_blank", "noopener") });
+
+      suggestItems = hits.slice(0, 8);
+      suggestIdx = 0;
+      suggestPanel.innerHTML = suggestItems.map((it, idx) => `
+        <button class="suggest-item${idx === 0 ? " hl" : ""}" data-sidx="${idx}" type="button" role="option">
+          <span class="suggest-kind">${escapeHtml(it.kind)}</span>
+          <span class="suggest-text">${idx === 0 ? escapeHtml(it.text) : highlightMatch(it.text, q)}</span>
+          <span class="suggest-sub">${escapeHtml(it.sub)}</span>
+        </button>
+      `).join("");
+      suggestPanel.querySelectorAll(".suggest-item").forEach((btn) => {
+        btn.addEventListener("mousedown", (e) => {
+          e.preventDefault();
+          const idx = Number(btn.dataset.sidx);
+          suggestPanel.classList.remove("open");
+          if (suggestItems[idx]) suggestItems[idx].action();
+        });
+      });
+      suggestPanel.classList.add("open");
+    }
+
+    mainSearch.addEventListener("input", updateSuggestions);
+    mainSearch.addEventListener("focus", updateSuggestions);
+    mainSearch.addEventListener("blur", () => setTimeout(() => suggestPanel.classList.remove("open"), 140));
+    mainSearch.addEventListener("keydown", (e) => {
+      if (e.key === "Tab") {
+        e.preventDefault();
+        activeEngineIdx = (activeEngineIdx + (e.shiftKey ? -1 : 1) + SEARCH_ENGINES.length) % SEARCH_ENGINES.length;
+        renderEngines();
+        updateSuggestions();
+      } else if (e.key === "ArrowDown" && suggestItems.length > 0) {
+        e.preventDefault();
+        suggestIdx = (suggestIdx + 1) % suggestItems.length;
+        suggestPanel.querySelectorAll(".suggest-item").forEach((el, i) => el.classList.toggle("hl", i === suggestIdx));
+      } else if (e.key === "ArrowUp" && suggestItems.length > 0) {
+        e.preventDefault();
+        suggestIdx = (suggestIdx - 1 + suggestItems.length) % suggestItems.length;
+        suggestPanel.querySelectorAll(".suggest-item").forEach((el, i) => el.classList.toggle("hl", i === suggestIdx));
+      } else if (e.key === "Escape") {
+        suggestPanel.classList.remove("open");
+        mainSearch.blur();
+      }
+    });
+    document.getElementById("mainSearchForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = mainSearch.value.trim();
+      if (!q) return;
+      if (suggestPanel.classList.contains("open") && suggestIdx > 0 && suggestItems[suggestIdx]) {
+        suggestPanel.classList.remove("open");
+        suggestItems[suggestIdx].action();
+        return;
+      }
+      suggestPanel.classList.remove("open");
+      window.open(SEARCH_ENGINES[activeEngineIdx].url(q), "_blank", "noopener");
+    });
+
+    // Quick Sites Grid
+    const quickGridEl = document.getElementById("quickGrid");
+    const quickAddForm = document.getElementById("quickAddForm");
+    let quickEditing = false;
+
+    function getFaviconUrl(siteUrl) {
+      try {
+        const host = new URL(siteUrl).hostname;
+        return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=64`;
+      } catch {
+        return "";
+      }
+    }
+
+    function renderQuickSites() {
+      quickGridEl.classList.toggle("editing", quickEditing);
+      quickGridEl.innerHTML = "";
+      quickSites.forEach((s, idx) => {
+        const a = document.createElement("a");
+        a.className = "quick-tile";
+        a.href = safeUrl(s.url);
+        a.target = "_blank";
+        a.rel = "noopener";
+        const initial = escapeHtml((s.name || "?").trim().slice(0, 1).toUpperCase());
+        const fav = getFaviconUrl(s.url);
+        a.innerHTML = `
+          <button class="quick-del" type="button" aria-label="删除 ${escapeHtml(s.name)}">×</button>
+          <span class="quick-icon">${fav ? `<img src="${escapeHtml(fav)}" alt="" loading="lazy" />` : initial}</span>
+          <span class="quick-name">${escapeHtml(s.name)}</span>
+        `;
+        const img = a.querySelector("img");
+        if (img) {
+          img.addEventListener("error", () => {
+            const box = a.querySelector(".quick-icon");
+            if (box) box.textContent = (s.name || "?").trim().slice(0, 1).toUpperCase();
+          });
+        }
+        a.querySelector(".quick-del").addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          quickSites.splice(idx, 1);
+          saveJson(KEYS.quick, quickSites);
+          renderQuickSites();
+        });
+        quickGridEl.appendChild(a);
+      });
+    }
+    document.getElementById("quickEditToggle").addEventListener("click", () => {
+      quickEditing = !quickEditing;
+      document.getElementById("quickEditToggle").textContent = quickEditing ? "完成" : "编辑";
+      renderQuickSites();
+    });
+    document.getElementById("quickAddToggle").addEventListener("click", () => {
+      quickAddForm.classList.toggle("open");
+      if (quickAddForm.classList.contains("open")) document.getElementById("quickNameInput").focus();
+    });
+    quickAddForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("quickNameInput").value.trim();
+      let url = document.getElementById("quickUrlInput").value.trim();
+      if (!name || !url) return;
+      if (!/^https?:\/\//i.test(url)) url = "https://" + url;
+      quickSites.push({ name, url });
+      saveJson(KEYS.quick, quickSites);
+      document.getElementById("quickNameInput").value = "";
+      document.getElementById("quickUrlInput").value = "";
+      quickAddForm.classList.remove("open");
+      renderQuickSites();
+      showToast(`已添加「${name}」`);
+    });
+    renderQuickSites();
+
+    // 今日一句
+    const quoteLineEl = document.getElementById("quoteLine");
+    function renderQuote() {
+      const issueQuote = !quoteUserCycled && curationIssues[0]?.quote?.text ? curationIssues[0].quote : null;
+      const q = issueQuote || BUILTIN_QUOTES[quoteIdx % BUILTIN_QUOTES.length];
+      quoteLineEl.innerHTML = `“${escapeHtml(q.text)}”<span class="quote-by">—— ${escapeHtml(q.by)}</span>`;
+    }
+    quoteLineEl.addEventListener("click", () => {
+      quoteUserCycled = true;
+      quoteIdx = (quoteIdx + 1) % BUILTIN_QUOTES.length;
+      renderQuote();
+    });
+    renderQuote();
+
+    // ============================================================
+    // 6. 工具函数 & 弹窗 / 抽屉 / 焦点与滚动锁
+    // ============================================================
+    function formatTime(str) {
+      const d = new Date(str);
+      if (isNaN(d.getTime())) return "";
+      const diffHrs = Math.floor((Date.now() - d.getTime()) / 3600000);
+      if (diffHrs >= 0 && diffHrs < 24) return `${Math.max(1, diffHrs)} 小时前`;
+      return `${d.getMonth() + 1}月${d.getDate()}日`;
+    }
+    function displayTitle(art) { return art.zhTitle || art.title || ""; }
+    function displayExcerpt(art) { return art.zhExcerpt || art.excerpt || ""; }
+
+    function updateBodyScrollLock() {
+      const anyOpen =
+        document.getElementById("modalBackdrop").classList.contains("open") ||
+        document.getElementById("exploreBackdrop").classList.contains("open") ||
+        document.getElementById("commandDrawer").classList.contains("open");
+      document.body.classList.toggle("modal-open", anyOpen);
+    }
+
+    function isAnyOverlayOpen() {
+      return (
+        document.getElementById("modalBackdrop").classList.contains("open") ||
+        document.getElementById("exploreBackdrop").classList.contains("open") ||
+        document.getElementById("commandDrawer").classList.contains("open")
+      );
+    }
+
+    function syncModalActionButtons() {
+      if (!currentModalArt) return;
+      const laterBtn = document.getElementById("modalLaterBtn");
+      const favBtn = document.getElementById("modalFavBtn");
+      const readBtn = document.getElementById("modalReadBtn");
+      const onLater = isLater(currentModalArt.link);
+      const onFav = isFav(currentModalArt.link);
+      const onRead = isRead(currentModalArt.link);
+      laterBtn.textContent = onLater ? "✓ 已在稍后读" : "＋ 稍后读";
+      laterBtn.classList.toggle("on", onLater);
+      favBtn.textContent = onFav ? "★ 已收藏" : "☆ 收藏";
+      favBtn.classList.toggle("on", onFav);
+      readBtn.textContent = onRead ? "标为未读" : "标为已读";
+    }
+
+    function openModal(art) {
+      lastFocusedEl = document.activeElement;
+      currentModalArt = art;
+      markRead(art.link, true);
+
+      const cover = document.getElementById("modalCover");
+      const imgUrl = safeUrl(art.image);
+      if (art.image && imgUrl !== "#") {
+        cover.src = imgUrl;
+        cover.style.display = "block";
+      } else {
+        cover.style.display = "none";
+      }
+      const isForeign = art.lang && art.lang !== "zh";
+      document.getElementById("modalSource").textContent = (art.source || "") + (isForeign ? " · 自动中译" : "");
+      document.getElementById("modalDate").textContent = formatTime(art.pubDate);
+      document.getElementById("modalTitle").textContent = displayTitle(art);
+
+      const origEl = document.getElementById("modalOrig");
+      if (isForeign && art.zhTitle && art.title && art.zhTitle !== art.title) {
+        origEl.textContent = `原标题：${art.title}`;
+        origEl.style.display = "block";
+      } else {
+        origEl.style.display = "none";
+      }
+
+      document.getElementById("modalText").textContent = displayExcerpt(art) || "点击下方按钮打开原网页阅读完整全文。";
+      document.getElementById("modalOriginal").href = safeUrl(art.link);
+      syncModalActionButtons();
+
+      const backdrop = document.getElementById("modalBackdrop");
+      backdrop.classList.add("open");
+      backdrop.setAttribute("aria-hidden", "false");
+      updateBodyScrollLock();
+      setTimeout(() => document.getElementById("modalClose").focus(), 30);
+    }
+
+    function closeModal() {
+      const backdrop = document.getElementById("modalBackdrop");
+      if (!backdrop.classList.contains("open")) return;
+      backdrop.classList.remove("open");
+      backdrop.setAttribute("aria-hidden", "true");
+      updateBodyScrollLock();
+      if (lastFocusedEl && typeof lastFocusedEl.focus === "function") {
+        try { lastFocusedEl.focus(); } catch {}
+      }
+    }
+
+    // Focus trap inside Reader Modal
+    document.getElementById("modalBackdrop").addEventListener("keydown", (e) => {
+      if (e.key !== "Tab") return;
+      const focusables = document.getElementById("readerModal").querySelectorAll("button, a[href], input, [tabindex]:not([tabindex='-1'])");
+      if (focusables.length === 0) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modalBackdrop").addEventListener("click", (e) => {
+      if (e.target.id === "modalBackdrop") closeModal();
+    });
+    document.getElementById("modalCopy").addEventListener("click", async () => {
+      if (!currentModalArt?.link) return;
+      await navigator.clipboard.writeText(currentModalArt.link);
+      showToast("链接已复制，可直接导入 NotebookLM");
+    });
+    document.getElementById("modalLaterBtn").addEventListener("click", () => {
+      if (!currentModalArt) return;
+      toggleLater(currentModalArt);
+      syncModalActionButtons();
+    });
+    document.getElementById("modalFavBtn").addEventListener("click", () => {
+      if (!currentModalArt) return;
+      toggleFav(currentModalArt);
+      syncModalActionButtons();
+    });
+    document.getElementById("modalReadBtn").addEventListener("click", () => {
+      if (!currentModalArt) return;
+      const next = !isRead(currentModalArt.link);
+      markRead(currentModalArt.link, next);
+      syncModalActionButtons();
+      showToast(next ? "已标为已读" : "已标为未读");
+    });
+    document.getElementById("modalMuteSrcBtn").addEventListener("click", () => {
+      if (!currentModalArt?.source) return;
+      if (!mutedState.sources.includes(currentModalArt.source)) {
+        mutedState.sources.push(currentModalArt.source);
+        saveJson(KEYS.muted, mutedState);
+        closeModal();
+        render();
+        showToast(`已减少推荐「${currentModalArt.source}」，可在书架恢复`);
+      }
+    });
+    document.getElementById("modalMuteKwBtn").addEventListener("click", () => {
+      const kws = currentModalArt ? extractTopicKeywords(displayTitle(currentModalArt), currentModalArt.title) : [];
+      const kw = prompt("输入要屏蔽的关键词（将自动隐藏包含该词的文章）：", kws[0] || "");
+      if (kw && kw.trim()) {
+        const clean = kw.trim();
+        if (!mutedState.keywords.includes(clean)) {
+          mutedState.keywords.push(clean);
+          saveJson(KEYS.muted, mutedState);
+          closeModal();
+          render();
+          showToast(`已屏蔽关键词「${clean}」`);
+        }
+      }
+    });
+
+    async function copyLink(e, link) {
+      e.stopPropagation();
+      await navigator.clipboard.writeText(link);
+      showToast("链接已复制，可直接送入 NotebookLM");
+    }
+
+    function bindCardActivation(el, handler) {
+      el.setAttribute("tabindex", "0");
+      el.setAttribute("data-card", "1");
+      el.addEventListener("click", handler);
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          if (e.target.tagName === "BUTTON" || e.target.tagName === "A") return;
+          e.preventDefault();
+          handler();
+        }
+      });
+    }
+
+    function syncCardStates() {
+      document.querySelectorAll("[data-link]").forEach((el) => {
+        const link = el.dataset.link;
+        el.classList.toggle("is-read", isRead(link));
+        const laterBtn = el.querySelector("[data-act='later']");
+        if (laterBtn) {
+          const on = isLater(link);
+          laterBtn.classList.toggle("on", on);
+          laterBtn.textContent = on ? "✓ 稍后读" : "＋ 稍后读";
+        }
+        const favBtn = el.querySelector("[data-act='fav']");
+        if (favBtn) {
+          const on = isFav(link);
+          favBtn.classList.toggle("on", on);
+          favBtn.textContent = on ? "★ 已收藏" : "☆ 收藏";
+        }
+      });
+    }
+
+    // ============================================================
+    // 7. Hero 轮播更新 & 局部渲染（消除整页闪烁）
+    // ============================================================
+    function currentTabLabel() {
+      return TABS.find((t) => t.id === activeTab)?.label || "今日特刊";
+    }
+    function statementLabel(art) {
+      if (art.cat === "book") return "深度书评";
+      if (art.source === "Daily Nous 哲学界" || art.source === "Aeon 思想" || art.source === "HegelPd 黑格尔研究") return "哲学深读";
+      if (art.cat === "criticism" || art.source === "Sakuga Blog" || art.source === "Full Frontal") return "动画批评";
+      return "深度特稿";
+    }
+
+    function updateHeroSlide() {
+      const slide = heroSlides[heroSlideIdx];
+      if (!slide) return;
+      const imgEl = document.getElementById("heroSlideImg");
+      const badgeEl = document.getElementById("heroBadge");
+      const titleEl = document.getElementById("heroTitle");
+      const excerptEl = document.getElementById("heroExcerpt");
+      const counterEl = document.getElementById("heroCounter");
+
+      if (imgEl && slide.image) {
+        imgEl.style.opacity = "0.25";
+        setTimeout(() => {
+          imgEl.src = safeUrl(slide.image);
+          imgEl.style.display = "block";
+          imgEl.style.opacity = "1";
+        }, 120);
+      }
+      if (badgeEl) badgeEl.textContent = `${currentTabLabel()} · ${slide.source}`;
+      if (titleEl) titleEl.textContent = displayTitle(slide);
+      if (excerptEl) excerptEl.textContent = displayExcerpt(slide) || "点击展开特刊全文预览……";
+      if (counterEl) counterEl.textContent = `0${heroSlideIdx + 1} / 0${heroSlides.length}`;
+
+      document.querySelectorAll(".carousel-dot").forEach((d, idx) => {
+        d.classList.toggle("active", idx === heroSlideIdx);
+      });
+      setAmbientBackdrop(slide.image || allItems.find((a) => a.image)?.image);
+    }
+
+    function stepHero(delta) {
+      if (heroSlides.length <= 1) return;
+      heroSlideIdx = (heroSlideIdx + delta + heroSlides.length) % heroSlides.length;
+      updateHeroSlide();
+    }
+
+    // 局部渲染：AI 主编每日深潜（切换期号/补译时不重建 Hero）
+    async function ensureIssueTranslated(issue) {
+      if (!issue || !Array.isArray(issue.items)) return;
+      let changed = false;
+      await Promise.allSettled(issue.items.map(async (it) => {
+        if (it.zhTitle && !isChineseText(it.zhTitle)) {
+          it.zhTitle = await translateToZh(it.zhTitle);
+          changed = true;
+        }
+        if (it.summary && !isChineseText(it.summary)) {
+          it.summary = await translateToZh(it.summary);
+          changed = true;
+        }
+      }));
+      if (changed) renderCurationBand();
+    }
+
+    function renderCurationBand() {
+      const container = document.getElementById("curationBandMount");
+      if (!container) return;
+      const currentIssue = curationIssues[activeIssueIdx] || null;
+      if (activeTab !== "all" || !currentIssue || !Array.isArray(currentIssue.items) || currentIssue.items.length === 0) {
+        container.innerHTML = "";
+        return;
+      }
+      const issuePillsHtml = curationIssues.map((iss, idx) =>
+        `<button class="issue-pill${idx === activeIssueIdx ? " active" : ""}" data-issue-idx="${idx}" type="button">${escapeHtml(iss.issue)} · ${escapeHtml(iss.date)}</button>`
+      ).join("");
+
+      container.innerHTML = `
+        <section class="curation-band">
+          <div class="apple-sec-head" style="margin-bottom:10px;">
+            <h2 style="font-size:1.3rem;">AI 主编每日深潜 · ${escapeHtml(currentIssue.issue || "本期特辑")}</h2>
+            <span class="sub">近 30 天往期档案库（已存 ${curationIssues.length} 期）</span>
+          </div>
+          <div class="issue-archive-bar" id="issueArchiveBar">${issuePillsHtml}</div>
+          ${currentIssue.editorNote ? `<p class="curation-note">${escapeHtml(currentIssue.editorNote)}</p>` : ""}
+          <div class="curation-grid" id="curationGrid"></div>
+        </section>
+      `;
+
+      container.querySelectorAll(".issue-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeIssueIdx = Number(btn.dataset.issueIdx);
+          renderCurationBand();
+          ensureIssueTranslated(curationIssues[activeIssueIdx]);
+        });
+      });
+
+      const grid = container.querySelector("#curationGrid");
+      currentIssue.items.forEach((c) => {
+        const inferredLang = c.lang || (isChineseText(c.origTitle || "") ? "zh" : "en");
+        const artObj = {
+          title: c.origTitle || c.zhTitle,
+          zhTitle: c.zhTitle,
+          excerpt: c.summary,
+          zhExcerpt: c.summary,
+          link: c.url,
+          source: c.source,
+          pubDate: currentIssue.date,
+          lang: inferredLang,
+          image: ""
+        };
+        const card = document.createElement("article");
+        card.className = "curation-item" + (isRead(c.url) ? " is-read" : "");
+        card.dataset.link = c.url;
+        card.innerHTML = `
+          <div class="meta-line">
+            <span class="meta-source">${escapeHtml(c.tag)}</span>
+            <span>${escapeHtml(c.source)}</span>
+            <span class="read-tag">已读</span>
+          </div>
+          <h3 class="curation-title">${escapeHtml(c.zhTitle)}</h3>
+          <p class="curation-summary">${escapeHtml(c.summary)}</p>
+        `;
+        bindCardActivation(card, () => openModal(artObj));
+        grid.appendChild(card);
+      });
+    }
+
+    // 局部渲染：第四幕长文流（展开更多 / 切换隐藏已读时不重建 Hero）
+    function renderStreamSection() {
+      const streamListEl = document.getElementById("streamList");
+      const loadMoreWrap = document.getElementById("loadMoreWrap");
+      if (!streamListEl) return;
+
+      const visiblePool = hideRead ? currentStreamPool.filter((r) => !isRead(r.link)) : currentStreamPool;
+      const streamItems = visiblePool.slice(0, streamLimit);
+      const hasMore = visiblePool.length > streamLimit;
+
+      streamListEl.innerHTML = "";
+      if (streamItems.length === 0) {
+        streamListEl.innerHTML = `<div class="lib-empty" style="padding:36px 0;">当前筛选下暂无未读文章，可关闭「隐藏已读」查看全部。</div>`;
+      } else {
+        streamItems.forEach((r) => {
+          const row = document.createElement("article");
+          row.className = "stream-row" + (r.image ? "" : " text-only") + (isRead(r.link) ? " is-read" : "");
+          row.dataset.link = r.link;
+          const imgUrl = r.image ? safeUrl(r.image) : "";
+          row.innerHTML = `
+            <div>
+              <div class="meta-line">
+                <span class="meta-source">${escapeHtml(r.source)}</span>
+                ${r.lang && r.lang !== "zh" ? `<span>${escapeHtml(r.lang.toUpperCase())}→中</span>` : ""}
+                <span>${escapeHtml(formatTime(r.pubDate))}</span>
+                <span class="read-tag">已读</span>
+              </div>
+              <h3 class="stream-title">${escapeHtml(displayTitle(r))}</h3>
+              <p class="stream-excerpt">${escapeHtml(displayExcerpt(r) || "点击展开阅读摘要或跳转原文。")}</p>
+              <div class="card-actions">
+                <button class="act-btn${isLater(r.link) ? " on" : ""}" data-act="later" type="button">${isLater(r.link) ? "✓ 稍后读" : "＋ 稍后读"}</button>
+                <button class="act-btn${isFav(r.link) ? " on" : ""}" data-act="fav" type="button">${isFav(r.link) ? "★ 已收藏" : "☆ 收藏"}</button>
+                <button class="nb-text-btn" data-act="nb" type="button">+ 送入 NotebookLM</button>
+              </div>
+            </div>
+            ${imgUrl && imgUrl !== "#" ? `<img class="stream-img" src="${escapeHtml(imgUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" />` : ""}
+          `;
+          const img = row.querySelector(".stream-img");
+          if (img) img.addEventListener("error", () => { img.style.display = "none"; });
+          bindCardActivation(row, () => openModal(r));
+          row.querySelector("[data-act='later']").addEventListener("click", (e) => { e.stopPropagation(); toggleLater(r); });
+          row.querySelector("[data-act='fav']").addEventListener("click", (e) => { e.stopPropagation(); toggleFav(r); });
+          row.querySelector("[data-act='nb']").addEventListener("click", (e) => copyLink(e, r.link));
+          streamListEl.appendChild(row);
+        });
+      }
+
+      if (loadMoreWrap) {
+        loadMoreWrap.innerHTML = hasMore
+          ? `<div class="load-more-wrap"><button class="load-more-btn" id="loadMoreBtn" type="button">展开更多文章（还有 ${visiblePool.length - streamLimit} 篇）</button></div>`
+          : "";
+        const btn = document.getElementById("loadMoreBtn");
+        if (btn) {
+          btn.addEventListener("click", () => {
+            streamLimit += 16;
+            renderStreamSection();
+          });
+        }
+      }
+    }
+
+    // ============================================================
+    // 8. 书架频道（稍后读 / 收藏 / 已读 / 屏蔽词 / 备份同步）
+    // ============================================================
+    function renderLibrary(root) {
+      const tabs = [
+        { id: "later", label: `稍后读 (${laterList.length})` },
+        { id: "fav", label: `收藏夹 (${favList.length})` },
+        { id: "muted", label: `少推与屏蔽 (${mutedState.sources.length + mutedState.keywords.length})` },
+        { id: "backup", label: "数据备份与同步" }
+      ];
+
+      let bodyHtml = "";
+      if (activeLibSub === "later" || activeLibSub === "fav") {
+        const list = activeLibSub === "later" ? laterList : favList;
+        const toolbarHtml = activeLibSub === "later"
+          ? `<div class="lib-toolbar">
+               <button class="pill-btn" id="libCopyAllNb" type="button">一键批量复制全部链接进 NotebookLM</button>
+               <button class="pill-btn" id="libClearLater" type="button">清空稍后读</button>
+             </div>`
+          : `<div class="lib-toolbar">
+               <button class="pill-btn" id="libCopyAllFav" type="button">批量复制收藏链接</button>
+             </div>`;
+        bodyHtml = toolbarHtml + (list.length === 0
+          ? `<div class="lib-empty">这里还是空的。<br/>浏览画报时点击任意卡片的「＋ 稍后读」或「☆ 收藏」，即可归档到这里。</div>`
+          : `<div id="libRows"></div>`);
+      } else if (activeLibSub === "muted") {
+        const srcChips = mutedState.sources.map((s, i) =>
+          `<button class="topic-chip muted-chip" data-unmute-src="${i}" type="button">${escapeHtml(s)} <span>×</span></button>`
+        ).join("");
+        const kwChips = mutedState.keywords.map((k, i) =>
+          `<button class="topic-chip muted-chip" data-unmute-kw="${i}" type="button">${escapeHtml(k)} <span>×</span></button>`
+        ).join("");
+        bodyHtml = `
+          <div class="backup-card" style="margin-top:0;">
+            <h3 style="font-family:var(--font-serif); font-size:1.15rem;">已屏蔽来源</h3>
+            <p>点击标签即可恢复推荐。</p>
+            <div class="topic-chips">${srcChips || `<span class="stale-note">暂无屏蔽来源</span>`}</div>
+            <h3 style="font-family:var(--font-serif); font-size:1.15rem; margin-top:24px;">已屏蔽关键词</h3>
+            <p>标题或摘要包含以下词的文章将被自动隐藏。</p>
+            <div class="topic-chips">${kwChips || `<span class="stale-note">暂无屏蔽关键词</span>`}</div>
+            <form id="addMuteKwForm" style="display:flex; gap:8px; margin-top:16px; max-width:420px;">
+              <input class="drawer-input" id="addMuteKwInput" type="text" placeholder="添加屏蔽关键词……" />
+              <button class="pill-btn" type="submit">添加</button>
+            </form>
+          </div>
+        `;
+      } else {
+        bodyHtml = `
+          <div class="backup-card" style="margin-top:0;">
+            <h3 style="font-family:var(--font-serif); font-size:1.2rem;">三端数据导出 / 导入</h3>
+            <p>包含你的稍后读、收藏夹、已读记录、常用站点、屏蔽偏好、待办日程与灵感便签。导出为 JSON 文件或复制同步码，即可在电脑、手机与 iPad 之间无损迁移。</p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <button class="btn-primary" id="libExportJson" type="button">导出备份文件 (.json)</button>
+              <button class="btn-ghost" id="libImportJson" type="button">从文件导入</button>
+              <button class="btn-ghost" id="libCopySync" type="button">复制同步码</button>
+              <button class="btn-ghost" id="libPasteSync" type="button">粘贴同步码恢复</button>
+              <button class="btn-ghost" id="libClearRead" type="button">清空已读记录 (${readLinks.size})</button>
+            </div>
+          </div>
+        `;
+      }
+
+      root.innerHTML = `
+        <div class="apple-sec-head">
+          <h2>书架 · 我的阅读档案</h2>
+          <span class="sub">LIBRARY &amp; SYNC</span>
+        </div>
+        <div class="lib-tabs">
+          ${tabs.map((t) => `<button class="toggle-pill${t.id === activeLibSub ? " on" : ""}" data-libsub="${t.id}" type="button">${escapeHtml(t.label)}</button>`).join("")}
+        </div>
+        ${bodyHtml}
+      `;
+
+      root.querySelectorAll("[data-libsub]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeLibSub = btn.dataset.libsub;
+          renderLibrary(root);
+        });
+      });
+
+      if (activeLibSub === "later" || activeLibSub === "fav") {
+        const list = activeLibSub === "later" ? laterList : favList;
+        const rowsEl = document.getElementById("libRows");
+        if (rowsEl) {
+          list.forEach((item) => {
+            const row = document.createElement("article");
+            row.className = "lib-row";
+            const imgUrl = item.image ? safeUrl(item.image) : "";
+            row.innerHTML = `
+              <div>
+                <div class="meta-line">
+                  <span class="meta-source">${escapeHtml(item.source)}</span>
+                  <span>${escapeHtml(formatTime(item.pubDate || item.savedAt))}</span>
+                </div>
+                <h3 class="stream-title">${escapeHtml(displayTitle(item))}</h3>
+                <p class="stream-excerpt" style="margin-bottom:10px;">${escapeHtml(displayExcerpt(item))}</p>
+                <div class="card-actions">
+                  <a class="act-btn" href="${escapeHtml(safeUrl(item.link))}" target="_blank" rel="noopener">阅读原文 ↗</a>
+                  <button class="act-btn" data-act="nb" type="button">复制进 NotebookLM</button>
+                  <button class="act-btn" data-act="remove" type="button">移出列表</button>
+                </div>
+              </div>
+              ${imgUrl && imgUrl !== "#" ? `<img class="lib-thumb" src="${escapeHtml(imgUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" />` : ""}
+            `;
+            row.querySelector(".stream-title").addEventListener("click", () => openModal(item));
+            row.querySelector("[data-act='nb']").addEventListener("click", (e) => copyLink(e, item.link));
+            row.querySelector("[data-act='remove']").addEventListener("click", () => {
+              if (activeLibSub === "later") toggleLater(item);
+              else toggleFav(item);
+              renderLibrary(root);
+            });
+            rowsEl.appendChild(row);
+          });
+        }
+        const copyNb = document.getElementById("libCopyAllNb");
+        if (copyNb) {
+          copyNb.addEventListener("click", async () => {
+            if (laterList.length === 0) return showToast("稍后读列表为空");
+            const text = laterList.map((x) => x.link).join("\n");
+            await navigator.clipboard.writeText(text);
+            showToast(`已复制 ${laterList.length} 条链接，可直接批量粘贴进 NotebookLM`);
+          });
+        }
+        const clearLater = document.getElementById("libClearLater");
+        if (clearLater) {
+          clearLater.addEventListener("click", () => {
+            if (laterList.length === 0) return;
+            if (!confirm("确定清空全部「稍后读」吗？")) return;
+            laterList = [];
+            saveJson(KEYS.later, laterList);
+            updateNavBadges();
+            renderLibrary(root);
+            showToast("已清空稍后读");
+          });
+        }
+        const copyFav = document.getElementById("libCopyAllFav");
+        if (copyFav) {
+          copyFav.addEventListener("click", async () => {
+            if (favList.length === 0) return showToast("收藏夹为空");
+            await navigator.clipboard.writeText(favList.map((x) => `${displayTitle(x)} ${x.link}`).join("\n"));
+            showToast(`已复制 ${favList.length} 条收藏`);
+          });
+        }
+      } else if (activeLibSub === "muted") {
+        root.querySelectorAll("[data-unmute-src]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            mutedState.sources.splice(Number(btn.dataset.unmuteSrc), 1);
+            saveJson(KEYS.muted, mutedState);
+            renderLibrary(root);
+          });
+        });
+        root.querySelectorAll("[data-unmute-kw]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            mutedState.keywords.splice(Number(btn.dataset.unmuteKw), 1);
+            saveJson(KEYS.muted, mutedState);
+            renderLibrary(root);
+          });
+        });
+        const form = document.getElementById("addMuteKwForm");
+        if (form) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const inp = document.getElementById("addMuteKwInput");
+            const kw = inp.value.trim();
+            if (!kw) return;
+            if (!mutedState.keywords.includes(kw)) {
+              mutedState.keywords.push(kw);
+              saveJson(KEYS.muted, mutedState);
+            }
+            renderLibrary(root);
+          });
+        }
+      } else {
+        document.getElementById("libExportJson").addEventListener("click", exportAllData);
+        document.getElementById("libImportJson").addEventListener("click", () => document.getElementById("importFileInput").click());
+        document.getElementById("libCopySync").addEventListener("click", copySyncCode);
+        document.getElementById("libPasteSync").addEventListener("click", pasteSyncCode);
+        document.getElementById("libClearRead").addEventListener("click", () => {
+          readLinks = new Set();
+          persistRead();
+          renderLibrary(root);
+          showToast("已清空已读记录");
+        });
+      }
+    }
+
+    // ============================================================
+    // 9. 主页面渲染
+    // ============================================================
     function render() {
       const root = document.getElementById("appRoot");
-      // Make "动画批评" include both Chinese criticism AND Sakuga Blog / Full Frontal / Real Sound!
+      const startHero = document.getElementById("startHero");
+      if (startHero) {
+        startHero.style.display = activeTab === "library" ? "none" : "block";
+        startHero.classList.toggle("compact", activeTab !== "all");
+      }
+
+      if (activeTab === "library") {
+        renderLibrary(root);
+        return;
+      }
+
+      const unmutedAll = allItems.filter((a) => !isMutedItem(a));
       const list = activeTab === "all"
-        ? allItems
+        ? unmutedAll
         : (activeTab === "criticism"
-          ? allItems.filter((i) => i.cat === "criticism" || i.source === "Sakuga Blog" || i.source === "Full Frontal" || i.source === "Real Sound 映画部")
-          : allItems.filter((i) => i.cat === activeTab));
+          ? unmutedAll.filter((i) => i.cat === "criticism" || i.source === "Sakuga Blog" || i.source === "Full Frontal" || i.source === "Real Sound 映画部")
+          : unmutedAll.filter((i) => i.cat === activeTab));
+
       if (list.length === 0) {
         root.innerHTML = `<div class="loading-state">该频道暂无最新文章，请点右上角「刷新」重试。</div>`;
         return;
       }
 
-      // Build top 5 visual Hero Carousel slides
+      // Act I Hero Carousel
       const withImg = list.filter((a) => !!a.image);
       heroSlides = (withImg.length >= 2 ? withImg : list).slice(0, 5);
       if (heroSlideIdx >= heroSlides.length) heroSlideIdx = 0;
@@ -1518,24 +2666,22 @@
       const pool3 = pool2.slice(4);
 
       // Act III Statement Band
-      const stmtIdx = pool3.findIndex((a) => (a.cat === "book" || a.source === "Daily Nous 哲学界" || a.source === "Aeon 思想") && a.excerpt && a.excerpt.length > 50);
+      const stmtIdx = pool3.findIndex((a) => (a.cat === "book" || a.source === "Daily Nous 哲学界" || a.source === "Aeon 思想" || a.source === "HegelPd 黑格尔研究") && a.excerpt && a.excerpt.length > 50);
       const statementArt = stmtIdx !== -1 ? pool3[stmtIdx] : pool3[0];
       const pool4 = pool3.filter((_, i) => i !== (stmtIdx !== -1 ? stmtIdx : 0));
 
       // Act IV Stream + Wire
       const wireItems = activeTab === "all"
-        ? allItems.filter((a) => a.cat === "news" || a.cat === "intl").slice(0, 7)
+        ? unmutedAll.filter((a) => a.cat === "news" || a.cat === "intl").slice(0, 7)
         : pool4.slice(-6);
       const wireSet = new Set(activeTab === "all" ? wireItems.map((w) => w.link) : []);
-      const allStreamItems = pool4.filter((r) => !wireSet.has(r.link));
-      const streamItems = allStreamItems.slice(0, streamLimit);
-      const hasMoreStream = allStreamItems.length > streamLimit;
+      currentStreamPool = pool4.filter((r) => !wireSet.has(r.link));
 
       const dotsHtml = heroSlides.map((_, idx) =>
         `<button class="carousel-dot${idx === heroSlideIdx ? " active" : ""}" data-idx="${idx}" type="button" aria-label="第${idx + 1}张"></button>`
       ).join("");
 
-      const intlLinksHtml = INTL_DIRECT.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${s.name} ↗</a>`).join("");
+      const intlLinksHtml = INTL_DIRECT.map((s) => `<a href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener">${escapeHtml(s.name)} ↗</a>`).join("");
 
       const criticConsoleHtml = activeTab === "criticism" ? `
         <section class="critic-console">
@@ -1551,23 +2697,6 @@
         </section>
       ` : "";
 
-      const currentIssue = curationIssues[activeIssueIdx] || null;
-      const issuePillsHtml = curationIssues.length > 0 ? curationIssues.map((iss, idx) =>
-        `<button class="issue-pill${idx === activeIssueIdx ? " active" : ""}" data-issue-idx="${idx}" type="button">${iss.issue} · ${iss.date}</button>`
-      ).join("") : "";
-
-      const curationHtml = (activeTab === "all" && currentIssue && Array.isArray(currentIssue.items) && currentIssue.items.length > 0) ? `
-        <section class="curation-band">
-          <div class="apple-sec-head" style="margin-bottom:10px;">
-            <h2 style="font-size:1.3rem;">AI 主编每日深潜 · ${currentIssue.issue || "本期特辑"}</h2>
-            <span class="sub">近 30 天往期档案库（已存 ${curationIssues.length} 期）</span>
-          </div>
-          <div class="issue-archive-bar" id="issueArchiveBar">${issuePillsHtml}</div>
-          ${currentIssue.editorNote ? `<p class="curation-note">${currentIssue.editorNote}</p>` : ""}
-          <div class="curation-grid" id="curationGrid"></div>
-        </section>
-      ` : "";
-
       const archiveHtml = activeTab === "criticism" ? `
         <section class="archive-section">
           <div class="apple-sec-head">
@@ -1578,9 +2707,13 @@
         </section>
       ` : "";
 
+      const tabLabel = currentTabLabel();
+      const heroImgUrl = activeHero.image ? safeUrl(activeHero.image) : "";
+      const featImgUrl = featureEssay?.image ? safeUrl(featureEssay.image) : "";
+
       root.innerHTML = `
         <div class="apple-sec-head">
-          <h2>${activeTab === "all" ? "Top Stories · 今日特刊" : TABS.find(t => t.id === activeTab).label}</h2>
+          <h2>${activeTab === "all" ? "Top Stories · 今日特刊" : escapeHtml(tabLabel)}</h2>
           <span class="sub">${activeTab === "criticism" ? "最新批评在前 · 典藏档案在后" : "左右切换特刊大图"}</span>
         </div>
 
@@ -1588,20 +2721,20 @@
 
         <!-- ACT I: INTERACTIVE HERO CAROUSEL -->
         <article class="hero-carousel" id="heroCarousel">
-          <img class="hero-slide-img" id="heroSlideImg" src="${activeHero.image || ""}" alt="" referrerpolicy="no-referrer" onerror="this.style.display='none'" />
+          <img class="hero-slide-img" id="heroSlideImg" src="${escapeHtml(heroImgUrl === "#" ? "" : heroImgUrl)}" alt="" referrerpolicy="no-referrer" />
           <div class="hero-scrim"></div>
           ${heroSlides.length > 1 ? `
-            <button class="carousel-arrow carousel-prev" id="heroPrev" type="button" title="上一张">‹</button>
-            <button class="carousel-arrow carousel-next" id="heroNext" type="button" title="下一张">›</button>
+            <button class="carousel-arrow carousel-prev" id="heroPrev" type="button" title="上一张" aria-label="上一张">‹</button>
+            <button class="carousel-arrow carousel-next" id="heroNext" type="button" title="下一张" aria-label="下一张">›</button>
           ` : ""}
           <div class="hero-inner">
             <div class="hero-content-grid">
               <div>
-                <span class="hero-badge" id="heroBadge">今日特刊 · ${activeHero.source}</span>
-                <h1 class="hero-title" id="heroTitle">${displayTitle(activeHero)}</h1>
+                <span class="hero-badge" id="heroBadge">${escapeHtml(tabLabel)} · ${escapeHtml(activeHero.source)}</span>
+                <h1 class="hero-title" id="heroTitle">${escapeHtml(displayTitle(activeHero))}</h1>
               </div>
               <div class="hero-right">
-                <p class="hero-excerpt" id="heroExcerpt">${displayExcerpt(activeHero) || "点击展开今日特刊全文预览……"}</p>
+                <p class="hero-excerpt" id="heroExcerpt">${escapeHtml(displayExcerpt(activeHero) || "点击展开特刊全文预览……")}</p>
                 <div class="carousel-controls">
                   <div class="carousel-dots" id="heroDots">${dotsHtml}</div>
                   <span class="carousel-counter" id="heroCounter">0${heroSlideIdx + 1} / 0${heroSlides.length}</span>
@@ -1611,19 +2744,20 @@
           </div>
         </article>
 
-        ${curationHtml}
+        <div id="curationBandMount"></div>
 
         <!-- ACT II: 7 : 5 ASYMMETRIC SPLIT -->
         ${featureEssay ? `
           <section class="act-split">
-            <article class="feature-essay" id="featureEssay">
-              ${featureEssay.image ? `<div class="feature-essay-img"><img src="${featureEssay.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.style.display='none'" /></div>` : ""}
+            <article class="feature-essay${isRead(featureEssay.link) ? " is-read" : ""}" id="featureEssay" data-link="${escapeHtml(featureEssay.link)}">
+              ${featImgUrl && featImgUrl !== "#" ? `<div class="feature-essay-img"><img src="${escapeHtml(featImgUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" /></div>` : ""}
               <div class="meta-line">
-                <span class="meta-source">${featureEssay.source}</span>
-                <span>${formatTime(featureEssay.pubDate)}</span>
+                <span class="meta-source">${escapeHtml(featureEssay.source)}</span>
+                <span>${escapeHtml(formatTime(featureEssay.pubDate))}</span>
+                <span class="read-tag">已读</span>
               </div>
-              <h2 class="feature-essay-title">${displayTitle(featureEssay)}</h2>
-              <p class="feature-essay-excerpt">${displayExcerpt(featureEssay) || ""}</p>
+              <h2 class="feature-essay-title">${escapeHtml(displayTitle(featureEssay))}</h2>
+              <p class="feature-essay-excerpt">${escapeHtml(displayExcerpt(featureEssay) || "")}</p>
             </article>
 
             <div>
@@ -1638,15 +2772,16 @@
 
         <!-- ACT III: TYPOGRAPHIC STATEMENT BAND -->
         ${statementArt ? `
-          <article class="act-statement" id="actStatement">
+          <article class="act-statement${isRead(statementArt.link) ? " is-read" : ""}" id="actStatement" data-link="${escapeHtml(statementArt.link)}">
             <div>
               <div class="meta-line">
-                <span class="meta-source">深度书评 · ${statementArt.source}</span>
-                <span>${formatTime(statementArt.pubDate)}</span>
+                <span class="meta-source">${escapeHtml(statementLabel(statementArt))} · ${escapeHtml(statementArt.source)}</span>
+                <span>${escapeHtml(formatTime(statementArt.pubDate))}</span>
+                <span class="read-tag">已读</span>
               </div>
-              <h2 class="statement-title">${displayTitle(statementArt)}</h2>
+              <h2 class="statement-title">${escapeHtml(displayTitle(statementArt))}</h2>
             </div>
-            <p class="statement-excerpt">${displayExcerpt(statementArt) || "点击阅读完整书评与思想评论……"}</p>
+            <p class="statement-excerpt">${escapeHtml(displayExcerpt(statementArt) || "点击阅读完整深度评论……")}</p>
           </article>
         ` : ""}
 
@@ -1655,10 +2790,13 @@
           <div>
             <div class="apple-sec-head">
               <h2 style="font-size:1.32rem;">${activeTab === "intl" ? "域外画报（已自动中译）" : (activeTab === "book" ? "最新书评与影评" : "深度长文与书评")}</h2>
-              <span class="sub">EDITORIAL STREAM</span>
+              <div class="sec-tools">
+                <button class="toggle-pill${hideRead ? " on" : ""}" id="hideReadToggle" type="button">隐藏已读</button>
+                <span class="sub">EDITORIAL STREAM</span>
+              </div>
             </div>
             <div id="streamList"></div>
-            ${hasMoreStream ? `<div class="load-more-wrap"><button class="load-more-btn" id="loadMoreBtn" type="button">展开更多文章（还有 ${allStreamItems.length - streamLimit} 篇）</button></div>` : ""}
+            <div id="loadMoreWrap"></div>
           </div>
 
           <aside class="wire-aside">
@@ -1678,40 +2816,16 @@
         </footer>
       `;
 
-      // Bind AI Chief Editor Daily Curation & 30-Day Archive Switcher
-      document.querySelectorAll(".issue-pill").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          activeIssueIdx = Number(btn.dataset.issueIdx);
-          render();
-        });
-      });
+      // Image error handlers (no inline JS)
+      const heroImgEl = document.getElementById("heroSlideImg");
+      if (heroImgEl) heroImgEl.addEventListener("error", () => { heroImgEl.style.display = "none"; });
+      const featImgEl = root.querySelector(".feature-essay-img img");
+      if (featImgEl) featImgEl.addEventListener("error", () => { featImgEl.parentElement.style.display = "none"; });
 
-      const curationGridEl = document.getElementById("curationGrid");
-      if (curationGridEl && currentIssue && Array.isArray(currentIssue.items)) {
-        currentIssue.items.forEach((c) => {
-          const card = document.createElement("article");
-          card.className = "curation-item";
-          card.innerHTML = `
-            <div class="meta-line"><span class="meta-source">${c.tag}</span><span>${c.source}</span></div>
-            <h3 class="curation-title">${c.zhTitle}</h3>
-            <p class="curation-summary">${c.summary}</p>
-          `;
-          card.addEventListener("click", () => openModal({
-            title: c.origTitle || c.zhTitle,
-            zhTitle: c.zhTitle,
-            excerpt: c.summary,
-            zhExcerpt: c.summary,
-            link: c.url,
-            source: c.source,
-            pubDate: currentIssue.date,
-            lang: "en",
-            image: ""
-          }));
-          curationGridEl.appendChild(card);
-        });
-      }
+      // Render Curation Band locally
+      renderCurationBand();
 
-      // Bind Anime Criticism Console & Archival Library when in 'criticism' tab
+      // Anime Criticism Console & Archival Library
       if (activeTab === "criticism") {
         const criticInput = document.getElementById("criticInput");
         const presetsEl = document.getElementById("criticPresets");
@@ -1724,14 +2838,10 @@
             btn.type = "button";
             btn.className = "topic-chip";
             btn.textContent = kw;
-            btn.addEventListener("click", () => {
-              criticInput.value = kw;
-              criticInput.focus();
-            });
+            btn.addEventListener("click", () => { criticInput.value = kw; criticInput.focus(); });
             presetsEl.appendChild(btn);
           });
         }
-
         if (enginesEl) {
           CRITIC_SEARCH_ENGINES.forEach((eng) => {
             const btn = document.createElement("button");
@@ -1745,7 +2855,6 @@
             enginesEl.appendChild(btn);
           });
         }
-
         if (criticInput) {
           criticInput.addEventListener("keydown", (e) => {
             if (e.key === "Enter" && criticInput.value.trim()) {
@@ -1753,16 +2862,15 @@
             }
           });
         }
-
         if (archiveEl) {
           ARCHIVAL_CRITICISM.forEach((item) => {
             const card = document.createElement("article");
             card.className = "archive-card";
-            const linksHtml = item.links.map((l) => `<a class="archive-link" href="${l.url}" target="_blank" rel="noopener">${l.label}</a>`).join("");
+            const linksHtml = item.links.map((l) => `<a class="archive-link" href="${escapeHtml(safeUrl(l.url))}" target="_blank" rel="noopener">${escapeHtml(l.label)}</a>`).join("");
             card.innerHTML = `
-              <div class="meta-line"><span class="meta-source">${item.tag}</span></div>
-              <h3 class="archive-title">${item.title}</h3>
-              <p class="archive-desc">${item.desc}</p>
+              <div class="meta-line"><span class="meta-source">${escapeHtml(item.tag)}</span></div>
+              <h3 class="archive-title">${escapeHtml(item.title)}</h3>
+              <p class="archive-desc">${escapeHtml(item.desc)}</p>
               <div class="archive-links">${linksHtml}</div>
             `;
             archiveEl.appendChild(card);
@@ -1770,9 +2878,9 @@
         }
       }
 
-      // Hero Carousel Events (click, arrows, dots, touch swipe)
+      // Hero Carousel Events
       const carouselEl = document.getElementById("heroCarousel");
-      carouselEl.addEventListener("click", () => openModal(heroSlides[heroSlideIdx]));
+      bindCardActivation(carouselEl, () => openModal(heroSlides[heroSlideIdx]));
 
       const prevBtn = document.getElementById("heroPrev");
       const nextBtn = document.getElementById("heroNext");
@@ -1787,7 +2895,6 @@
         });
       });
 
-      // Touch swipe support for mobile & tablet
       let touchStartX = 0;
       carouselEl.addEventListener("touchstart", (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
       carouselEl.addEventListener("touchend", (e) => {
@@ -1795,174 +2902,202 @@
         if (Math.abs(dx) > 45) stepHero(dx < 0 ? 1 : -1);
       }, { passive: true });
 
-      if (featureEssay) document.getElementById("featureEssay").addEventListener("click", () => openModal(featureEssay));
-      if (statementArt) document.getElementById("actStatement").addEventListener("click", () => openModal(statementArt));
+      if (featureEssay) bindCardActivation(document.getElementById("featureEssay"), () => openModal(featureEssay));
+      if (statementArt) bindCardActivation(document.getElementById("actStatement"), () => openModal(statementArt));
 
       const railListEl = document.getElementById("railList");
       if (railListEl) {
         railPicks.forEach((p, idx) => {
           const div = document.createElement("article");
-          div.className = "rail-item";
+          div.className = "rail-item" + (isRead(p.link) ? " is-read" : "");
+          div.dataset.link = p.link;
           div.innerHTML = `
             <span class="rail-num">0${idx + 1}</span>
             <div>
-              <div class="meta-line"><span class="meta-source">${p.source}</span><span>${formatTime(p.pubDate)}</span></div>
-              <h3 class="rail-title">${displayTitle(p)}</h3>
+              <div class="meta-line"><span class="meta-source">${escapeHtml(p.source)}</span><span>${escapeHtml(formatTime(p.pubDate))}</span><span class="read-tag">已读</span></div>
+              <h3 class="rail-title">${escapeHtml(displayTitle(p))}</h3>
             </div>
           `;
-          div.addEventListener("click", () => openModal(p));
+          bindCardActivation(div, () => openModal(p));
           railListEl.appendChild(div);
         });
       }
 
-      const streamListEl = document.getElementById("streamList");
-      streamItems.forEach((r) => {
-        const row = document.createElement("article");
-        row.className = "stream-row" + (r.image ? "" : " text-only");
-        row.innerHTML = `
-          <div>
-            <div class="meta-line">
-              <span class="meta-source">${r.source}</span>
-              ${r.lang !== "zh" ? `<span>${r.lang.toUpperCase()}→中</span>` : ""}
-              <span>${formatTime(r.pubDate)}</span>
-            </div>
-            <h3 class="stream-title">${displayTitle(r)}</h3>
-            <p class="stream-excerpt">${displayExcerpt(r) || "点击展开阅读摘要或跳转原文。"}</p>
-            <button class="nb-text-btn" type="button">+ 送入 NotebookLM</button>
-          </div>
-          ${r.image ? `<img class="stream-img" src="${r.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'" />` : ""}
-        `;
-        row.addEventListener("click", () => openModal(r));
-        row.querySelector(".nb-text-btn").addEventListener("click", (e) => copyLink(e, r.link));
-        streamListEl.appendChild(row);
+      document.getElementById("hideReadToggle").addEventListener("click", (e) => {
+        hideRead = !hideRead;
+        saveJson(KEYS.hideRead, hideRead);
+        e.currentTarget.classList.toggle("on", hideRead);
+        renderStreamSection();
       });
-
-      const loadMoreBtn = document.getElementById("loadMoreBtn");
-      if (loadMoreBtn) {
-        loadMoreBtn.addEventListener("click", () => {
-          streamLimit += 16;
-          render();
-        });
-      }
+      renderStreamSection();
 
       const wireListEl = document.getElementById("wireList");
       wireItems.forEach((w) => {
         const item = document.createElement("article");
-        item.className = "wire-item";
+        item.className = "wire-item" + (isRead(w.link) ? " is-read" : "");
+        item.dataset.link = w.link;
         item.innerHTML = `
-          <div class="meta-line"><span>${w.source}</span><span>${formatTime(w.pubDate)}</span></div>
-          <div class="wire-title">${displayTitle(w)}</div>
+          <div class="meta-line"><span>${escapeHtml(w.source)}</span><span>${escapeHtml(formatTime(w.pubDate))}</span><span class="read-tag">已读</span></div>
+          <div class="wire-title">${escapeHtml(displayTitle(w))}</div>
         `;
-        item.addEventListener("click", () => openModal(w));
+        bindCardActivation(item, () => openModal(w));
         wireListEl.appendChild(item);
       });
     }
 
-    async function translateForeignItems(items) {
-      const foreign = items.filter((it) => it.lang !== "zh");
-      await Promise.allSettled(
-        foreign.map(async (it) => {
-          const [zt, ze] = await Promise.all([
-            translateToZh(it.title),
-            it.excerpt ? translateToZh(it.excerpt) : Promise.resolve("")
-          ]);
-          it.zhTitle = zt;
-          it.zhExcerpt = ze;
-        })
-      );
-      render();
-    }
-
-    async function loadAll(force = false) {
-      const cacheKey = "guanxiang_revue_cache_v4";
-      const cached = JSON.parse(localStorage.getItem(cacheKey) || "null");
-      if (!force && cached && Date.now() - cached.ts < 20 * 60 * 1000 && cached.items.length > 0) {
-        allItems = cached.items;
+    // ============================================================
+    // 10. 数据加载：优先同源 feed.json + Stale-While-Revalidate
+    // ============================================================
+    const newItemsPill = document.getElementById("newItemsPill");
+    newItemsPill.addEventListener("click", () => {
+      if (pendingFreshItems) {
+        allItems = pendingFreshItems;
+        pendingFreshItems = null;
+        newItemsPill.classList.remove("show");
+        updateGreetMeta();
         render();
-        translateForeignItems(allItems);
-        return;
+        window.scrollTo({ top: 0, behavior: "smooth" });
       }
+    });
 
-      document.getElementById("appRoot").innerHTML = `<div class="loading-state">正在编排今日特刊、德国观念论书评与动画批评……</div>`;
-
-      const settled = await Promise.allSettled(
-        SOURCES.map(async (src) => {
-          const api = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(src.url)}`;
-          const res = await fetch(api);
-          if (!res.ok) throw new Error("fail");
-          const data = await res.json();
-          if (data.status !== "ok" || !Array.isArray(data.items)) return [];
-          return data.items.slice(0, src.limit).map((it) => {
-            const art = {
-              title: it.title,
-              link: it.link,
-              pubDate: it.pubDate,
-              image: extractImage(it),
-              excerpt: cleanText(it.description || it.content).slice(0, 260),
-              source: src.name,
-              cat: src.cat,
-              lang: src.lang
-            };
-            art.taste = computeTasteScore(art);
-            return art;
-          });
-        })
-      );
-
-      const merged = [];
-      settled.forEach((r) => {
-        if (r.status === "fulfilled" && Array.isArray(r.value)) merged.push(...r.value);
-      });
-
-      const nowMs = Date.now();
-      merged.sort((a, b) => {
-        const ageA = Math.min(14, Math.max(0, (nowMs - (new Date(a.pubDate).getTime() || nowMs)) / 86400000));
-        const ageB = Math.min(14, Math.max(0, (nowMs - (new Date(b.pubDate).getTime() || nowMs)) / 86400000));
-        return ((b.taste || 0) - ageB * 4) - ((a.taste || 0) - ageA * 4);
-      });
-
-      allItems = merged;
-      if (merged.length > 0) {
-        localStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), items: merged }));
-      }
-      render();
-      translateForeignItems(allItems);
-    }
-
-    async function loadDailyCuration() {
+    async function fetchCloudFeed() {
       const urls = [
-        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/daily_curation.json?t=${Date.now()}`,
-        `./daily_curation.json?t=${Date.now()}`
+        `./feed.json?t=${Date.now()}`,
+        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/feed.json?t=${Date.now()}`
       ];
       for (const u of urls) {
         try {
           const res = await fetch(u, { cache: "no-store" });
           if (res.ok) {
             const data = await res.json();
-            if (Array.isArray(data.issues)) {
-              curationIssues = data.issues;
-            } else if (Array.isArray(data.items)) {
-              curationIssues = [data];
+            if (Array.isArray(data.items) && data.items.length > 0) {
+              return { generatedAt: data.generatedAt || "", items: data.items };
             }
-            if (activeIssueIdx >= curationIssues.length) activeIssueIdx = 0;
-            if (allItems.length > 0) render();
-            // Ensure any non-Chinese curated title/summary is translated live too
-            const activeIss = curationIssues[activeIssueIdx];
-            if (activeIss && Array.isArray(activeIss.items)) {
-              let changed = false;
-              await Promise.allSettled(activeIss.items.map(async (it) => {
-                if (it.zhTitle && !/[\u4e00-\u9fff]/.test(it.zhTitle)) {
-                  it.zhTitle = await translateToZh(it.zhTitle);
-                  changed = true;
-                }
-                if (it.summary && !/[\u4e00-\u9fff]/.test(it.summary)) {
-                  it.summary = await translateToZh(it.summary);
-                  changed = true;
-                }
-              }));
-              if (changed) render();
+          }
+        } catch {}
+      }
+      return null;
+    }
+
+    function extractImage(item) {
+      if (item.enclosure && item.enclosure.link && /\.(jpe?g|png|webp|gif)/i.test(item.enclosure.link)) return item.enclosure.link;
+      if (item.thumbnail && item.thumbnail.startsWith("http")) return item.thumbnail;
+      const html = (item.content || "") + " " + (item.description || "");
+      const m = html.match(/<img[^>]+src=["']([^"']+)["']/i);
+      if (m && m[1] && m[1].startsWith("http") && !/pixel|tracker|gravatar|emoji|icon/i.test(m[1])) return m[1];
+      return "";
+    }
+    function cleanText(html) {
+      if (!html) return "";
+      const div = document.createElement("div");
+      div.innerHTML = html;
+      div.querySelectorAll("script, style, figure").forEach((el) => el.remove());
+      return (div.textContent || div.innerText || "").replace(/\s+/g, " ").trim();
+    }
+
+    async function fetchFallbackRss2Json() {
+      const settled = await Promise.allSettled(
+        FALLBACK_SOURCES.map(async (src) => {
+          const api = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(src.url)}`;
+          const res = await fetch(api);
+          if (!res.ok) throw new Error("fail");
+          const data = await res.json();
+          if (data.status !== "ok" || !Array.isArray(data.items)) return [];
+          return data.items.slice(0, src.limit).map((it) => ({
+            title: it.title,
+            link: it.link,
+            pubDate: it.pubDate,
+            image: extractImage(it),
+            excerpt: cleanText(it.description || it.content).slice(0, 260),
+            source: src.name,
+            cat: src.cat,
+            lang: src.lang,
+            taste: 0
+          }));
+        })
+      );
+      const merged = [];
+      settled.forEach((r) => { if (r.status === "fulfilled" && Array.isArray(r.value)) merged.push(...r.value); });
+      return merged;
+    }
+
+    async function loadAll(force = false) {
+      const cached = loadJson(KEYS.cache, null);
+      const hadCache = !!(cached && Array.isArray(cached.items) && cached.items.length > 0);
+
+      // 1. Stale-While-Revalidate：有旧缓存立刻秒开，永不阻塞首屏
+      if (hadCache && allItems.length === 0) {
+        allItems = cached.items;
+        feedGeneratedAt = cached.generatedAt || "";
+        updateGreetMeta();
+        render();
+      } else if (!hadCache && allItems.length === 0) {
+        document.getElementById("appRoot").innerHTML = `<div class="loading-state">正在编排今日特刊、德国观念论书评与动画批评……</div>`;
+      }
+
+      // 2. 后台静默拉取最新 feed.json（同源优先）
+      const cloud = await fetchCloudFeed();
+      let freshItems = cloud?.items || null;
+      let freshAt = cloud?.generatedAt || "";
+
+      if (!freshItems && !hadCache) {
+        // 仅当云端 feed.json 与本地缓存都不可用时，才降级走 rss2json
+        freshItems = await fetchFallbackRss2Json();
+      }
+
+      if (!freshItems || freshItems.length === 0) {
+        if (force) showToast("刷新失败，已保留当前缓存");
+        return;
+      }
+
+      saveJson(KEYS.cache, { ts: Date.now(), generatedAt: freshAt, items: freshItems });
+      feedGeneratedAt = freshAt;
+
+      const prevTopLink = allItems[0]?.link;
+      const newTopLink = freshItems[0]?.link;
+
+      if (!hadCache || force || window.scrollY < 160 || prevTopLink === newTopLink) {
+        allItems = freshItems;
+        pendingFreshItems = null;
+        newItemsPill.classList.remove("show");
+        updateGreetMeta();
+        render();
+        if (force) showToast("已更新至最新一期");
+      } else {
+        // 用户正在下方阅读：不打断视线，弹出温和更新胶囊
+        pendingFreshItems = freshItems;
+        newItemsPill.classList.add("show");
+      }
+    }
+
+    async function loadDailyCuration() {
+      const cached = loadJson(KEYS.curationCache, null);
+      if (cached && Array.isArray(cached.issues) && cached.issues.length > 0 && curationIssues.length === 0) {
+        curationIssues = cached.issues;
+        renderQuote();
+        renderCurationBand();
+      }
+
+      // 同源优先，GitHub Raw 兜底
+      const urls = [
+        `./daily_curation.json?t=${Date.now()}`,
+        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/daily_curation.json?t=${Date.now()}`
+      ];
+      for (const u of urls) {
+        try {
+          const res = await fetch(u, { cache: "no-store" });
+          if (res.ok) {
+            const data = await res.json();
+            const issues = Array.isArray(data.issues) ? data.issues : (Array.isArray(data.items) ? [data] : []);
+            if (issues.length > 0) {
+              curationIssues = issues;
+              saveJson(KEYS.curationCache, { issues });
+              if (activeIssueIdx >= curationIssues.length) activeIssueIdx = 0;
+              renderQuote();
+              renderCurationBand();
+              ensureIssueTranslated(curationIssues[activeIssueIdx]);
+              return;
             }
-            return;
           }
         } catch {}
       }
@@ -1972,11 +3107,23 @@
     loadDailyCuration();
     loadAll(false);
 
-    // Keyboard shortcuts: Left/Right for Hero Carousel, K for Drawer, Esc to close
+    // ============================================================
+    // 11. 个人中枢抽屉 & 键盘快捷键
+    // ============================================================
     const drawerEl = document.getElementById("commandDrawer");
     const drawerBackdrop = document.getElementById("drawerBackdrop");
-    function openDrawer() { drawerEl.classList.add("open"); drawerBackdrop.classList.add("open"); }
-    function closeDrawer() { drawerEl.classList.remove("open"); drawerBackdrop.classList.remove("open"); }
+    function openDrawer() {
+      drawerEl.classList.add("open");
+      drawerBackdrop.classList.add("open");
+      drawerEl.setAttribute("aria-hidden", "false");
+      updateBodyScrollLock();
+    }
+    function closeDrawer() {
+      drawerEl.classList.remove("open");
+      drawerBackdrop.classList.remove("open");
+      drawerEl.setAttribute("aria-hidden", "true");
+      updateBodyScrollLock();
+    }
     function toggleDrawer() { drawerEl.classList.contains("open") ? closeDrawer() : openDrawer(); }
 
     document.getElementById("drawerBtn").addEventListener("click", toggleDrawer);
@@ -1987,25 +3134,30 @@
       if (e.key === "Escape") {
         closeDrawer();
         closeExplore();
-        document.getElementById("modalBackdrop").classList.remove("open");
+        closeModal();
         return;
       }
-      if (document.activeElement.tagName === "INPUT" || document.activeElement.tagName === "TEXTAREA") return;
+      const tag = document.activeElement?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
       if (e.key === "k" || e.key === "K") {
         e.preventDefault();
         toggleDrawer();
       } else if (e.key === "/") {
         e.preventDefault();
-        openExplore("");
-      } else if (e.key === "ArrowLeft") {
-        stepHero(-1);
-      } else if (e.key === "ArrowRight") {
-        stepHero(1);
+        if (activeTab === "library") {
+          openExplore("", []);
+        } else {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          mainSearch.focus();
+          mainSearch.select();
+        }
+      } else if (!isAnyOverlayOpen() && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+        stepHero(e.key === "ArrowLeft" ? -1 : 1);
       }
     });
 
     // ============================================================
-    // SPOTLIGHT TOPIC EXPLORER (任意话题深挖入口)
+    // 12. SPOTLIGHT TOPIC EXPLORER (专题深挖弹窗)
     // ============================================================
     const PRESET_TOPICS = ["德国观念论", "黑格尔", "康德美学", "东浩纪", "日本动画批评", "Science SARU", "押井守", "齐泽克"];
     const EXPLORE_PORTALS = [
@@ -2031,43 +3183,34 @@
         const clean = (kw || "").trim().replace(/^[\s:：—\-·|]+|[\s:：—\-·|]+$/g, "");
         if (clean.length >= 2 && clean.length <= 24 && !found.includes(clean)) found.push(clean);
       };
-
-      // 1. Douban "(评论: 作品名)"
       const revMatch = combined.match(/评论[:：]\s*([^)）]+)/);
       if (revMatch) add(revMatch[1]);
-
-      // 2. Bracketed titles 《...》 / 『...』 / 「...」
       const bracketRe = /[《『「]([^》』」]{2,22})[》』」]/g;
       let bm;
       while ((bm = bracketRe.exec(combined)) !== null) add(bm[1]);
-
-      // 3. Recognized thinkers, directors, studios & core concepts
       const knownRe = /(黑格尔|康德|谢林|费希特|德国观念论|齐泽克|阿多诺|本雅明|海德格尔|福柯|阿伦特|尼采|马克思|斯宾诺莎|维特根斯坦|东浩纪|拉马尔|汤浅政明|押井守|宫崎骏|庵野秀明|今敏|新海诚|细田守|夏目真悟|山田尚子|Science SARU|京都动画|京阿尼|Hegel|Kant|Schelling|Fichte|German Idealism|Zizek|Heidegger|Adorno|Benjamin|Arendt|Nietzsche|Sakuga|Madoka Magica|Ghibli|Evangelion)/gi;
       let km;
       while ((km = knownRe.exec(combined)) !== null) add(km[1]);
-
-      // 4. Split segments around colons/dashes for crisp fallback keywords
       if (found.length < 2 && zhTitle) {
         zhTitle
           .replace(/\(评论[:：][^)]+\)/g, "")
           .split(/[：:｜|——\-—，,、\?？!！]/)
           .map((s) => s.trim())
           .filter((s) => s.length >= 2 && s.length <= 16)
-          .forEach((s) => add(s));
+          .forEach(add);
       }
-
-      // 5. English proper-noun phrases fallback
       if (found.length === 0 && origTitle) {
         const eng = origTitle.match(/[A-Z][a-z]+(?:\s+[A-Z][a-z]+){0,2}/g);
         if (eng) eng.slice(0, 3).forEach(add);
       }
-
       if (found.length === 0 && zhTitle) add(zhTitle.slice(0, 12));
       return found.slice(0, 5);
     }
 
     function openExplore(prefill = "", extractedList = []) {
       exploreBackdrop.classList.add("open");
+      exploreBackdrop.setAttribute("aria-hidden", "false");
+      updateBodyScrollLock();
       exploreInput.value = prefill;
       if (extractedList.length > 0) {
         extractedWrap.style.display = "block";
@@ -2077,10 +3220,7 @@
           btn.type = "button";
           btn.className = "topic-chip";
           btn.textContent = kw;
-          btn.addEventListener("click", () => {
-            exploreInput.value = kw;
-            exploreInput.focus();
-          });
+          btn.addEventListener("click", () => { exploreInput.value = kw; exploreInput.focus(); });
           extractedChipsEl.appendChild(btn);
         });
       } else {
@@ -2088,21 +3228,26 @@
       }
       setTimeout(() => { exploreInput.focus(); exploreInput.select(); }, 40);
     }
-    function closeExplore() { exploreBackdrop.classList.remove("open"); }
+    function closeExplore() {
+      exploreBackdrop.classList.remove("open");
+      exploreBackdrop.setAttribute("aria-hidden", "true");
+      updateBodyScrollLock();
+    }
 
     document.getElementById("exploreBtn").addEventListener("click", () => openExplore("", []));
     document.getElementById("exploreClose").addEventListener("click", closeExplore);
     exploreBackdrop.addEventListener("click", (e) => { if (e.target === exploreBackdrop) closeExplore(); });
 
     document.getElementById("modalDeepDive").addEventListener("click", () => {
-      document.getElementById("modalBackdrop").classList.remove("open");
-      const kws = extractTopicKeywords(currentModalTitle, currentModalOrigTitle);
+      if (!currentModalArt) return;
+      closeModal();
+      const kws = extractTopicKeywords(displayTitle(currentModalArt), currentModalArt.title);
       openExplore(kws[0] || "", kws);
     });
-
     document.getElementById("modalBili").addEventListener("click", () => {
-      const kws = extractTopicKeywords(currentModalTitle, currentModalOrigTitle);
-      const q = kws[0] || currentModalTitle;
+      if (!currentModalArt) return;
+      const kws = extractTopicKeywords(displayTitle(currentModalArt), currentModalArt.title);
+      const q = kws[0] || displayTitle(currentModalArt);
       window.open(`https://search.bilibili.com/all?keyword=${encodeURIComponent(q)}`, "_blank", "noopener");
     });
 
@@ -2112,10 +3257,7 @@
       btn.type = "button";
       btn.className = "topic-chip";
       btn.textContent = t;
-      btn.addEventListener("click", () => {
-        exploreInput.value = t;
-        exploreInput.focus();
-      });
+      btn.addEventListener("click", () => { exploreInput.value = t; exploreInput.focus(); });
       topicChipsEl.appendChild(btn);
     });
 
@@ -2124,20 +3266,22 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "portal-btn";
-      btn.innerHTML = `<div><strong>${p.name}</strong><span>${p.sub}</span></div><span>↗</span>`;
+      btn.innerHTML = `<div><strong>${escapeHtml(p.name)}</strong><span>${escapeHtml(p.sub)}</span></div><span>↗</span>`;
       btn.addEventListener("click", () => {
         const q = exploreInput.value.trim() || "德国观念论";
         window.open(p.url(q), "_blank", "noopener");
       });
       portalGridEl.appendChild(btn);
     });
-
     exploreInput.addEventListener("keydown", (e) => {
       if (e.key === "Enter" && exploreInput.value.trim()) {
         window.open(EXPLORE_PORTALS[0].url(exploreInput.value.trim()), "_blank", "noopener");
       }
     });
 
+    // ============================================================
+    // 13. 中枢：时钟 + 带日期自动归档待办 + 便签 + 数据同步
+    // ============================================================
     function updateDrawerClock() {
       const now = new Date();
       document.getElementById("drawerClock").textContent = now.toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit", hour12: false });
@@ -2146,11 +3290,33 @@
     updateDrawerClock();
     setInterval(updateDrawerClock, 15000);
 
-    const TODO_KEY = "guanxiang_todos_v1";
-    let todos = JSON.parse(localStorage.getItem(TODO_KEY) || "[]");
+    let todos = loadJson(KEYS.todos, []);
+    // 跨天自动归档昨日及更早的已完成待办
+    (function archiveOldDoneTodos() {
+      const today = todayKey();
+      let changed = false;
+      todos = todos
+        .map((t) => {
+          if (!t.date) { changed = true; return { ...t, date: today }; }
+          return t;
+        })
+        .filter((t) => {
+          if (t.done && t.date < today) { changed = true; return false; }
+          return true;
+        });
+      if (changed) saveJson(KEYS.todos, todos);
+    })();
+
     const todoListEl = document.getElementById("todoList");
     const todoCountEl = document.getElementById("todoCount");
-    function saveTodos() { localStorage.setItem(TODO_KEY, JSON.stringify(todos)); }
+    function saveTodos() { saveJson(KEYS.todos, todos); }
+    function formatTodoWhen(dateStr) {
+      const today = todayKey();
+      if (!dateStr || dateStr === today) return "";
+      const diff = Math.round((new Date(today) - new Date(dateStr)) / 86400000);
+      if (diff === 1) return "昨日";
+      return dateStr.slice(5);
+    }
     function renderTodos() {
       todoCountEl.textContent = `${todos.filter((t) => !t.done).length} 待办`;
       if (todos.length === 0) {
@@ -2161,7 +3327,12 @@
       todos.forEach((t, idx) => {
         const row = document.createElement("div");
         row.className = "todo-item" + (t.done ? " done" : "");
-        row.innerHTML = `<button class="todo-check" type="button"></button><span class="todo-text">${t.text}</span><button class="todo-del" type="button">×</button>`;
+        const when = formatTodoWhen(t.date);
+        row.innerHTML = `
+          <button class="todo-check" type="button" aria-label="切换完成"></button>
+          <span class="todo-text">${escapeHtml(t.text)}${when ? `<span class="todo-when">${escapeHtml(when)}</span>` : ""}</span>
+          <button class="todo-del" type="button" aria-label="删除待办">×</button>
+        `;
         row.querySelector(".todo-check").addEventListener("click", () => { todos[idx].done = !todos[idx].done; saveTodos(); renderTodos(); });
         row.querySelector(".todo-del").addEventListener("click", () => { todos.splice(idx, 1); saveTodos(); renderTodos(); });
         todoListEl.appendChild(row);
@@ -2171,7 +3342,7 @@
       e.preventDefault();
       const input = document.getElementById("todoInput");
       if (!input.value.trim()) return;
-      todos.unshift({ text: input.value.trim(), done: false });
+      todos.unshift({ text: input.value.trim(), done: false, date: todayKey() });
       saveTodos();
       input.value = "";
       renderTodos();
@@ -2179,13 +3350,99 @@
     renderTodos();
 
     const memoEl = document.getElementById("drawerMemo");
-    memoEl.value = localStorage.getItem("guanxiang_memo_v1") || "";
-    memoEl.addEventListener("input", () => localStorage.setItem("guanxiang_memo_v1", memoEl.value));
+    memoEl.value = localStorage.getItem(KEYS.memo) || "";
+    memoEl.addEventListener("input", () => localStorage.setItem(KEYS.memo, memoEl.value));
     document.getElementById("copyMemoBtn").addEventListener("click", async () => {
       if (!memoEl.value.trim()) return showToast("便签还是空的");
       await navigator.clipboard.writeText(memoEl.value);
       showToast("灵感便签已复制，可直接粘贴到 NotebookLM");
     });
+
+    // 数据导出 / 导入 / 同步码
+    function buildBackupPayload() {
+      return {
+        app: "guanxiang-revue",
+        version: 2,
+        exportedAt: new Date().toISOString(),
+        data: {
+          todos,
+          memo: memoEl.value,
+          quickSites,
+          laterList,
+          favList,
+          readLinks: Array.from(readLinks),
+          mutedState,
+          theme: document.documentElement.getAttribute("data-theme") || "light"
+        }
+      };
+    }
+    function applyBackupPayload(payload) {
+      if (!payload || payload.app !== "guanxiang-revue" || !payload.data) {
+        showToast("无效的备份数据格式");
+        return false;
+      }
+      const d = payload.data;
+      if (Array.isArray(d.todos)) { todos = d.todos; saveTodos(); renderTodos(); }
+      if (typeof d.memo === "string") { memoEl.value = d.memo; localStorage.setItem(KEYS.memo, d.memo); }
+      if (Array.isArray(d.quickSites)) { quickSites = d.quickSites; saveJson(KEYS.quick, quickSites); renderQuickSites(); }
+      if (Array.isArray(d.laterList)) { laterList = d.laterList; saveJson(KEYS.later, laterList); updateNavBadges(); }
+      if (Array.isArray(d.favList)) { favList = d.favList; saveJson(KEYS.fav, favList); }
+      if (Array.isArray(d.readLinks)) { readLinks = new Set(d.readLinks); persistRead(); }
+      if (d.mutedState) { mutedState = d.mutedState; saveJson(KEYS.muted, mutedState); }
+      if (d.theme === "light" || d.theme === "dark") applyTheme(d.theme, true);
+      render();
+      showToast("三端数据已导入并同步生效");
+      return true;
+    }
+    function exportAllData() {
+      const blob = new Blob([JSON.stringify(buildBackupPayload(), null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `guanxiang-revue-backup-${todayKey()}.json`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast("已导出备份 JSON 文件");
+    }
+    async function copySyncCode() {
+      const str = JSON.stringify(buildBackupPayload());
+      await navigator.clipboard.writeText(str);
+      showToast("同步码已复制，在另一台设备点「粘贴同步码」即可");
+    }
+    function pasteSyncCode() {
+      const raw = prompt("请粘贴从另一台设备复制的观象同步码（JSON）：");
+      if (!raw || !raw.trim()) return;
+      try {
+        applyBackupPayload(JSON.parse(raw.trim()));
+      } catch {
+        showToast("同步码解析失败，请确认完整复制");
+      }
+    }
+
+    document.getElementById("drawerExportBtn").addEventListener("click", exportAllData);
+    document.getElementById("drawerImportBtn").addEventListener("click", () => document.getElementById("importFileInput").click());
+    document.getElementById("drawerCopySyncBtn").addEventListener("click", copySyncCode);
+    document.getElementById("drawerPasteSyncBtn").addEventListener("click", pasteSyncCode);
+    document.getElementById("importFileInput").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try { applyBackupPayload(JSON.parse(String(reader.result || ""))); }
+        catch { showToast("JSON 文件解析失败"); }
+        e.target.value = "";
+      };
+      reader.readAsText(file);
+    });
+
+    // ============================================================
+    // 14. 注册 PWA Service Worker
+    // ============================================================
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
   </script>
 </body>
 </html>

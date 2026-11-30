@@ -1,0 +1,41 @@
+name: Feed Refresh (every 2 hours)
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writer
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build pre-translated feed.json
+        run: node scripts/build_feed.mjs
+
+      - name: Commit and push feed.json
+        run: |
+          git config user.name "Guanxiang Revue Bot"
+          git config user.email "bot@guanxiang-revue.local"
+          git add feed.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: feed refresh $(date -u +'%Y-%m-%dT%H:%M')"
+            git pull --rebase origin main
+            git push
+          fi
