@@ -1,30 +1,28 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.8-flash";
 const CURATION_PATH = path.resolve(process.cwd(), "daily_curation.json");
 
-if (!GEMINI_API_KEY) {
-  console.error("Missing GEMINI_API_KEY environment variable.");
-  process.exit(1);
-}
-
-// High-signal global feeds across German Idealism, Philosophy, Anime & Otaku Criticism, and Book Reviews
 const FEEDS = [
-  { source: "HegelPd · 帕多瓦黑格尔研究中心", lang: "en", url: "https://www.hegelpd.it/feed/" },
-  { source: "NDPR · 圣母大学哲学书评", lang: "en", url: "https://ndpr.nd.edu/feed/" },
-  { source: "Daily Nous · 国际哲学界", lang: "en", url: "https://dailynous.com/feed/" },
-  { source: "Aeon Philosophy", lang: "en", url: "https://aeon.co/feed.rss" },
-  { source: "Noema Magazine", lang: "en", url: "https://www.noemamag.com/feed/" },
-  { source: "Sakuga Blog · 日本动画作画批评", lang: "en", url: "https://blog.sakugabooru.com/feed/" },
-  { source: "Full Frontal · 动画深度访谈", lang: "en", url: "https://fullfrontal.moe/feed/" },
-  { source: "Real Sound 映画部", lang: "ja", url: "https://realsound.jp/movie/feed" },
-  { source: "MUBI Notebook · 影像美学", lang: "en", url: "https://mubi.com/notebook/posts.rss" },
-  { source: "Anime Feminist · 动画文化批评", lang: "en", url: "https://www.animefeminist.com/feed/" },
-  { source: "豆瓣最受欢迎书评", lang: "zh", url: "https://www.douban.com/feed/review/book" },
-  { source: "机核 GCORES", lang: "zh", url: "https://www.gcores.com/rss" }
+  { source: "HegelPd · 帕多瓦黑格尔研究中心", group: "phil", lang: "en", url: "https://www.hegelpd.it/feed/" },
+  { source: "NDPR · 圣母大学哲学书评", group: "phil", lang: "en", url: "https://ndpr.nd.edu/feed/" },
+  { source: "Daily Nous · 国际哲学界", group: "phil", lang: "en", url: "https://dailynous.com/feed/" },
+  { source: "Aeon Philosophy", group: "phil", lang: "en", url: "https://aeon.co/feed.rss" },
+  { source: "Noema Magazine", group: "phil", lang: "en", url: "https://www.noemamag.com/feed/" },
+  { source: "豆瓣最受欢迎书评", group: "phil", lang: "zh", url: "https://www.douban.com/feed/review/book" },
+  { source: "Sakuga Blog · 日本动画作画批评", group: "anime", lang: "en", url: "https://blog.sakugabooru.com/feed/" },
+  { source: "Full Frontal · 动画深度访谈", group: "anime", lang: "en", url: "https://fullfrontal.moe/feed/" },
+  { source: "Real Sound 映画部", group: "anime", lang: "ja", url: "https://realsound.jp/movie/feed" },
+  { source: "MUBI Notebook · 影像美学", group: "anime", lang: "en", url: "https://mubi.com/notebook/posts.rss" },
+  { source: "Anime Feminist · 动画文化批评", group: "anime", lang: "en", url: "https://www.animefeminist.com/feed/" },
+  { source: "机核 GCORES", group: "anime", lang: "zh", url: "https://www.gcores.com/rss" }
 ];
+
+const BOOST_IDEALISM = /hegel|kant|schelling|fichte|idealism|dialectic|philosophy|metaphysics|subjectivity|adorno|benjamin|zizek|heidegger|黑格尔|康德|谢林|观念论|哲学|思想|社会|现代性|书评/i;
+const BOOST_ANIME = /anime|sakuga|otaku|manga|animation|director|studio|oshii|otomo|kon|yuasa|ghibli|アニメ|監督|作画|映画|动画|番剧|剧场版|监督|御宅|东浩纪|宇野常宽/i;
+const DOWNWEIGHT = /neuroscience|brain|architecture|dinosaur|fossil|smartphone|gpu|ps5|手游|氪金|显卡|越狱/i;
 
 function stripCdata(s = "") {
   return s.replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/i, "$1").trim();
@@ -63,7 +61,7 @@ function parseRssOrAtom(xml, feedMeta) {
     const link = stripHtml(extractTag(block, "link"));
     const desc = stripHtml(extractTag(block, "description") || extractTag(block, "content:encoded")).slice(0, 320);
     if (title && link && link.startsWith("http")) {
-      items.push({ source: feedMeta.source, lang: feedMeta.lang, title, url: link, excerpt: desc });
+      items.push({ source: feedMeta.source, group: feedMeta.group, lang: feedMeta.lang, title, url: link, excerpt: desc });
     }
   }
   if (items.length === 0) {
@@ -73,7 +71,7 @@ function parseRssOrAtom(xml, feedMeta) {
       const link = extractAtomLink(block);
       const desc = stripHtml(extractTag(block, "summary") || extractTag(block, "content")).slice(0, 320);
       if (title && link && link.startsWith("http")) {
-        items.push({ source: feedMeta.source, lang: feedMeta.lang, title, url: link, excerpt: desc });
+        items.push({ source: feedMeta.source, group: feedMeta.group, lang: feedMeta.lang, title, url: link, excerpt: desc });
       }
     }
   }
@@ -86,7 +84,7 @@ async function fetchFeed(feed) {
   try {
     const res = await fetch(feed.url, {
       signal: ctrl.signal,
-      headers: { "User-Agent": "GuanxiangRevueCurator/1.0 (+https://guanxiang-revue-hub.netlify.app)" }
+      headers: { "User-Agent": "GuanxiangRevueCurator/1.0" }
     });
     if (!res.ok) return [];
     const xml = await res.text();
@@ -103,125 +101,132 @@ function getBeijingDate() {
   return now.toISOString().slice(0, 10);
 }
 
-async function listAvailableModels() {
+async function translateFreeZh(text) {
+  if (!text || !text.trim()) return "";
   try {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(GEMINI_API_KEY)}`);
-    if (!res.ok) return [];
+    const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=${encodeURIComponent(text.slice(0, 400))}`;
+    const res = await fetch(url);
+    if (!res.ok) return text;
     const data = await res.json();
-    return (data.models || [])
-      .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes("generateContent"))
-      .map((m) => m.name.replace(/^models\//, ""))
-      .filter((name) => /gemini/i.test(name) && !/embedding|vision|tts|image|audio|aqa/i.test(name));
+    return Array.isArray(data?.[0]) ? data[0].map((seg) => seg[0]).join("") : text;
   } catch {
-    return [];
+    return text;
   }
 }
 
-async function curateWithGemini(candidates, todayStr, issueLabel) {
+function scoreCandidate(c) {
+  const text = `${c.title} ${c.excerpt} ${c.source}`;
+  let s = 0;
+  if (BOOST_IDEALISM.test(text)) s += 45;
+  if (BOOST_ANIME.test(text)) s += 42;
+  if (c.source.includes("HegelPd") || c.source.includes("NDPR") || c.source.includes("Sakuga") || c.source.includes("Full Frontal")) s += 20;
+  if (DOWNWEIGHT.test(text)) s -= 40;
+  if (c.excerpt && c.excerpt.length > 80) s += 8;
+  return s;
+}
+
+async function tryGeminiCuration(candidates, todayStr, issueLabel) {
+  if (!GEMINI_API_KEY) return null;
   const numbered = candidates
     .map((c, idx) => `[${idx}] (${c.source}) ${c.title}\nURL: ${c.url}\nExcerpt: ${c.excerpt || "N/A"}`)
     .join("\n\n");
 
-  const prompt = `你是高端人文与动画批评画报《观象 REVUE》的主编。
-请从下方候选文章池中，精选出 **6 篇最有思想深度、最值得精读的文章**。
-
-【选稿偏好（极重要）】：
-1. 优先选择：德国观念论（康德、黑格尔、谢林、费希特）、当代欧陆哲学、社会与文化评论、日本动画深度批评（作画/演出/监督访谈/美学）、御宅族文化理论（如东浩纪、宇野常宽、媒介理论）、深度文学/人文书评。
-2. 尽量避免：纯手游促销、数码硬件参数评测、娱乐八卦、神经科学/纯理工科普。
-3. 兼顾平衡：尽量 2–3 篇哲学/德国观念论/深度书评 + 3–4 篇动画/影像/御宅文化深度批评。
-
-【输出要求（严格 JSON，不要包含 Markdown 代码块之外的多余解释）】：
-- 每一篇必须提供：
-  - "id": 候选列表中的整数编号（必须是下方真实存在的编号）
-  - "tag": 精炼的中文栏目标签（如 "德国观念论 · 新书评"、"动画美学 · 作画批评"）
-  - "zhTitle": 信达雅、有杂志格调的中文标题（外语文章必须翻译为流畅中文）
-  - "summary": 110–170 字高质量中文深度导读，点出文章的核心问题意识与精彩论点
-- 另外提供一句 50–80 字的 "editorNote"（本期卷首导语）。
-
-输出严格遵循此 JSON 结构：
-{
-  "editorNote": "...",
-  "selected": [
-    { "id": 0, "tag": "...", "zhTitle": "...", "summary": "..." }
-  ]
-}
-
-今日日期：${todayStr}（${issueLabel}）
-候选文章池：
+  const prompt = `你是高端人文与动画批评画报《观象 REVUE》的主编。请从下方候选池精选 6 篇（3 篇哲学/德国观念论/深度书评 + 3 篇动画/影像/御宅批评），输出严格 JSON：
+{"editorNote":"50-80字中文导语","selected":[{"id":0,"tag":"简短中文标签","zhTitle":"信达雅中文标题","summary":"120-160字中文深度导读"}]}
+今日：${todayStr}（${issueLabel}）
+候选池：
 ${numbered}`;
 
-  const bodyStr = JSON.stringify({
-    contents: [{ role: "user", parts: [{ text: prompt }] }],
-    generationConfig: {
-      temperature: 0.4,
-      responseMimeType: "application/json"
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  try {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.4, responseMimeType: "application/json" }
+      })
+    });
+    if (!res.ok) {
+      console.log(`Gemini API returned ${res.status}; seamlessly switching to built-in editorial curator.`);
+      return null;
     }
-  });
-
-  const discovered = await listAvailableModels();
-  const flashModels = discovered.filter((m) => /flash/i.test(m));
-  const proModels = discovered.filter((m) => /pro/i.test(m) && !/flash/i.test(m));
-  const modelQueue = [...new Set([GEMINI_MODEL, ...flashModels, ...proModels])].slice(0, 6);
-  console.log("Model fallback queue:", modelQueue.join(" -> "));
-
-  let data = null;
-  let lastErr = "";
-  for (const model of modelQueue) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-    for (let attempt = 1; attempt <= 2; attempt++) {
-      console.log(`Calling ${model} (attempt ${attempt}/2)...`);
-      const res = await fetch(endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: bodyStr
+    const data = await res.json();
+    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+    const parsed = JSON.parse(rawText.replace(/^```json\s*/i, "").replace(/```\s*$/i, "").trim());
+    const items = [];
+    for (const sel of (parsed.selected || []).slice(0, 6)) {
+      const cand = candidates[Number(sel.id)];
+      if (!cand) continue;
+      items.push({
+        tag: sel.tag || "深度精选",
+        source: cand.source,
+        zhTitle: sel.zhTitle || cand.title,
+        origTitle: cand.title,
+        summary: sel.summary || cand.excerpt,
+        url: cand.url
       });
-      if (res.ok) {
-        data = await res.json();
-        console.log(`Succeeded with model: ${model}`);
-        break;
-      }
-      lastErr = `${model} (${res.status}): ${await res.text()}`;
-      if ((res.status === 429 || res.status === 503 || res.status === 500) && attempt < 2) {
-        console.log(`${model} busy (${res.status}), waiting 12s before retry...`);
-        await new Promise((r) => setTimeout(r, 12000));
-        continue;
-      }
-      console.log(`Switching away from ${model} due to ${res.status}`);
-      break;
     }
-    if (data) break;
+    if (items.length < 4) return null;
+    return {
+      issue: issueLabel,
+      date: todayStr,
+      editorNote: parsed.editorNote || "本期由 AI 主编精选并精译，聚焦德国观念论、深度书评与日本动画批评。",
+      items
+    };
+  } catch (e) {
+    console.log(`Gemini API unavailable (${e.message}); seamlessly switching to built-in editorial curator.`);
+    return null;
   }
+}
 
-  if (!data) {
-    throw new Error(`All Gemini models failed. Last error: ${lastErr}`);
+async function curateFallback(candidates, todayStr, issueLabel) {
+  const scored = candidates.map((c) => ({ ...c, _score: scoreCandidate(c) }));
+  scored.sort((a, b) => b._score - a._score);
+
+  // Pick balanced 3 philosophy/book + 3 anime/film criticism from distinct sources
+  const picked = [];
+  const usedSources = new Map();
+  const pickFrom = (group, count) => {
+    for (const c of scored) {
+      if (picked.length >= 6) break;
+      if (c.group !== group) continue;
+      const sc = usedSources.get(c.source) || 0;
+      if (sc >= 2) continue;
+      picked.push(c);
+      usedSources.set(c.source, sc + 1);
+      if (picked.filter((p) => p.group === group).length >= count) break;
+    }
+  };
+
+  pickFrom("phil", 3);
+  pickFrom("anime", 3);
+  for (const c of scored) {
+    if (picked.length >= 6) break;
+    if (!picked.includes(c)) picked.push(c);
   }
-
-  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-  const cleaned = rawText.replace(/^```json\s*/i, "").replace(/```\s*$/i, "").trim();
-  const parsed = JSON.parse(cleaned);
 
   const items = [];
-  for (const sel of (parsed.selected || []).slice(0, 6)) {
-    const cand = candidates[Number(sel.id)];
-    if (!cand) continue;
+  for (const c of picked) {
+    const isForeign = c.lang !== "zh";
+    const zhTitle = isForeign ? await translateFreeZh(c.title) : c.title;
+    const rawExcerpt = c.excerpt || "点击阅读原文查看完整深度评析（支持双语对照精读）。";
+    const zhSummary = isForeign ? await translateFreeZh(rawExcerpt) : rawExcerpt;
+    const tag = c.group === "phil" ? "哲学 · 思想与书评" : "动画批评 · 影像美学";
     items.push({
-      tag: sel.tag || "深度精选",
-      source: cand.source,
-      zhTitle: sel.zhTitle || cand.title,
-      origTitle: cand.title,
-      summary: sel.summary || cand.excerpt,
-      url: cand.url // Strictly verified exact permalink from RSS!
+      tag,
+      source: c.source,
+      zhTitle,
+      origTitle: c.title,
+      summary: zhSummary,
+      url: c.url
     });
-  }
-
-  if (items.length === 0) {
-    throw new Error("Gemini returned 0 valid selected items.");
   }
 
   return {
     issue: issueLabel,
     date: todayStr,
-    editorNote: parsed.editorNote || "本期由 AI 主编自动深潜并精译，聚焦德国观念论、深度书评与日本动画批评。",
+    editorNote: "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
     items
   };
 }
@@ -234,7 +239,6 @@ async function main() {
   const issues = Array.isArray(existing.issues) ? existing.issues : [];
   const todayStr = getBeijingDate();
 
-  // Avoid duplicate issue for the exact same Beijing date unless FORCE_UPDATE=1
   if (issues[0]?.date === todayStr && process.env.FORCE_UPDATE !== "1") {
     console.log(`Issue for ${todayStr} already exists. Skipping.`);
     return;
@@ -263,17 +267,21 @@ async function main() {
 
   console.log(`Collected ${pool.length} fresh unseen candidate articles.`);
   if (pool.length < 4) {
-    console.log("Not enough fresh unseen articles today; keeping existing archive.");
+    console.log("Not enough fresh unseen articles today.");
     return;
   }
 
   const nextNum = issues.length + 1;
   const issueLabel = `第 ${String(nextNum).padStart(2, "0")} 期`;
-  const newIssue = await curateWithGemini(pool.slice(0, 48), todayStr, issueLabel);
+
+  let newIssue = await tryGeminiCuration(pool.slice(0, 42), todayStr, issueLabel);
+  if (!newIssue) {
+    console.log("Running built-in taste curator + free Chinese translator...");
+    newIssue = await curateFallback(pool, todayStr, issueLabel);
+  }
 
   const updatedIssues = [newIssue, ...issues].slice(0, existing.maxIssues || 30);
-  const out = { maxIssues: 30, issues: updatedIssues };
-  fs.writeFileSync(CURATION_PATH, JSON.stringify(out, null, 2) + "\n", "utf8");
+  fs.writeFileSync(CURATION_PATH, JSON.stringify({ maxIssues: 30, issues: updatedIssues }, null, 2) + "\n", "utf8");
   console.log(`Successfully published ${issueLabel} (${todayStr}) with ${newIssue.items.length} curated articles.`);
 }
 
