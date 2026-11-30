@@ -137,24 +137,39 @@ async function curateWithGemini(candidates, todayStr, issueLabel) {
 ${numbered}`;
 
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-  const res = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.4,
-        responseMimeType: "application/json"
-      }
-    })
+  const bodyStr = JSON.stringify({
+    contents: [{ role: "user", parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.4,
+      responseMimeType: "application/json"
+    }
   });
 
-  if (!res.ok) {
+  let data = null;
+  const maxAttempts = 5;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: bodyStr
+    });
+
+    if (res.ok) {
+      data = await res.json();
+      break;
+    }
+
     const errText = await res.text();
+    const retryable = res.status === 429 || res.status === 500 || res.status === 503;
+    if (retryable && attempt < maxAttempts) {
+      const waitSec = attempt * 15;
+      console.log(`Gemini API busy (${res.status}), retrying in ${waitSec}s (attempt ${attempt}/${maxAttempts})...`);
+      await new Promise((r) => setTimeout(r, waitSec * 1000));
+      continue;
+    }
     throw new Error(`Gemini API error ${res.status}: ${errText}`);
   }
 
-  const data = await res.json();
   const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
   const cleaned = rawText.replace(/^```json\s*/i, "").replace(/```\s*$/i, "").trim();
   const parsed = JSON.parse(cleaned);
