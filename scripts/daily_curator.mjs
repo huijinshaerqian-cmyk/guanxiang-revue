@@ -9,16 +9,28 @@ const FEEDS = [
   { source: "HegelPd · 帕多瓦黑格尔研究中心", group: "phil", lang: "en", url: "https://www.hegelpd.it/feed/" },
   { source: "NDPR · 圣母大学哲学书评", group: "phil", lang: "en", url: "https://ndpr.nd.edu/feed/" },
   { source: "Daily Nous · 国际哲学界", group: "phil", lang: "en", url: "https://dailynous.com/feed/" },
+  { source: "APA Blog · 美国哲学学会", group: "phil", lang: "en", url: "https://blog.apaonline.org/feed/" },
+  { source: "e-flux · 当代理论与艺术批评", group: "phil", lang: "en", url: "https://www.e-flux.com/rss/" },
   { source: "Aeon Philosophy", group: "phil", lang: "en", url: "https://aeon.co/feed.rss" },
+  { source: "Psyche · 哲学与心灵", group: "phil", lang: "en", url: "https://psyche.co/feed" },
   { source: "Noema Magazine", group: "phil", lang: "en", url: "https://www.noemamag.com/feed/" },
   { source: "豆瓣最受欢迎书评", group: "phil", lang: "zh", url: "https://www.douban.com/feed/review/book" },
+  { source: "豆瓣热门影评", group: "anime", lang: "zh", url: "https://www.douban.com/feed/review/movie" },
   { source: "Sakuga Blog · 日本动画作画批评", group: "anime", lang: "en", url: "https://blog.sakugabooru.com/feed/" },
   { source: "Full Frontal · 动画深度访谈", group: "anime", lang: "en", url: "https://fullfrontal.moe/feed/" },
   { source: "Real Sound 映画部", group: "anime", lang: "ja", url: "https://realsound.jp/movie/feed" },
   { source: "MUBI Notebook · 影像美学", group: "anime", lang: "en", url: "https://mubi.com/notebook/posts.rss" },
+  { source: "Cartoon Brew · 全球动画评论", group: "anime", lang: "en", url: "https://www.cartoonbrew.com/feed" },
   { source: "Anime Feminist · 动画文化批评", group: "anime", lang: "en", url: "https://www.animefeminist.com/feed/" },
-  { source: "机核 GCORES", group: "anime", lang: "zh", url: "https://www.gcores.com/rss" }
+  { source: "Anime News Network", group: "anime", lang: "en", url: "https://www.animenewsnetwork.com/all/rss.xml" },
+  { source: "机核 GCORES", group: "anime", lang: "zh", url: "https://www.gcores.com/rss" },
+  { source: "游研社", group: "anime", lang: "zh", url: "https://www.yystv.cn/rss/feed" },
+  { source: "巴哈姆特 GNN", group: "anime", lang: "zh", url: "https://gnn.gamer.com.tw/rss.xml" }
 ];
+
+function hasChinese(str = "") {
+  return /[\u4e00-\u9fff]/.test(str);
+}
 
 const BOOST_IDEALISM = /hegel|kant|schelling|fichte|idealism|dialectic|philosophy|metaphysics|subjectivity|adorno|benjamin|zizek|heidegger|黑格尔|康德|谢林|观念论|哲学|思想|社会|现代性|书评/i;
 const BOOST_ANIME = /anime|sakuga|otaku|manga|animation|director|studio|oshii|otomo|kon|yuasa|ghibli|アニメ|監督|作画|映画|动画|番剧|剧场版|监督|御宅|东浩纪|宇野常宽/i;
@@ -158,12 +170,16 @@ ${numbered}`;
     for (const sel of (parsed.selected || []).slice(0, 6)) {
       const cand = candidates[Number(sel.id)];
       if (!cand) continue;
+      let zhTitle = sel.zhTitle || cand.title;
+      let summary = sel.summary || cand.excerpt;
+      if (!hasChinese(zhTitle)) zhTitle = await translateFreeZh(zhTitle);
+      if (summary && !hasChinese(summary)) summary = await translateFreeZh(summary);
       items.push({
         tag: sel.tag || "深度精选",
         source: cand.source,
-        zhTitle: sel.zhTitle || cand.title,
+        zhTitle,
         origTitle: cand.title,
-        summary: sel.summary || cand.excerpt,
+        summary,
         url: cand.url
       });
     }

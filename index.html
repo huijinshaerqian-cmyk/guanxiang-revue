@@ -1079,6 +1079,7 @@
         <div class="modal-text" id="modalText"></div>
         <div class="modal-actions">
           <a class="btn-primary" id="modalOriginal" href="#" target="_blank" rel="noopener">阅读原文 ↗</a>
+          <button class="btn-ghost" id="modalBili" type="button">去 B 站搜视频 ↗</button>
           <button class="btn-ghost" id="modalCopy" type="button">送入 NotebookLM</button>
           <button class="btn-ghost" id="modalDeepDive" type="button">深挖该话题 ↗</button>
         </div>
@@ -1411,14 +1412,14 @@
     const CRITIC_PRESETS = ["穹庐下的魔女", "东浩纪", "宇野常宽", "攻壳机动队", "阿基拉", "Science SARU", "押井守", "新世纪福音战士", "世界系", "今敏"];
 
     const CRITIC_SEARCH_ENGINES = [
+      { name: "B 站动画解析 / 切片 ↗", url: (q) => `https://search.bilibili.com/all?keyword=${encodeURIComponent(q)}` },
       { name: "豆瓣深度长评 ↗", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(`site:douban.com/review ${q}`)}` },
       { name: "Bangumi 日志批评 ↗", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(`site:bgm.tv/blog ${q}`)}` },
       { name: "微信深度特刊 ↗", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(`site:mp.weixin.qq.com ${q} 动画 批评 OR 环球银幕 OR 学术趴`)}` },
       { name: "Sakuga Blog ↗", url: (q) => `https://blog.sakugabooru.com/?s=${encodeURIComponent(q)}` },
       { name: "Full Frontal ↗", url: (q) => `https://fullfrontal.moe/?s=${encodeURIComponent(q)}` },
       { name: "Real Sound 日评 ↗", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(`site:realsound.jp ${q}`)}` },
-      { name: "知乎 / 机核长文 ↗", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(`(site:zhihu.com OR site:gcores.com) ${q} 动画 批评`)}` },
-      { name: "Perplexity 批评综述 ↗", url: (q) => `https://www.perplexity.ai/search?q=${encodeURIComponent(`${q} 日本动画批评 文化理论 分析`)}` }
+      { name: "知乎 / 机核长文 ↗", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(`(site:zhihu.com OR site:gcores.com) ${q} 动画 批评`)}` }
     ];
 
     const ARCHIVAL_CRITICISM = [
@@ -1945,6 +1946,22 @@
             }
             if (activeIssueIdx >= curationIssues.length) activeIssueIdx = 0;
             if (allItems.length > 0) render();
+            // Ensure any non-Chinese curated title/summary is translated live too
+            const activeIss = curationIssues[activeIssueIdx];
+            if (activeIss && Array.isArray(activeIss.items)) {
+              let changed = false;
+              await Promise.allSettled(activeIss.items.map(async (it) => {
+                if (it.zhTitle && !/[\u4e00-\u9fff]/.test(it.zhTitle)) {
+                  it.zhTitle = await translateToZh(it.zhTitle);
+                  changed = true;
+                }
+                if (it.summary && !/[\u4e00-\u9fff]/.test(it.summary)) {
+                  it.summary = await translateToZh(it.summary);
+                  changed = true;
+                }
+              }));
+              if (changed) render();
+            }
             return;
           }
         } catch {}
@@ -1993,13 +2010,13 @@
     const PRESET_TOPICS = ["德国观念论", "黑格尔", "康德美学", "东浩纪", "日本动画批评", "Science SARU", "押井守", "齐泽克"];
     const EXPLORE_PORTALS = [
       { name: "Google 全网深挖（默认回车）", sub: "最精准的全球网页、批评与资讯搜索", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(q)}` },
+      { name: "Bilibili 哔哩哔哩视频", sub: "直达动画解析、作画鉴赏与哲学公开课", url: (q) => `https://search.bilibili.com/all?keyword=${encodeURIComponent(q)}` },
       { name: "Google Scholar 学术", sub: "全球哲学论文、德国观念论与动画研究文献", url: (q) => `https://scholar.google.com/scholar?q=${encodeURIComponent(q)}` },
       { name: "豆瓣读书 · 书评", sub: "中文书评、译本口碑与思想书单", url: (q) => `https://search.douban.com/book/subject_search?search_text=${encodeURIComponent(q)}` },
       { name: "Bangumi 番组计划", sub: "动画条目、Staff 表与深度日志", url: (q) => `https://bgm.tv/subject_search/${encodeURIComponent(q)}` },
       { name: "SEP 斯坦福哲学百科", sub: "最权威哲学概念词条", url: (q) => `https://plato.stanford.edu/search/searcher.py?query=${encodeURIComponent(q)}` },
       { name: "PhilPapers 哲学论文", sub: "德国观念论与最新期刊文献", url: (q) => `https://philpapers.org/s/${encodeURIComponent(q)}` },
-      { name: "Sakuga Blog", sub: "日本动画作画与演出深度批评", url: (q) => `https://blog.sakugabooru.com/?s=${encodeURIComponent(q)}` },
-      { name: "Google 微信深度特刊", sub: "搜《环球银幕》《动画学术趴》等公众号长文", url: (q) => `https://www.google.com/search?q=${encodeURIComponent(`site:mp.weixin.qq.com ${q}`)}` }
+      { name: "Sakuga Blog", sub: "日本动画作画与演出深度批评", url: (q) => `https://blog.sakugabooru.com/?s=${encodeURIComponent(q)}` }
     ];
 
     const exploreBackdrop = document.getElementById("exploreBackdrop");
@@ -2081,6 +2098,12 @@
       document.getElementById("modalBackdrop").classList.remove("open");
       const kws = extractTopicKeywords(currentModalTitle, currentModalOrigTitle);
       openExplore(kws[0] || "", kws);
+    });
+
+    document.getElementById("modalBili").addEventListener("click", () => {
+      const kws = extractTopicKeywords(currentModalTitle, currentModalOrigTitle);
+      const q = kws[0] || currentModalTitle;
+      window.open(`https://search.bilibili.com/all?keyword=${encodeURIComponent(q)}`, "_blank", "noopener");
     });
 
     const topicChipsEl = document.getElementById("topicChips");
