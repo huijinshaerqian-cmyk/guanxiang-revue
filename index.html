@@ -1929,19 +1929,26 @@
     }
 
     async function loadDailyCuration() {
-      try {
-        const res = await fetch(`./daily_curation.json?t=${Date.now()}`, { cache: "no-store" });
-        if (res.ok) {
-          const data = await res.json();
-          if (Array.isArray(data.issues)) {
-            curationIssues = data.issues;
-          } else if (Array.isArray(data.items)) {
-            curationIssues = [data];
+      const urls = [
+        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/daily_curation.json?t=${Date.now()}`,
+        `./daily_curation.json?t=${Date.now()}`
+      ];
+      for (const u of urls) {
+        try {
+          const res = await fetch(u, { cache: "no-store" });
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data.issues)) {
+              curationIssues = data.issues;
+            } else if (Array.isArray(data.items)) {
+              curationIssues = [data];
+            }
+            if (activeIssueIdx >= curationIssues.length) activeIssueIdx = 0;
+            if (allItems.length > 0) render();
+            return;
           }
-          if (activeIssueIdx >= curationIssues.length) activeIssueIdx = 0;
-          if (allItems.length > 0) render();
-        }
-      } catch {}
+        } catch {}
+      }
     }
 
     document.getElementById("refreshBtn").addEventListener("click", () => { loadDailyCuration(); loadAll(true); });
