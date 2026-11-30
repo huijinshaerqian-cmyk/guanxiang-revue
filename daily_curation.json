@@ -1,0 +1,60 @@
+{
+  "maxIssues": 30,
+  "issues": [
+    {
+      "issue": "第 01 期",
+      "date": "2026-11-30",
+      "editorNote": "本期深潜（已全部直达文章正文）：帕多瓦黑格尔研究中心 2025–2026 德国观念论前沿、NDPR 评皮平与海德格尔、东京独立刊 Sabukaru 评今敏与《攻壳机动队》、以及学术刊 Rhizomes 评拉马尔《动画机器》与东浩纪。",
+      "items": [
+        {
+          "tag": "德国观念论 · 黑格尔形而上学",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "zhTitle": "“实体的真理”：黑格尔批判传统形而上学中的奇异性与主体性",
+          "origTitle": "Elena Tripaldi — 'The Truth of Substance': Singularity in Hegel's Critique of Traditional Metaphysics",
+          "summary": "帕多瓦与柏林古典德国哲学研究组重点推介的 Elena Tripaldi 专题报告与新著导读。深入拆解黑格尔如何在逻辑学与形而上学的交界处批判传统实体观，证明“实体即主体”是通过自我否定与奇异性展开的概念结构。",
+          "url": "https://www.hegelpd.it/talk-elena-tripaldi-the-truth-of-substance-singularity-in-hegels-critique-of-traditional-metaphysics-being-singular-online-seminar-series-october-16th-2025/"
+        },
+        {
+          "tag": "跨文化哲学 · 德日交锋",
+          "source": "HegelPd / Karl Alber Verlag",
+          "zhTitle": "当德国观念论遇见京都学派：大桥良介论历史、自然、艺术与绝对无",
+          "origTitle": "Ryōsuke Ohashi — Der deutsche Idealismus und die Kyoto-Schule (Karl Alber, 2025)",
+          "summary": "日本著名哲学家大桥良介 2025 年德文重磅新著推介：把康德、费希特、谢林、黑格尔的德国古典哲学，与西田几多郎、田边元等京都学派思想并置互照，横跨历史、自然、艺术、法权、知识与宗教六大维度展开德日思想深层对话。",
+          "url": "https://www.hegelpd.it/new-release-ryosuke-ohashi-der-deutsche-idealismus-und-die-kyoto-schule-karl-alber-verlag-2025/"
+        },
+        {
+          "tag": "NDPR 权威书评 · 海德格尔 × 黑格尔",
+          "source": "Notre Dame Philosophical Reviews",
+          "zhTitle": "顶峰与命运：评罗伯特·皮平《海德格尔、德国观念论与哲学的命运》",
+          "origTitle": "Sebastian Gardner reviews Robert Pippin's The Culmination: Heidegger, German Idealism, and the Fate of Philosophy",
+          "summary": "圣母大学哲学书评（NDPR）发表的深度长篇书评，由英国德国观念论名家 Sebastian Gardner 执笔。正面剖析皮平对海德格尔黑格尔解读的回应：德国观念论究竟是西方形而上学主体主义的终结，还是理解理性与存在之关系的活水源头？",
+          "url": "https://ndpr.nd.edu/reviews/the-culmination-heidegger-german-idealism-and-the-fate-of-philosophy/"
+        },
+        {
+          "tag": "经典动画美学 · 今敏",
+          "source": "Sabukaru Online · 东京独立文化刊",
+          "zhTitle": "余韵不绝的天才：重读今敏如何用赛璐璐剪辑击碎现实与幻觉的边界",
+          "origTitle": "Satoshi Kon: The Lingering Genius of Anime's Most Eclectic Visionary",
+          "summary": "东京独立亚文化杂志 Sabukaru 的今敏深度长评。围绕《未麻的部屋》《千年女优》《红辣椒》与《妄想代理人》，剖析今敏如何用极具攻击性的匹配剪辑与空间折叠，在社交媒体时代到来前就精准预言了媒介消费对现代自我认同的吞噬。",
+          "url": "https://sabukaru.online/articles/satoshi-kon-the-lingering-genius-of-animes-most-eclectic-visionary"
+        },
+        {
+          "tag": "御宅批评 · 媒介理论",
+          "source": "Rhizomes 文化研究期刊",
+          "zhTitle": "超越“数据库动物”：评托马斯·拉马尔《动画机器》与东浩纪、斋藤环的交锋",
+          "origTitle": "Kathryn Dunlap reviews Thomas Lamarre's The Anime Machine (Rhizomes, Issue 20)",
+          "summary": "发表于文化研究学术期刊《Rhizomes》的经典深度书评。细致拆解拉马尔的“动画性 (Animetism)”与多层摄影机媒介理论，并重点呈现他与日本批评家东浩纪、斋藤环在御宅族凝视、“萌”机制与后现代影像技术上的精彩理论交锋。",
+          "url": "https://rhizomes.net/issue20/reviews/dunlap.html"
+        },
+        {
+          "tag": "赛博格哲学 · 攻壳机动队",
+          "source": "Sabukaru Online · 专题档案",
+          "zhTitle": "《攻壳机动队》深度专题：押井守、川井宪次配乐与赛博格都市忧郁",
+          "origTitle": "Ghost in the Shell Special Archive — Aesthetics, Philosophy & Kenji Kawai OST",
+          "summary": "聚合 Sabukaru 上关于《攻壳机动队》(1995) 与《无罪》的深度视觉与配乐批评，剖析押井守如何用潮湿衰败的新香港都市空间、机械人偶与川井宪次的电子傀儡谣，把笛卡尔身心二元论转化为极致的动画影像哲学。",
+          "url": "https://sabukaru.online/articles/tag/ghost+in+the+shell"
+        }
+      ]
+    }
+  ]
+}

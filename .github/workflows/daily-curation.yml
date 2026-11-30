@@ -1,0 +1,46 @@
+name: Daily AI Curation (08:00 Beijing Time)
+
+on:
+  schedule:
+    # 00:00 UTC == 08:00 Beijing Time (UTC+8) every day
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      force_update:
+        description: "强制今天重新生成一期 (填 1)"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run AI Chief Editor Curator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: "gemini-3.8-flash"
+          FORCE_UPDATE: ${{ github.event.inputs.force_update || '0' }}
+        run: node scripts/daily_curator.mjs
+
+      - name: Commit and push updated 30-day archive
+        run: |
+          git config user.name "Guanxiang Revue Bot"
+          git config user.email "bot@guanxiang-revue.local"
+          git add daily_curation.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: daily curation $(date -u +'%Y-%m-%d')"
+            git push
+          fi
