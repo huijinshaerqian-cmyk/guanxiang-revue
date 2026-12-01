@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T01:56:53.690Z",
+ "generatedAt": "2026-12-01T07:35:04.376Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -51,8 +51,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "“只是不让学生在风格上或哲学上逃脱任何惩罚”",
+   "zhExcerpt": "也许现在比以往任何时候都更高兴读到作家讨论他们的技艺。这篇文章实际上是关于研究生建议的，但它是[...]这篇文章“只是不让学生逃避任何事情，无论是风格上还是哲学上”"
   },
   {
    "title": "Albany Philosophy’s AI Policy",
@@ -64,8 +64,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "奥尔巴尼哲学的人工智能政策",
+   "zhExcerpt": "你们部门的人工智能政策建设进展如何？我们之前讨论过爱丁堡大学哲学系的政策。最近，[...]奥尔巴尼哲学的人工智能政策一文首先出现在 Daily Nous 上。"
   },
   {
    "title": "Online Philosophy Resources Weekly Update",
@@ -144,6 +144,121 @@
    "zhExcerpt": "最新链接。 。 。当链接堆中积累了几个新项目时，通常会出现迷你堆帖子，链接堆是来自 [...] 周围的项目的集合。迷你堆帖子首先出现在 Daily Nous 上。"
   },
   {
+   "title": "回合制 RPG《桃源暗鬼 Crimson Inferno》公布日本地區上市日期 事前登錄持續進行中",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315871",
+   "excerpt": "Com2uS Japan 宣布，全新回合制 RPG《桃源暗鬼 Crimson Inferno》決定於 12 月 15 日（二）在日本上市。本作是基於電視動畫《桃源暗鬼》所開發的全新遊戲。透過以鬼與桃太郎對立為主軸的世界觀、以 3D 畫面再現的豐富角色、以及活用各角色戰鬥風格的演出，玩家將能在遊戲中享受電視動畫《桃....",
+   "image": "",
+   "pubDate": "2026-12-01T06:33:56.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 40
+  },
+  {
+   "title": "Sonic Racing: Crossworlds Game Parodies Grand Theft Auto VI Box Art",
+   "link": "https://www.animenewsnetwork.com/interest/2026-11-30/sonic-racing-crossworlds-game-parodies-grand-theft-auto-vi-box-art/.244310",
+   "excerpt": "Grand Theft Chaos Emerald",
+   "image": "",
+   "pubDate": "2026-12-01T04:59:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "索尼克赛车：跨世界游戏恶搞侠盗猎车手 VI 包装盒艺术",
+   "zhExcerpt": "侠盗猎车手混沌翡翠"
+  },
+  {
+   "title": "Neko Neko Sangokushi Manga by Meow Meow Japanese History's Kenji Sonishi Gets TV Anime",
+   "link": "https://www.animenewsnetwork.com/news/2026-11-30/neko-neko-sangokushi-manga-by-meow-meow-japanese-history-kenji-sonishi-gets-tv-anime/.244350",
+   "excerpt": "Anime with cats as characters of <cite>Romance of the Three Kingdoms</cite> debuts on January 18",
+   "image": "",
+   "pubDate": "2026-12-01T04:41:16.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "喵喵日本历史的孙西健二的漫画《Neko Neko 三国志》获得电视动画",
+   "zhExcerpt": "以猫为主角的动漫《三国演义》将于 1 月 18 日首播"
+  },
+  {
+   "title": "岩田絵里奈主演ドラマ『昭和だったら私だって結婚できるわ！』に朝井大智、小堺一機ら出演",
+   "link": "https://realsound.jp/movie/2026/12/post-2600001.html",
+   "excerpt": "2027年1月6日より中京テレビ・日本テレビ系で放送がスタートする岩田絵里奈主演の水曜プラチナイトドラマ『昭和だったら私だって結婚できるわ！』の追加キャストとして、朝井大智、宇乃うめの、運上弘菜、後藤ユウミ、大葉りいな",
+   "image": "",
+   "pubDate": "2026-12-01T03:00:32.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "岩田惠里奈出演电视剧《如果是昭和的话我也能结婚了！》 》由浅井大知、小坂井和树等主演",
+   "zhExcerpt": "岩田惠里奈主演的周三白金夜连续剧将于2027年1月6日起在中京电视台、日本电视台播出，《如果是昭和的话，我也能结婚了！》其他演员包括浅井大地、宇野梅野、云城宏奈、后藤由美和大场莉奈。"
+  },
+  {
+   "title": "朝ドラ『ブラッサム』に響く『あんぱん』のテーマ 若き才能が集う馬込村の“光と影”",
+   "link": "https://realsound.jp/movie/2026/12/post-2599983.html",
+   "excerpt": "「どんな生活でもあれ、その家の中で始まるものを私は、愉しい、と思うのであった」 12月1日に放送された連続テレビ小説『ブラッサム』（NHK総合）第47話では、珠（石橋静河）の周辺に多彩な人材が集った。 関東大震災を経",
+   "image": "",
+   "pubDate": "2026-12-01T03:00:03.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "《面包》主题呼应晨间剧《花开》青年才俊聚集的马笼村“光影”",
+   "zhExcerpt": "“无论生活是什么，我认为从房子里开始就是有趣的。”在12月1日播出的电视剧《花》（NHK综合）第47集中，小玉（石桥静川饰）周围聚集了各种各样的人。关东大地震后"
+  },
+  {
+   "title": "Crunchyroll's Anime Nights Screens The Guy She Was Interested In Wasn't a Guy at All, More on December 14",
+   "link": "https://www.animenewsnetwork.com/news/2026-11-30/crunchyroll-anime-nights-screens-the-guy-she-was-interested-in-wasnt-a-guy-at-all-more-on-december-/.244341",
+   "excerpt": "<cite>MASHLE: MAGIC AND MUSCLES</cite>, <cite>Sekiro: No Defeat</cite>, <cite>The World's Finest Assassin</cite>, more to also screen at event",
+   "image": "",
+   "pubDate": "2026-12-01T02:56:55.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "Crunchyroll 的动漫之夜放映了她感兴趣的那个人根本不是一个人，更多内容将于 12 月 14 日发布",
+   "zhExcerpt": "<cite>MASHLE：魔法与肌肉</cite>、<cite>只狼：不败</cite>、<cite>世界上最好的刺客</cite>，更多内容也在活动中放映"
+  },
+  {
+   "title": "Supernatural Comedy Boys-Love Manga My Noisy Roommate Gets Live-Action Series",
+   "link": "https://www.animenewsnetwork.com/news/2026-11-30/supernatural-comedy-boys-love-manga-my-noisy-roommate-gets-live-action-series/.244346",
+   "excerpt": "Series based on Kaho Ozaki's manga debuts in January 2027",
+   "image": "",
+   "pubDate": "2026-12-01T02:33:29.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "超自然喜剧男孩-喜欢漫画《我吵闹的室友》真人版系列",
+   "zhExcerpt": "尾崎嘉帆的漫画系列将于一月推出"
+  },
+  {
+   "title": "影山優佳、感謝のセクシーオフショット 「全部知られていると思うとお恥ずかしい。」",
+   "link": "https://realsound.jp/movie/2026/12/post-2600054.html",
+   "excerpt": "元日向坂46で俳優の影山優佳が11月30日、自身のInstagramを更新。7月発売のエッセイ『影まで愛して』（マガジンハウス）で披露した白ランジェリー姿のオフショットを重版のお礼として披露した。 影山はInstag",
+   "image": "",
+   "pubDate": "2026-12-01T02:30:32.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "影山由香，性感的感激之情“想到一切都知道了，真是尴尬。”",
+   "zhExcerpt": "前日向坂46成员影山由香于11月30日更新了她的Instagram。作为对重印的感谢，她展示了自己穿着白色内衣的特写镜头，这是她在 7 月发布的文章《Love to the Shadow》（杂志之家）中展示的。影山在 Instagram 上"
+  },
+  {
+   "title": "M!LKが秋ドラマでも存在感を放つ理由 山中柔太朗、吉田仁人、塩﨑太智の“個”の強さ",
+   "link": "https://realsound.jp/movie/2026/12/post-2599502.html",
+   "excerpt": "2025年末の『第76回NHK紅白歌合戦』（NHK総合）への初出場以降、確実に国民的スターとしての階段を上っているM!LK。 振り返れば「イイじゃん」の大ヒットをきっかけに紅白へ出場。その後「紅白初出場を果たしたグル",
+   "image": "",
+   "pubDate": "2026-12-01T02:30:26.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "M!LK在秋季剧中强势存在的原因：山中十太郎、吉田神人、盐崎太一的“个人”实力",
+   "zhExcerpt": "自 2025 年底首次亮相第 76 届 NHK 红白歌合战以来，M!LK 稳步攀升，成为国民明星。回想起来，我是在《Iijan》大受欢迎之后参加红白的。之后，“第一次参加红白的Guru”"
+  },
+  {
    "title": "映画『マッシュル』に宮世琉弥、原菜乃華、松田元太ら出演 新ビジュアル＆特報映像も",
    "link": "https://realsound.jp/movie/2026/12/post-2599973.html",
    "excerpt": "2027年3月19日に公開される実写映画『マッシュル』に出演するキャスト16名が発表され、あわせてビジュアルと特報映像が公開された。 2020年1月から2023年7月まで集英社『週刊少年ジャンプ』にて連載され、全世界",
@@ -153,8 +268,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "宫濑龙也、原奈乃香、松田元太等人出演电影《Mashle》新视觉图和特别新闻片段也已公开",
+   "zhExcerpt": "将于2027年3月19日上映的真人电影《Mashle》中出演的16名演员已经公布，视觉效果和特别花絮也已公开。将于2020年1月至2023年7月在集英社《周刊少年JUMP》上连载，并向全球发行。"
   },
   {
    "title": "ライアン・ゴズリング主演『スター・ウォーズ／スターファイター』初映像＆ビジュアル公開",
@@ -166,8 +281,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "瑞恩·高斯林主演的《星球大战：星际战斗机》首个视频和视觉效果发布",
+   "zhExcerpt": "将于2027年5月28日在日本和美国同步上映的电影《星球大战：星际战斗机》的首支预告片和视觉效果已经发布。本作品改编自乔治·卢卡斯执导的 1977 年星球大战电影。"
   },
   {
    "title": "部分PS5玩家游玩《GTA6》持续崩溃，索尼酌情发放退款",
@@ -190,112 +305,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "倉本聰さんを偲んで 『北の国から』スペシャルドラマ4作品、2027年1月2日・3日に放送",
-   "link": "https://realsound.jp/movie/2026/12/post-2599454.html",
-   "excerpt": "フジテレビ系にて、1月2日、3日の2日間にわたり、『北の国から』のスペシャルドラマ4作品『北の国から ’84夏』『北の国から ’87初恋』『北の国から ’89帰郷』『北の国から ’92巣立ち』が放送されることが決定した。",
-   "image": "",
-   "pubDate": "2026-12-01T00:00:34.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "朝ドラ『ブラッサム』第48話、珠（石橋静河）と一路（染谷将太）が岩国へ里帰り",
-   "link": "https://realsound.jp/movie/2026/12/post-2599831.html",
-   "excerpt": "NHK連続テレビ小説『ブラッサム』。12月2日放送の第48話では、珠（石橋静河）と一路（染谷将太）が岩国へ里帰りをする。 NHK連続テレビ小説第115作目となる本作は、明治、大正、昭和を駆け抜け自由を求め続けた作家・",
-   "image": "",
-   "pubDate": "2026-11-30T23:15:03.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "風間俊介×庄司浩平『40までにしたい10のこと』映画化記念特番放送決定 完全新作ドラマも",
-   "link": "https://realsound.jp/movie/2026/12/post-2599878.html",
-   "excerpt": "『40までにしたい10のこと』の映画化記念特番、「『40までにしたい10のこと』映画化記念！新作ドラマ＆見どころ大公開SP」が、12月25日24時42分よりテレビ東京で放送されることが決定した。 本番組は、2027年",
-   "image": "",
-   "pubDate": "2026-11-30T23:00:21.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "神尾楓珠、『愛のハチュピン』謎多きプリンス役で吹き替え初挑戦 本予告も公開",
-   "link": "https://realsound.jp/movie/2026/12/post-2599745.html",
-   "excerpt": "2027年3月19日に公開されるアニメーション映画『愛のハチュピン』で神尾楓珠が吹き替えに初挑戦することが決定し、あわせて本予告が公開された。 『キャッチ！ティニピン』は、韓国で2020年の放送開始以来、子どもからフ",
-   "image": "",
-   "pubDate": "2026-11-30T23:00:05.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episodes 8-9",
-   "link": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episodes-8-9/.244337",
-   "excerpt": "I'm not sure if there's anything sadder this season than Billaura riding off to be married with the bottle of love potion in her hand.",
-   "image": "",
-   "pubDate": "2026-11-30T22:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Blue Box Season 2 ‒ Episode 8",
-   "link": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-8/.244309",
-   "excerpt": "At its best, this show has always been able to evoke the rosy, magic-hour glow of unbridled and youthful romance. This episode is nothing if not <i>Blue Box</i> at its absolute best.",
-   "image": "",
-   "pubDate": "2026-11-30T21:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Ranma ½ Season 3 ‒ Episode 9",
-   "link": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-9/.244308",
-   "excerpt": "Any normal girl would likely be killed by Ryoga’s rough-housing.",
-   "image": "",
-   "pubDate": "2026-11-30T20:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Firefly Wedding ‒ Episode 8",
-   "link": "https://www.animenewsnetwork.com/review/firefly-wedding/episode-8/.244304",
-   "excerpt": "Shinpei has no intention of letting the two get off the island.",
-   "image": "",
-   "pubDate": "2026-11-30T19:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "真人版《Mashle》：魔法与肌肉电影的预告片公布了更多演员阵容",
+   "zhExcerpt": "宫野真守和其他 16 人加入 3 月 19 日电影的演员阵容"
   },
   {
    "title": "Job Opening: Postdoctoral Position in History of Philosophy: BRIDGE (University of Milan)",
@@ -309,28 +320,6 @@
    "taste": 65,
    "zhTitle": "职位空缺：哲学史博士后职位：BRIDGE（米兰大学）",
    "zhExcerpt": "BRIDGE（理性主义与唯心主义之间：德国启蒙运动的发展……"
-  },
-  {
-   "title": "女性向性轉戀愛喜劇《KISS 魔咒》預計 2028 年上市 試玩版 G-EIGHT 2026 現場搶先玩",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=315842",
-   "excerpt": "台灣獨立遊戲團隊「薔薇少女工作室（Maiden Rose Studio）」旗下首款女性向性轉戀愛冒險遊戲《KISS 魔咒：the accursed child》將於 2028 年 5 月推出。今日，開發團隊搶先揭開遊戲故事背景與 G-Eight 2026 遊戲展參展情報，帶領玩家搶先進入一場由「詛咒」引發的失控戀....",
-   "image": "",
-   "pubDate": "2026-11-30T11:33:40.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 40
-  },
-  {
-   "title": "《黑暗地牢 2》公開 DLC《The Butcher’s Asylum》預告影片 帶來全新可玩英雄等內容",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=315840",
-   "excerpt": "《黑暗地牢 2》開發團隊 Red Hook Studios 於日前在 WePlay 2026 現場公布新 DLC《The Butcher’s Asylum》完整預告影片，並預計於 2027 年初推出，將帶來無盡波次戰鬥、全新可玩英雄和更多新內容。 【以下內容為廠商提供資料原文】 ....",
-   "image": "",
-   "pubDate": "2026-11-30T11:19:51.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 40
   },
   {
    "title": "重制没什么剧情的老游戏，该怎么塞进一整个新故事？",
@@ -518,6 +507,138 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "【会员抽奖】受麻将启发的卡牌肉鸽游戏《鸟雀斗》将于12月1日发售",
+   "link": "https://www.gcores.com/articles/222955",
+   "excerpt": "由丹麦独立游戏团队 NEON AURELIUS 开发的充满鸟类、受麻将启发的 roguelite 卡牌构筑游戏《鸟雀斗》将于12月1日在 Steam 推出。这款游戏的核心在于不断升级的连击：通过一层层叠加协同效果，玩家的牌组可以在单局游戏中从微小连击发展为彻底失控的混乱场面。Steam 试玩版获得 100% 玩家好评，累计游玩时长超过 2500 小时。 Steam商店页面： https://store.steampowered.com/app/3473440/ 主要特色： - 重塑历史艺术：可解救 100 多种鸟类",
+   "image": "https://image.gcores.com/00006ed6fa7493199a984db2c1d1969a-1232-706.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-01T07:17:44.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《超異域公主連結☆Re:Dive》舉辦劇情活動「點擊愛心♡爆紅之夏──！ ＃布武機＃班比＃可愛擴散中！」",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315876",
+   "excerpt": "台灣碩網網路娛樂（股）公司（So-net Entertainment Taiwan Limited）今（1）日宣布，旗下代理的《超異域公主連結☆Re:Dive》將於 12 月 1 日起舉辦劇情活動「點擊愛心♡爆紅之夏──！ ＃布武機＃班比＃可愛擴散中！」。 【活動】劇情活動「點擊愛心♡爆紅之....",
+   "image": "",
+   "pubDate": "2026-12-01T06:48:27.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《STAR WARS：極限戰機》電影前導預告與電影海報發布",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315875",
+   "excerpt": "盧卡斯影業全新電影作品《STAR WARS：極限戰機》前導預告與電影海報今日正式公開，本片由尚恩李維執導，萊恩葛斯林領銜主演，並專為 IMAX 格式拍攝。曾以《死侍與金鋼狼》展現獨到幽默風格的尚恩李維，這次將把招牌的幽默節奏帶進《STAR WARS》的銀河世界，為系列注入不同以往的趣味與活力。 ....",
+   "image": "",
+   "pubDate": "2026-12-01T06:46:29.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "台灣壽司郎《進擊的巨人》主題合作即日起開跑「瑪利亞之牆盛合」等聯名餐點亮相",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315867",
+   "excerpt": "台灣壽司郎與《進擊的巨人》聯名，自即日（12 月 1 日）起至 2027 年 1 月 3 日（日），以「進擊的壽司」為聯名主題，結合《進擊的巨人》經典元素，包括瑪利亞之牆被攻破、巨人激戰及艾連、阿爾敏、米卡莎等角色，都將以沉浸式場景的形式，重現於壽司郎全台店鋪。 ....",
+   "image": "",
+   "pubDate": "2026-12-01T05:11:49.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《全明星街球派對》全齡選手挑戰賽落幕 攜手運動部全民運動署、CTESA 打造跨世代全民賽事",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=315866",
+   "excerpt": "由艾肯娛樂代理、網易遊戲開發的 NBA 正版授權 3V3 熱血街頭籃球手遊《全明星街球派對》於 11 月 29 日在 Digiblock C 數位創新基地舉行「全齡選手挑戰賽」線下決賽，並圓滿落幕。賽事由運動部全民運動署指導、 CTESA 電競協會主辦，集結全台跨年齡層好手熱血交鋒，最終由「海南雞飯」奪得青少....",
+   "image": "",
+   "pubDate": "2026-12-01T04:59:18.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "岁月无声 爱有回响 (评论: 姥姥的外孙)",
+   "link": "https://movie.douban.com/review/17932814/",
+   "excerpt": "逆鳞评论: 姥姥的外孙 (https://movie.douban.com/subject/36328210/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u6ca1\\u6709\\u8dcc\\u5b...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2911511570.jpg",
+   "pubDate": "2026-12-01T03:59:33.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "两京十五日亮点推荐 (评论: 两京十五日)",
+   "link": "https://movie.douban.com/review/17932785/",
+   "excerpt": "阿勒💭评论: 两京十五日 (https://movie.douban.com/subject/35235320/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u4ece\\u753b\\u9762\\u8d...",
+   "image": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937593221.jpg",
+   "pubDate": "2026-12-01T03:49:33.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《Weiß Schwarz Online》Steam体验版限时上线，部分追加DLC参战作品首次公开",
+   "link": "https://www.gcores.com/articles/222944",
+   "excerpt": "株式会社Bushiroad 宣布，旗下在线对战卡牌游戏《Weiß Schwarz Online》的Steam体验版现已限时开放下载。 此外，还首次公开了部分即将作为追加下载内容（DLC）推出的参战作品信息。 《Weiß Schwarz Online》Steam体验版限时开放下载，截止至12月14日（周一）！ 在线对战卡牌游戏《Weiß Schwarz Online》Steam体验版正式上线！抢先体验《Weiß Schwarz Online》的精彩内容吧！ ■Steam商店页面 https://store.steam",
+   "image": "https://image.gcores.com/485068ecbb120708d8c2ba8ee4377e65-1296-731.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-01T03:26:57.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《护核纪元》×《潜水员戴夫》联动11月30日正式上线",
+   "link": "https://www.gcores.com/articles/222943",
+   "excerpt": "由Pugstorm、Fireshine Games与Mintrocket联合推出的《护核纪元》×《潜水员戴夫》联动更新，已于11月30日正式上线。本次更新将面向PC及所有主机平台的《护核纪元》玩家免费推出，老玩家可以在已有存档上，通过添加新的内容包，直接加载本次更新的全部内容。 沉没之海，惊现蓝洞 作为一款像素风的沙盒冒险游戏，《护核纪元》自2022年开启抢先体验以来，就在不断免费更新新的区域与内容，为玩家带来新的冒险。在传统的挖掘、建造、战斗、种田的核心循环之外，《护核纪元》一直在追寻谋求全新的游戏体验。 202",
+   "image": "https://image.gcores.com/0e3d0d94d8abd8a14ca8c49de557eed1-560-315.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-01T03:17:52.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《原神》《影之刃零》《鸣潮》入围，TGA 2026「玩家之声」投票开启",
+   "link": "https://www.gcores.com/articles/222942",
+   "excerpt": "<站内投票入口> TGA 2026「玩家之声」提名名单现已正式公布，《原神》《影之刃零》《鸣潮》三款国产游戏入围。作为游戏大奖中唯一由玩家100%票选决定的奖项，本次投票将12月2日上午10点截止，与其他奖项所有公开投票同步截止。最终获胜者将作为全球玩家的年度之选，在 TGA 舞台上隆重揭晓。 入选名单如下： 《007 初露锋芒》 《皇牌空战8：希孚之翼》 《弧光猎人》 《大步走》 《使命召唤：现代战争4》 《控制：共振》 《红色沙漠》 《火焰纹章 万缕千丝》 《堡垒之夜》 《极限竞速：地平线6》 《战争机器：事变",
+   "image": "https://image.gcores.com/4395ca3a4a7e1f82f8c932916b390458-640-360.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-01T02:48:13.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "AI游戏泛滥，V社取消27年2月新品节",
+   "link": "https://www.gcores.com/articles/222937",
+   "excerpt": "V社取消即将到来的 Steam 新品节 2 月版，确保未来的新品节办得更加出色。官方表示，Steam 新品节的目标是帮助玩家们发现下一款最爱的明日新作，并帮助开发者在准备发行期间与受众建立联系。官方表示，目前在继续实现这一目标方面面临三重挑战： 近期 Steam 上发行的游戏及其相关内容（如试用版和 DLC）大幅增加，导致审核流程出现严重延迟。而在新品节前夕，由于大量试用版希望及时获得审核以参与活动，这些延迟只会更加严重。 参与新品节的游戏数量增加，意味着团队必须重新调整活动的运作方式以及 Steam 推广游戏的方",
+   "image": "https://image.gcores.com/958526d938340e3f916c6008fbe8451e-640-320.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-01T02:05:46.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "佩德罗·科斯塔《形式同时是观念：关于《何处安放你藏起的笑容？》》（AI翻译自西语原文） (评论: 何处安放你藏起的笑容？)",
+   "link": "https://movie.douban.com/review/17932402/",
+   "excerpt": "某生者评论: 何处安放你藏起的笑容？ (https://movie.douban.com/subject/1829853/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"3n19i\", \"text\": \"\\u6bcf\\u6b21\\u621...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2462870715.jpg",
+   "pubDate": "2026-12-01T01:33:38.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "《愤怒的小鸟：经典归来》国服将于12月30日开启公测",
    "link": "https://www.gcores.com/articles/222930",
    "excerpt": "由金山世游独家运营的《愤怒的小鸟：经典归来》 国服将于12月30日开启公测。官方表示，从 2009 年风靡全球的物理弹射玩法，到“怒红”“飞镖黄”“炸弹黑”各具特色的专属技能；从热带岛屿到雪地丛林的多样场景，再到数百个充满策略的创意关卡，这款现象级游戏曾用简单的快乐，陪伴大家度过数不清的美好时光。 此次回归中国地区，新老朋友们将不止与经典玩法再次相逢，更能在捣蛋工坊一类升级新鲜玩法中，体验到加倍乐趣。 战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪",
@@ -547,94 +668,6 @@
    "pubDate": "2026-12-01T01:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《雾海之下》《纪念碑谷3》过审：2026年11月份网络游戏审批信息公布",
-   "link": "https://www.gcores.com/articles/222926",
-   "excerpt": "国家新闻出版署于今日公布了2026年11月份国产及进口网络游戏审批信息，包括 《雾海之下》《纪念碑谷3》在内的212款游戏作品（205款国产游戏、7款进口游戏）获发版号。汇总如下：",
-   "image": "https://image.gcores.com/04fc474fe151a97d1008c9ac34209fd5-640-306.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-01T00:45:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《雷頓教授與蒸氣新世界》今日將舉辦完成發表會並同步直播 大泉洋、今田美櫻登台挑戰謎題",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=315844",
-   "excerpt": "LEVEL5 宣布，為紀念旗下奇幻解謎冒險遊戲《雷頓教授與蒸氣新世界（レイトン教授と蒸気の新世界）》開發完成，將於今（1）日舉辦完成發表會，邀請擔任本作日語配音的大泉洋、今田美櫻、高杉真宙，以及負責謎題開發的益智娛樂團隊 QuizKnock 成員出席。活動將於台灣時間下午 3 時起透過 YouTube 進行直播....",
-   "image": "",
-   "pubDate": "2026-12-01T00:00:01.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "寶可夢 30 週年紀念動畫 MV「Evergreen」公開 由 Official 髭男 dism 獻唱、山田尚子執導",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=315843",
-   "excerpt": "The Pok&eacute;mon Company 為紀念《寶可夢》系列迎接 30 週年，於 11 月 30 日晚間公開與日本樂團 Official 髭男 dism 合作推出的特別音樂影片「Pok&eacute;mon Special Music Video『Evergreen（エバーグリーン）』」。本次影片....",
-   "image": "",
-   "pubDate": "2026-11-30T15:52:41.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《影之刃零》新玩法研发中，系列故事将继续",
-   "link": "https://www.gcores.com/articles/222931",
-   "excerpt": "国产3A武侠动作游戏《影之刃零》自10月29日正式上线已满一个月，制作人梁其伟发布长文，复盘了游戏一个月以来的市场表现和玩家反馈，玩家们用口碑、游戏时长和通关率，给出了超出团队预期的回应，梁其伟对玩家们的支持表示衷心的感谢，并透露了游戏的一些后续规划。 游戏上线一个月，口碑曲线呈明显回暖上扬趋势。Steam平台全语言评论数量已经突破25万条，好评率从首发初期79%一路上涨至95%；PS5端玩家评分稳定维持在4.77分。Steam在线热度同样持续走高，峰值在线人数一路攀升至83万，即便发售满一个月，每日峰值依旧稳定保",
-   "image": "https://image.gcores.com/2fd1656236fd0dbaf11a9deb9632a907-1280-719.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-11-30T13:59:22.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "网盘新片丨三小时器官速递！《极品飞车》导演最新动作喜剧片 (评论: 护肝人)",
-   "link": "https://movie.douban.com/review/17931811/",
-   "excerpt": "福雷斯特·冈普评论: 护肝人 (https://movie.douban.com/subject/37218260/) 评价: 还行 {\"blocks\":[{\"key\":\"8kdqc\",\"text\":\"今天看了斯科特·沃夫（《勇者行动》《极品飞车》《敢死队4：最终章》《狂怒沙暴》）的新片《护肝人》，由动作...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934139047.jpg",
-   "pubDate": "2026-11-30T13:47:25.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《永生》·上篇：永恒之城的瓦砾中，无穷的迷宫嵌着无穷的迷宫 | 博尔赫斯 迷宫与顿悟 Vol.2",
-   "link": "https://www.gcores.com/radios/221870",
-   "excerpt": "本期时间轴制作：阿机Adji 本期我们步入博尔赫斯笔下的永恒。在《永生》故事的上篇，我们可以看到，人类要如何以自己狭窄的视线瞥视永恒，以自己笨拙的双脚走向永恒，又如何以自己的狂妄和卑微去体会永恒生命的含义。走过所有沙滩，漫步所有迷宫，抵达永生者之城的时候，我们并不知道自己看到了什么：在迷宫中还有迷宫，无穷的嵌套之下，我们的疯狂也比不过迷宫转角的风声，那风声就是所有永生者的静默，压倒罗马的高城、压倒克里特的弓弦、压倒史诗与妄语，压倒生命，也压倒死亡。让我们在下篇的迷失中再会。 Nuestras vidas son l",
-   "image": "https://image.gcores.com/305b75ae46715d401527d9eb4b6197b6-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-11-30T13:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "机核播客节目可以看文字版了【那我问你 26年11月号】",
-   "link": "https://www.gcores.com/radios/222906",
-   "excerpt": "【那我问你】是一档GPASS会员独享节目，从2025年2月开始，每月更新一期。如果您有想问某位编辑的问题，欢迎在留言区写出想指名提问谁+想问的问题。每期由编辑部选出最有意思的问题，录成节目分享！",
-   "image": "https://image.gcores.com/8870c838994064bca57ce3d8e453d876-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-11-30T12:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "Behaviour Interactive WePlay 2026 回顧 《黎明死線》《黑暗地牢 2》揭開新情報",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=315841",
-   "excerpt": "遊戲廠商 Behaviour Interactive 於日前在 WePlay 2026 揭開《黎明死線》、《黑暗地牢 2》和《七日殺》遊戲新資訊，開發團隊也於現場亮相與玩家交流。 【以下內容為廠商提供資料原文】 《黑暗地牢 2》公開《The Butcher’s....",
-   "image": "",
-   "pubDate": "2026-11-30T11:21:17.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
    "lang": "zh",
    "taste": 0
   },
@@ -676,17 +709,6 @@
    "taste": 16
   },
   {
-   "title": "提灯上班，录音笔VOL.836",
-   "link": "https://www.gcores.com/radios/222913",
-   "excerpt": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
-   "image": "https://image.gcores.com/a95a4ab2e6de8ae940c1b5e84d9243d8-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-11-30T09:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "古乐风华录大事很妙 (评论: 古乐风华录)",
    "link": "https://movie.douban.com/review/17931031/",
    "excerpt": "小张评论: 古乐风华录 (https://movie.douban.com/subject/35235327/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
@@ -709,17 +731,6 @@
    "taste": 0
   },
   {
-   "title": "男的，精神病，受害者，但是仍然可以压迫女人 (评论: 可能的爱)",
-   "link": "https://movie.douban.com/review/17930180/",
-   "excerpt": "祢迹⚢评论: 可能的爱 (https://movie.douban.com/subject/36847425/) 评价: 很差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u8fd9\\u4e2a\\u7535\\u5f...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.jpg",
-   "pubDate": "2026-11-29T16:18:30.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "万物本来有声有名 (评论: 春天存留)",
    "link": "https://book.douban.com/review/17922716/",
    "excerpt": "威风堂堂评论: 春天存留 (https://book.douban.com/subject/38521386/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
@@ -729,17 +740,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "《困于玻璃》 剧情全解析 充满幻想的海、绽放得更蓝的绣球花与条件反射铃声 (评论: 困于玻璃)",
-   "link": "https://movie.douban.com/review/17928319/",
-   "excerpt": "枳染评论: 困于玻璃 (https://movie.douban.com/subject/27018249/) 评价: 推荐 {\"blocks\":[{\"key\":\"3i771\",\"text\":\"可能挺多人并没有看懂《困于玻璃》这部电影的剧情，因为导演选择了插叙混剪的叙事，将时间...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2923818345.jpg",
-   "pubDate": "2026-11-28T16:11:22.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "策划下场亲自当教官，为了让硬核战术射击走向更多人",

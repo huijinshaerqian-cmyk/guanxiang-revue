@@ -27,11 +27,18 @@ jobs:
       - name: Build pre-translated feed.json
         run: node scripts/build_feed.mjs
 
-      - name: Commit and push feed.json
+      - name: Ensure today's daily curation exists (idempotent safety net)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: "gemini-3.8-flash"
+          FORCE_UPDATE: "0"
+        run: node scripts/daily_curator.mjs
+
+      - name: Commit and push updated feeds
         run: |
           git config user.name "Guanxiang Revue Bot"
           git config user.email "bot@guanxiang-revue.local"
-          git add feed.json
+          git add feed.json daily_curation.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else

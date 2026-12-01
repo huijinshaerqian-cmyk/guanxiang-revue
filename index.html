@@ -2960,23 +2960,39 @@
       }
     });
 
-    async function fetchCloudFeed() {
-      const urls = [
-        `./feed.json?t=${Date.now()}`,
-        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/feed.json?t=${Date.now()}`
-      ];
-      for (const u of urls) {
-        try {
-          const res = await fetch(u, { cache: "no-store" });
-          if (res.ok) {
-            const data = await res.json();
-            if (Array.isArray(data.items) && data.items.length > 0) {
-              return { generatedAt: data.generatedAt || "", items: data.items };
-            }
-          }
-        } catch {}
+    async function fetchJsonWithTimeout(url, ms = 6000) {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), ms);
+      try {
+        const res = await fetch(url, { cache: "no-store", signal: ctrl.signal });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return await res.json();
+      } finally {
+        clearTimeout(timer);
       }
-      return null;
+    }
+
+    async function fetchCloudFeed() {
+      const ts = Date.now();
+      const urls = [
+        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/feed.json?t=${ts}`,
+        `https://cdn.jsdelivr.net/gh/huijinshaerqian-cmyk/guanxiang-revue@main/feed.json?t=${ts}`,
+        `./feed.json?t=${ts}`
+      ];
+      const settled = await Promise.allSettled(urls.map((u) => fetchJsonWithTimeout(u, 6000)));
+      let best = null;
+      let bestTs = -1;
+      for (const r of settled) {
+        if (r.status !== "fulfilled") continue;
+        const data = r.value;
+        if (!Array.isArray(data?.items) || data.items.length === 0) continue;
+        const t = Date.parse(data.generatedAt || "") || 0;
+        if (!best || t > bestTs) {
+          best = { generatedAt: data.generatedAt || "", items: data.items };
+          bestTs = t;
+        }
+      }
+      return best;
     }
 
     function extractImage(item) {
@@ -3078,28 +3094,34 @@
         renderCurationBand();
       }
 
-      // 同源优先，GitHub Raw 兜底
+      // 并行拉取 GitHub Raw / jsDelivr CDN / 同源，自动选用期号最新的一份（避免 Netlify 静态副本遮蔽云端更新）
+      const ts = Date.now();
       const urls = [
-        `./daily_curation.json?t=${Date.now()}`,
-        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/daily_curation.json?t=${Date.now()}`
+        `https://raw.githubusercontent.com/huijinshaerqian-cmyk/guanxiang-revue/main/daily_curation.json?t=${ts}`,
+        `https://cdn.jsdelivr.net/gh/huijinshaerqian-cmyk/guanxiang-revue@main/daily_curation.json?t=${ts}`,
+        `./daily_curation.json?t=${ts}`
       ];
-      for (const u of urls) {
-        try {
-          const res = await fetch(u, { cache: "no-store" });
-          if (res.ok) {
-            const data = await res.json();
-            const issues = Array.isArray(data.issues) ? data.issues : (Array.isArray(data.items) ? [data] : []);
-            if (issues.length > 0) {
-              curationIssues = issues;
-              saveJson(KEYS.curationCache, { issues });
-              if (activeIssueIdx >= curationIssues.length) activeIssueIdx = 0;
-              renderQuote();
-              renderCurationBand();
-              ensureIssueTranslated(curationIssues[activeIssueIdx]);
-              return;
-            }
-          }
-        } catch {}
+      const settled = await Promise.allSettled(urls.map((u) => fetchJsonWithTimeout(u, 6000)));
+      let bestIssues = null;
+      let bestScore = "";
+      for (const r of settled) {
+        if (r.status !== "fulfilled") continue;
+        const data = r.value;
+        const issues = Array.isArray(data?.issues) ? data.issues : (Array.isArray(data?.items) ? [data] : []);
+        if (issues.length === 0) continue;
+        const score = `${issues[0]?.date || ""}|${String(issues.length).padStart(4, "0")}`;
+        if (!bestIssues || score > bestScore) {
+          bestIssues = issues;
+          bestScore = score;
+        }
+      }
+      if (bestIssues) {
+        curationIssues = bestIssues;
+        saveJson(KEYS.curationCache, { issues: bestIssues });
+        if (activeIssueIdx >= curationIssues.length) activeIssueIdx = 0;
+        renderQuote();
+        renderCurationBand();
+        ensureIssueTranslated(curationIssues[activeIssueIdx]);
       }
     }
 

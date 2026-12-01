@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 03 期",
+      "date": "2026-12-01",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "自然应当是可见的精神，精神应当是不可见的自然。",
+        "by": "谢林 · 《自然哲学理念》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "最近出版的书籍聚焦：莱布尼茨的哲学论文 1677-1686",
+          "origTitle": "Recently Published Book Spotlight: Leibniz’s Philosophical Papers 1677-1686",
+          "summary": "劳埃德·斯特里克兰 (Lloyd Strickland) 是莱布尼茨哲学论文项目的项目总监和编辑。他曾任曼彻斯特城市大学哲学和思想史教授，研究莱布尼茨和早期现代哲学超过二十五年。他是十五本书的作者或编辑，",
+          "url": "https://blog.apaonline.org/2026/11/27/recently-published-book-spotlight-leibnizs-philosophical-papers-1677-1686/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "ECPR 研讨会：“同意的限度：重新评估其作为政治合法性标准的作用”（6 月 1-4 日，的里雅斯特）",
+          "origTitle": "ECPR Workshop: “The Limits of Consent: Reassessing its Role as a Standard of Political Legitimacy” (1-4 June, Trieste)",
+          "summary": "我们很高兴地通知研讨会“同意的限制：重新评估其作为……标准的作用”",
+          "url": "https://www.hegelpd.it/ecpr-workshop-the-limits-of-consent-reassessing-its-role-as-a-standard-of-political-legitimacy-1-4-june-trieste/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "国际研讨会：F.H. Bradley 的观点（帕多瓦，2026 年 12 月 9 日至 10 日）",
+          "origTitle": "International workshop: Perspectives on F.H. Bradley (Padova, 9-10 december 2026)",
+          "summary": "我们很高兴地宣布 F. H. Bradley 展望会议将于 2026 年 12 月 9 日至 10 日举行……",
+          "url": "https://www.hegelpd.it/international-workshop-perspectives-on-f-h-bradley-padova-9-10-december-2026/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "贾杜加尔：蒙古女巫制作笔记 #07-12 – 星光灿烂的结局（暂时）",
+          "origTitle": "Jaadugar: A Witch In Mongolia Production Notes #07-12 – A Star-filled Ending (For Now)",
+          "summary": "贾杜加尔并没有只是一瘸一拐地到达球门线，让扣人心弦的叙事和仔细的文化研究来支撑它，而是反击了生产枯竭。为此，他们聚集了最豪华的主创阵容来解决最后的弧线，使其结局（目前）令人回味和充实。",
+          "url": "https://blog.sakugabooru.com/2026/09/20/jaadugar-a-witch-in-mongolia-production-notes-07-12-a-star-filled-ending-for-now/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "Jaadugar：蒙古女巫制作笔记 #01-06 – 历史准确的动画与引人注目的技巧的结合",
+          "origTitle": "Jaadugar: A Witch In Mongolia Production Notes #01-06 – Historically Accurate Animation Meets Compelling Artifice",
+          "summary": "《贾杜加尔：蒙古女巫》是电视动画中在历史和文化准确性方面独一无二的努力，但也足够聪明，引入了尖锐的、富有想象力的欺骗，使故事更加引人入胜。让我们来深入了解一下如此独特的作品吧！您第一次听说《贾杜加尔：蒙古女巫》的原因很可能是：",
+          "url": "https://blog.sakugabooru.com/2026/08/07/jaadugar-production-notes-01-06/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "关于《只狼》的最后一件事：不败 [爱知名古屋国际动画电影节 2025]",
+          "origTitle": "One Last Thing About Sekiro: No Defeat [Aichi Nagoya International Animation Film Festival 2025]",
+          "summary": "帖子《只狼的最后一件事：不败》[爱知名古屋国际动画电影节 2025] 首先出现在 fullfrontal.moe 上。",
+          "url": "https://fullfrontal.moe/sekiro/"
+        }
+      ]
+    },
+    {
       "issue": "第 02 期",
       "date": "2026-11-30",
       "editorNote": "本期《观象》聚焦于德国观念论的文本脉络与当代欧陆哲学的回响，同时深入日本动画的最前沿作画现场与大师访谈，在思辨与视听的张力中探寻影像的本质。",

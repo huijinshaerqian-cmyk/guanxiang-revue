@@ -2,8 +2,9 @@ name: Daily AI Curation (08:00 Beijing Time)
 
 on:
   schedule:
-    # 00:00 UTC == 08:00 Beijing Time (UTC+8) every day
-    - cron: "0 0 * * *"
+    # 避开 00:00 UTC 全球拥堵高峰：00:23 UTC (08:23 北京) + 02:37 UTC (10:37 北京) 双保险，脚本幂等不会重复出刊
+    - cron: "23 0 * * *"
+    - cron: "37 2 * * *"
   workflow_dispatch:
     inputs:
       force_update:
