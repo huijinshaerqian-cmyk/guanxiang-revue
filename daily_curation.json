@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 04 期",
+      "date": "2026-12-02",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "没有一样文化文献不同时也是野蛮的文献。",
+        "by": "瓦尔特·本雅明 · 《历史哲学论纲》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "Job Opening: Postdoctoral Position in History of Philosophy: BRIDGE (University of Milan)",
+          "origTitle": "Job Opening: Postdoctoral Position in History of Philosophy: BRIDGE (University of Milan)",
+          "summary": "Applications are open for the first of several postdoctoral positions on BRIDGE (Between Rationalism and Idealism: Developments of German Enlightenment …",
+          "url": "https://www.hegelpd.it/job-opening-postdoctoral-position-in-history-of-philosophy-bridge-university-of-milan/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "CfA: “Comedy between Aesthetics and Politics: Hegel and Post-Hegelian Thought” (Online, 19 March 2027)",
+          "origTitle": "CfA: “Comedy between Aesthetics and Politics: Hegel and Post-Hegelian Thought” (Online, 19 March 2027)",
+          "summary": "We are glad to announce the Call for Abstracts for the online workshop Comedy between Aesthetics and Politics: Hegel and …",
+          "url": "https://www.hegelpd.it/cfa-comedy-between-aesthetics-and-politics-hegel-and-post-hegelian-thought-online-19-march-2027/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
+          "origTitle": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
+          "summary": "Victor Li, a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers […] The post Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "Animation Study: Mitsuo Iso, How The World Comes Into View",
+          "origTitle": "Animation Study: Mitsuo Iso, How The World Comes Into View",
+          "summary": "What allows Mitsuo Iso’s animation to synthesize physical phenomena so effectively, while also being so emotionally evocative? Professional animator and critic yohan studies the small choices within his sequences that allow them to click together as some of the most compelling animation out there. Written by yohan, edi",
+          "url": "https://blog.sakugabooru.com/2026/12/01/animation-study-mitsuo-iso-how-the-world-comes-into-view/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "Shiboyugi: Playing Death Games to Put Food on the Table Interview Translation – Souta Ueno x Noriyoshi Konuma",
+          "origTitle": "Shiboyugi: Playing Death Games to Put Food on the Table Interview Translation – Souta Ueno x Noriyoshi Konuma",
+          "summary": "To complement our write-up about Shiboyugi, we bring you the translation of an interview where its one-of-a-kind director Souta Ueno chats with sound director Noriyoshi Konuma about their unique thought processes and creative methods. Interview originally published by Comic Natalie, available over here. Original text a",
+          "url": "https://blog.sakugabooru.com/2026/04/10/shiboyugi-interview-souta-ueno-noriyoshi-konuma/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
+          "origTitle": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
+          "summary": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
+          "url": "https://fullfrontal.moe/oshi-no-ko/"
+        }
+      ]
+    },
+    {
       "issue": "第 03 期",
       "date": "2026-12-01",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
