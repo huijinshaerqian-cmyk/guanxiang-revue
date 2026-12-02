@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 05 期",
+      "date": "2026-12-03",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "在虚假的生活里，不存在正确的生活。",
+        "by": "阿多诺 · 《最低限度的道德》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "Workshop: “Political Philosophy: Desire and Drives in German Classical Philosophy” (Antwerp, 27 November 2026)",
+          "origTitle": "Workshop: “Political Philosophy: Desire and Drives in German Classical Philosophy” (Antwerp, 27 November 2026)",
+          "summary": "We are pleased to give notice of the workshop Political Philosophy: Desire and Drives in German Classical Philosophy, which will …",
+          "url": "https://www.hegelpd.it/workshop-political-philosophy-desire-and-drives-in-german-classical-philosophy-antwerp-27-november-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "Lectures: Antonios Kalatzis (Florence, 25-26-27 November, 2026)",
+          "origTitle": "Lectures: Antonios Kalatzis (Florence, 25-26-27 November, 2026)",
+          "summary": "We are glad to announce that Antonios Kalatzis (National and Kapodistrian University of Athens), will give three lectures on November …",
+          "url": "https://www.hegelpd.it/lectures-antonios-kalatzis-florence-25-26-27-november-2027/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Pitt HPS’s AI Policy",
+          "origTitle": "Pitt HPS’s AI Policy",
+          "summary": "To help with our discussion of philosophy department AI policies, I share below the current draft of the AI policy of the Department of History […] The post Pitt HPS’s AI Policy appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "『イデオン』はエゴの死 ー 新潟国際アニメーション映画祭』で富野由悠季のインタビュー",
+          "origTitle": "『イデオン』はエゴの死 ー 新潟国際アニメーション映画祭』で富野由悠季のインタビュー",
+          "summary": "The post 『イデオン』はエゴの死 ー 新潟国際アニメーション映画祭』で富野由悠季のインタビュー appeared first on fullfrontal.moe .",
+          "url": "https://fullfrontal.moe/%e5%af%8c%e9%87%8e%e7%94%b1%e6%82%a0%e5%ad%a3/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "映画祭は出会いと発見 -新潟国際アニメーション映画祭ジェネラルプロデューサー真木太郎インタビュー",
+          "origTitle": "映画祭は出会いと発見 -新潟国際アニメーション映画祭ジェネラルプロデューサー真木太郎インタビュー",
+          "summary": "The post 映画祭は出会いと発見 -新潟国際アニメーション映画祭ジェネラルプロデューサー真木太郎インタビュー appeared first on fullfrontal.moe .",
+          "url": "https://fullfrontal.moe/maki-taro/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "游研社",
+          "lang": "zh",
+          "zhTitle": "当千年古城扬州，变身为游戏痛城“广陵”",
+          "origTitle": "当千年古城扬州，变身为游戏痛城“广陵”",
+          "summary": "最近刷到《如鸢》玩家们的旅游打卡帖，总是会看见这样一句话：“扬州是一座巨大的《如鸢》痛城”。 这是因为11月21日至12月6日期间，闪魂×《如鸢》正在扬州的非遗珍宝馆开展线下联动快闪活动。而游戏中玩家的设定是“广陵王”，封地广陵，对应现实就是当代的扬州。 扬州也就顺理成章地成为了各位“殿下”旅游的目的地之一。 这一次，不少玩家把扬州非遗珍宝馆选作抵达后的第一站。非遗珍宝馆位于核心景点东关街附近，离瘦西湖也不远，主要服务中老年人和学校社会教育，随着与《如鸢》的几次联动，扬州漆器、玉雕非遗这些中国传统文化也慢慢走进了大众视野。 11月21日，闪魂×《如鸢》快闪活动开幕首日的预约名额，早已被抢订一空。喜欢的游戏、与非遗结合的卡牌企划，再加",
+          "url": "https://www.yystv.cn/p/14690"
+        }
+      ]
+    },
+    {
       "issue": "第 04 期",
       "date": "2026-12-02",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
