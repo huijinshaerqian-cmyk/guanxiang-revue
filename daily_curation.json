@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 06 期",
+      "date": "2026-12-04",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "后现代的消费不再是对宏大叙事的消费，而是对背后数据库的消费。",
+        "by": "东浩纪 · 《动物化的后现代》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Mini-Heap",
+          "origTitle": "Mini-Heap",
+          "summary": "The new set of links… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from around the […] The post Mini-Heap appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/03/mini-heap-741/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Misak Wins SSHRC Gold Medal",
+          "origTitle": "Misak Wins SSHRC Gold Medal",
+          "summary": "Cheryl Misak, professor of philosophy at the University of Toronto, is the winner of the 2026 Gold Medal from Canada’s Social Sciences and Humanities Research […] The post Misak Wins SSHRC Gold Medal appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "What Is and What Matters: The Warp and Weft of Philosophy",
+          "origTitle": "What Is and What Matters: The Warp and Weft of Philosophy",
+          "summary": "When I was a freshman in college, looking for another thing to do, I came across a poster on my dorm’s bulletin board about the undergraduate “Ethics Bowl” team: a debate-adjacent team hosted by the philosophy department. My first thought was: “What exactly was philosophy again, other than Aquinas?” But the team still ",
+          "url": "https://blog.apaonline.org/2026/12/02/what-is-and-what-matters-the-warp-and-weft-of-philosophy/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "Sakugabooru Animation Awards 2025",
+          "origTitle": "Sakugabooru Animation Awards 2025",
+          "summary": "Once again, we’ve gathered animators, directors, producers, designers, and people passionate about art to share the works that resonated with them the most last year. It’s time for the 2025 Sakugabooru Animation Awards, our very own Sakugabowl! Entries: — Yuichiro Iida — Takuya Niinuma — Franziska van Wulfen — ちな — S(p",
+          "url": "https://blog.sakugabooru.com/2026/01/23/sakugabooru-animation-awards-2025/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "“Film festivals are about meetings and discoveries” – Interview with Tarô Maki, Niigata International Animation Film Festival General Producer",
+          "origTitle": "“Film festivals are about meetings and discoveries” – Interview with Tarô Maki, Niigata International Animation Film Festival General Producer",
+          "summary": "The post “Film festivals are about meetings and discoveries” – Interview with Tarô Maki, Niigata International Animation Film Festival General Producer appeared first on fullfrontal.moe .",
+          "url": "https://fullfrontal.moe/maki-niaff/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "「アートからエンタメまで全部取り込むのが新潟です」- 新潟国際アニメーション映画祭プログラムディレクター・数土直志インタビュー",
+          "origTitle": "「アートからエンタメまで全部取り込むのが新潟です」- 新潟国際アニメーション映画祭プログラムディレクター・数土直志インタビュー",
+          "summary": "The post 「アートからエンタメまで全部取り込むのが新潟です」- 新潟国際アニメーション映画祭プログラムディレクター・数土直志インタビュー appeared first on fullfrontal.moe .",
+          "url": "https://fullfrontal.moe/suudo-jp/"
+        }
+      ]
+    },
+    {
       "issue": "第 05 期",
       "date": "2026-12-03",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
