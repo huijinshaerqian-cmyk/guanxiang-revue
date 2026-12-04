@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 07 期",
+      "date": "2026-12-05",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "动画不是对现实的模仿，而是通过线条与时间间隔重新发明运动的机器。",
+        "by": "托马斯·拉马尔 · 《动画机器》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "New Release: Christia Krijnen, Klaus Vieweg, “Lügenmärchen über Hegel: Wundersame Legenden des Barons Münchhausen” (Duncker & Humblot, 2026)",
+          "origTitle": "New Release: Christia Krijnen, Klaus Vieweg, “Lügenmärchen über Hegel: Wundersame Legenden des Barons Münchhausen” (Duncker & Humblot, 2026)",
+          "summary": "We are glad to give notice of the release of the volume Lügenmärchen über Hegel: Wundersame Legenden des Barons Münchhausen, …",
+          "url": "https://www.hegelpd.it/new-release-christia-krijnen-klaus-vieweg-lugenmarchen-uber-hegel-wundersame-legenden-des-barons-munchhausen-duncker-humblot-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)",
+          "origTitle": "A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)",
+          "summary": "Most readers of Daily Nous will be familiar with the “hand/finger” method of discussion management at talks: you can raise your hand to be put […] The post A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post) appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Sanders Foundation Adds New Prize for 2027",
+          "origTitle": "Sanders Foundation Adds New Prize for 2027",
+          "summary": "The Marc Sanders Foundation, which many readers will know from their various philosophy prize offerings and public philosophy initiatives, is experimenting with something new in […] The post Sanders Foundation Adds New Prize for 2027 appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "“The Niigata festival aims to include everything, from art to entertainment” – Tadashi Sûdo Interview",
+          "origTitle": "“The Niigata festival aims to include everything, from art to entertainment” – Tadashi Sûdo Interview",
+          "summary": "The post “The Niigata festival aims to include everything, from art to entertainment” – Tadashi Sûdo Interview appeared first on fullfrontal.moe .",
+          "url": "https://fullfrontal.moe/tadashi-sudo-interview/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "2027年1月2日・3日放送の映画『国宝』に未公開シーン追加 “新春プレミアム拡大版”に",
+          "origTitle": "2027年1月2日・3日放送の映画『国宝』に未公開シーン追加 “新春プレミアム拡大版”に",
+          "summary": "2027年1月2日・3日の2夜連続で日本テレビ系にて放送される映画『国宝』が、未公開シーン追加した「新春プレミアム拡大版」となることが発表された。 吉田修一の同名小説を原作に、歌舞伎界の光と影、芸の道に人生を捧げた2",
+          "url": "https://realsound.jp/movie/2026/12/post-2603830.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "『ビリーと魔法のはじまり』はディズニーの“当たり前”を覆す 王道を装った大胆な挑戦",
+          "origTitle": "『ビリーと魔法のはじまり』はディズニーの“当たり前”を覆す 王道を装った大胆な挑戦",
+          "summary": "リアルサウンド映画部の編集スタッフが週替りでお届けする「週末映画館でこれ観よう！」。毎週末にオススメ映画・特集上映をご紹介。今週は、初めてのディズニー映画は『チキン・リトル』の玉置が『ビリーと魔法のはじまり』をプッシュ",
+          "url": "https://realsound.jp/movie/2026/12/post-2604437.html"
+        }
+      ]
+    },
+    {
       "issue": "第 06 期",
       "date": "2026-12-04",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
