@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 08 期",
+      "date": "2026-12-06",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "如果记忆可以被复制与改写，那么定义“我”的究竟是幽灵，还是承载它的义体？",
+        "by": "押井守 · 《攻壳机动队》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
+          "origTitle": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
+          "summary": "The Alfred P. Sloan Foundation has awarded philosophers Katie Creel (Michigan) and John Basl (Northeastern) $580,000 in continued support of their AI + Data Ethics and Philosophy of Science of […] The post Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program appeared first on Daily Nous ",
+          "url": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Philosophy Department Charity Fundraising Competition",
+          "origTitle": "Philosophy Department Charity Fundraising Competition",
+          "summary": "“Is your department better than MIT? This question is surely on all of our minds, as departments vie for the do-gooder throne to unseat the […] The post Philosophy Department Charity Fundraising Competition appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/01/philosophy-department-charity-fundraising-competition/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "APA Member Interview: Charles R. Fox",
+          "origTitle": "APA Member Interview: Charles R. Fox",
+          "summary": "Charles R. Fox, O.D., Ph.D., psychologist, vision scientist, rehabilitation optometrist, and systems neuroscientist received the Ph.D. from Brandeis University and additional fellowship training with Columbia University and Washington University in St. Louis (NASA, Fight-For-Sight, and NIH). He is currently a professor",
+          "url": "https://blog.apaonline.org/2026/12/04/apa-member-interview-charles-r-fox/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "バカリズム脚本『ノンレムの窓』第9弾、12月13日放送 キャストに染谷将太、伊藤淳史ら",
+          "origTitle": "バカリズム脚本『ノンレムの窓』第9弾、12月13日放送 キャストに染谷将太、伊藤淳史ら",
+          "summary": "バカリズムが脚本と“窓先案内人”を務めるオムニバスドラマ『ノンレムの窓 2026・冬』が、12月13日22時30分より日本テレビ系で放送されることが決定した。 『ノンレムの窓』は、“夢と現実”“現実と非現実”の狭間を",
+          "url": "https://realsound.jp/movie/2026/12/post-2604734.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "櫻井翔主演『白銀山荘占拠』に月城かな、浅野雅博、中村隆希が出演 武蔵を追う監察官役に",
+          "origTitle": "櫻井翔主演『白銀山荘占拠』に月城かな、浅野雅博、中村隆希が出演 武蔵を追う監察官役に",
+          "summary": "2027年1月10日22時より日本テレビ系で放送される、櫻井翔主演の新春2時間スペシャルドラマ『白銀山荘占拠』の追加キャストとして、月城かな、浅野雅博、中村隆希の出演が発表された。 本作は、櫻井が刑事・武蔵三郎を演じ",
+          "url": "https://realsound.jp/movie/2026/12/post-2604833.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "MUBI Notebook · 影像美学",
+          "lang": "en",
+          "zhTitle": "Small Pictures | Goodbye to Humanism!",
+          "origTitle": "Small Pictures | Goodbye to Humanism!",
+          "summary": "Widget (Nathan Fielder, Anne Jennings, 2006). What makes internet videos so effortlessly watchable? I’d like to suggest that the unique appeal of this medium lies not in the aesthetics of the form or the thoughtfulness of the content but rather in its open-endedness and nonchalance. In a world of images where studios, ",
+          "url": "https://mubi.com/en/notebook/posts/small-pictures-goodbye-to-humanism"
+        }
+      ]
+    },
+    {
       "issue": "第 07 期",
       "date": "2026-12-05",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
