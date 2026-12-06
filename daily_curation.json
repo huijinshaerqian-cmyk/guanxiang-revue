@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 09 期",
+      "date": "2026-12-07",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "密涅瓦的猫头鹰要等黄昏到来，才会起飞。",
+        "by": "黑格尔 · 《法哲学原理》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "Friendship and Epistemic Injustice",
+          "origTitle": "Friendship and Epistemic Injustice",
+          "summary": "Imagine two people: Sita and Paul. Sita tells Paul that she experienced sexual harassment at work. While Paul has no good reason to disbelieve Sita, he doubts that what she is saying is true. As it happens, Paul has a sexist bias: he tends to think women are hysterical and therefore prone to exaggerate in […] The post ",
+          "url": "https://blog.apaonline.org/2026/12/01/friendship-and-epistemic-injustice/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "What is Stupidity?",
+          "origTitle": "What is Stupidity?",
+          "summary": "Words like “stupid,” “foolish,” “idiotic” enjoy a wide range of usage in ordinary parlance. Even the most kind-hearted of us sometimes feel ourselves getting angry at someone else’s (perceived) stupidity. But what do such concepts mean, exactly? The history of philosophy offers no fully worked-out theory of stupidity. ",
+          "url": "https://blog.apaonline.org/2026/11/30/what-is-stupidity/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Aeon Philosophy",
+          "lang": "en",
+          "zhTitle": "When I vanished",
+          "origTitle": "When I vanished",
+          "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
+          "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "西田尚美＆チョン・ヨンジュ、『メリーベリーラブ』最終回にゲスト出演",
+          "origTitle": "西田尚美＆チョン・ヨンジュ、『メリーベリーラブ』最終回にゲスト出演",
+          "summary": "チ・チャンウクと今田美桜がW主演を務めるドラマ『メリーベリーラブ』（日本テレビ系）の最終回に、西田尚美とチョン・ヨンジュがゲスト出演することが発表された。 本作は、日本テレビと、『愛の不時着』『涙の女王』などを生み出",
+          "url": "https://realsound.jp/movie/2026/12/post-2604849.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "坂井真紀、木村文乃主演ドラマ『カフネ』に出演 こばやし元樹＆鈴木保奈美は夫婦役に",
+          "origTitle": "坂井真紀、木村文乃主演ドラマ『カフネ』に出演 こばやし元樹＆鈴木保奈美は夫婦役に",
+          "summary": "2027年1月9日より日本テレビ系で放送がスタートする木村文乃主演ドラマ『カフネ』の追加キャストとして、坂井真紀、こばやし元樹、鈴木保奈美の出演が発表された。 原作は、累計発行部数68万部を突破し、2025年本屋大賞",
+          "url": "https://realsound.jp/movie/2026/12/post-2605246.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "MUBI Notebook · 影像美学",
+          "lang": "en",
+          "zhTitle": "Shinji Aoyama: One-Hit, Many Wonders",
+          "origTitle": "Shinji Aoyama: One-Hit, Many Wonders",
+          "summary": "Shiguéhiko Hasumi, Kiyoshi Kurosawa, and Shinji Aoyama when they were making a film series for the magazine Mayonaka . Reproduced from Eiga Nagabanashi (『映画長話』), a book-length conversation between the three. Photograph by Erina Fujiwara. When you’re traveling, there’s that first day when you’re at your hotel and you lo",
+          "url": "https://mubi.com/en/notebook/posts/shinji-aoyama-one-hit-many-wonders"
+        }
+      ]
+    },
+    {
       "issue": "第 08 期",
       "date": "2026-12-06",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
