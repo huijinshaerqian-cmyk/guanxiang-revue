@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-06T21:50:36.312Z",
+ "generatedAt": "2026-12-07T03:27:20.008Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": 10,
+  "豆瓣书评": "fail: fetch failed",
   "豆瓣影评": 6,
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
-  "Full Frontal": 0,
+  "Full Frontal": 5,
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -131,11 +131,22 @@
    "zhExcerpt": ""
   },
   {
-   "title": "西田尚美＆チョン・ヨンジュ、『メリーベリーラブ』最終回にゲスト出演",
-   "link": "https://realsound.jp/movie/2026/12/post-2604849.html",
-   "excerpt": "チ・チャンウクと今田美桜がW主演を務めるドラマ『メリーベリーラブ』（日本テレビ系）の最終回に、西田尚美とチョン・ヨンジュがゲスト出演することが発表された。 本作は、日本テレビと、『愛の不時着』『涙の女王』などを生み出",
+   "title": "台灣原創 VTuber 品牌「紫貓屋」公開一期生新成員 雪國公主「雪玖」將於 12/17 初配信",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316265",
+   "excerpt": "台灣原創 VTuber 品牌「紫貓屋 ZimaoStudio」近日公開旗下 VTuber 企劃「雙聲之境 Twin」第二位成員「雪玖 Yukyuu」的出道預告影片，並宣布將於 2026 年 12 月 17 日晚間 8 點正式舉行初配信。繼今年 9 月出道的蝙蝠歌姬「夜露妮亞」後，這位有著優雅外表、私底下卻是重度....",
    "image": "",
-   "pubDate": "2026-12-06T21:00:40.000Z",
+   "pubDate": "2026-12-07T03:10:59.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 40
+  },
+  {
+   "title": "朝ドラ『ブラッサム』“珠”石橋静河×“一路”染谷将太に不穏な空気？ 微笑ましい文豪たちも",
+   "link": "https://realsound.jp/movie/2026/12/post-2605518.html",
+   "excerpt": "朝ドラ『ブラッサム』第51回では、人気作家の珠と新連載が打ち切りとなった一路の間に、互いを気遣うゆえの小さな壁が生まれ始める。",
+   "image": "",
+   "pubDate": "2026-12-07T03:00:39.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -144,11 +155,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "坂井真紀、木村文乃主演ドラマ『カフネ』に出演 こばやし元樹＆鈴木保奈美は夫婦役に",
-   "link": "https://realsound.jp/movie/2026/12/post-2605246.html",
-   "excerpt": "2027年1月9日より日本テレビ系で放送がスタートする木村文乃主演ドラマ『カフネ』の追加キャストとして、坂井真紀、こばやし元樹、鈴木保奈美の出演が発表された。 原作は、累計発行部数68万部を突破し、2025年本屋大賞",
+   "title": "住民同士の本音と偏見があらわになり議論が白熱 『VOTE 住民会議』日本版予告公開",
+   "link": "https://realsound.jp/movie/2026/12/post-2605291.html",
+   "excerpt": "2027年1月8日よりヒューマントラストシネマ有楽町、恵比寿ガーデンシネマ、アップリンク吉祥寺ほかにて全国順次公開される映画『VOTE 住民会議』の日本版予告が公開された。 本作は、スペインの映画監督サンティアゴ・レ",
    "image": "",
-   "pubDate": "2026-12-06T21:00:22.000Z",
+   "pubDate": "2026-12-07T03:00:37.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -157,11 +168,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "杏花、松本怜生ら、松本穂香主演『あいまい弁護士 相原舞』に出演 こたけ正義感は本人役",
-   "link": "https://realsound.jp/movie/2026/12/post-2604708.html",
-   "excerpt": "フジテレビ系にて2027年1月13日より放送される、松本穂香主演の水10ドラマ『あいまい弁護士 相原舞』の追加キャストとして、杏花、松本怜生、田鍋梨々花、浜野謙太、こたけ正義感が出演することが発表された。",
+   "title": "アニメーション映画『TAMALA2030 -a punk cat in dark-』場面写真 新たな公開劇場も",
+   "link": "https://realsound.jp/movie/2026/12/post-2605527.html",
+   "excerpt": "2027年1月22日に日米同時公開されるアニメーション映画『TAMALA2030 -a punk cat in dark-』の場面写真が公開された。 本作は、X JAPANのhideが設立したソロレーベル“LEMON",
    "image": "",
-   "pubDate": "2026-12-06T21:00:12.000Z",
+   "pubDate": "2026-12-07T03:00:22.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -170,11 +181,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "『アベンジャーズ／エンドゲーム』地上波初放送決定 12月29日19時よりフジテレビ系で",
-   "link": "https://realsound.jp/movie/2026/12/post-2605025.html",
-   "excerpt": "フジテレビ系にて、12月29日に映画『アベンジャーズ／エンドゲーム』が放送されることが決定した。本作の地上波放送は初となる。",
+   "title": "NHKドラマ10『デンジャラス』キービジュアル公開 吉岡里帆「私の俳優人生をかけた一作」",
+   "link": "https://realsound.jp/movie/2026/12/post-2605419.html",
+   "excerpt": "吉岡里帆が主演を務めるNHKドラマ10『デンジャラス』の放送開始日が2027年1月19日に決定。あわせてキービジュアルと相関図が公開された。 本作は、作家・桐野夏生が文豪・谷崎潤一郎に挑んだ同名小説を原作としたエンタ",
    "image": "",
-   "pubDate": "2026-12-06T20:30:55.000Z",
+   "pubDate": "2026-12-07T03:00:11.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -183,11 +194,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "朝ドラ『ブラッサム』“一路”染谷将太の良き夫像 嘘のない“温度”を体現する演技力",
-   "link": "https://realsound.jp/movie/2026/12/post-2604561.html",
-   "excerpt": "染谷将太の温かな演技の魅力を分析。『ブラッサム』の西尾一路役をはじめ、『田鎖ブラザーズ』や『べらぼう』で見せた脆さと純粋さを絶賛する。",
+   "title": "トッド・ヘインズ監督『キャロル』10周年特別上映決定 劇場別ミニポスターの入プレも",
+   "link": "https://realsound.jp/movie/2026/12/post-2605608.html",
+   "excerpt": "ケイト・ブランシェットとルーニー・マーラが共演した2015年の映画『キャロル』が、日本公開10周年を記念して全国12劇場で期間限定特別上映されることが決定した。 パトリシア・ハイスミスの小説を映画化した本作は、195",
    "image": "",
-   "pubDate": "2026-12-06T20:30:12.000Z",
+   "pubDate": "2026-12-07T03:00:04.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -196,11 +207,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "GACKT、『獄中捜査』で特殊能力を操る檻の中の殺人犯に 五分刈り姿披露のビジュアルも",
-   "link": "https://realsound.jp/movie/2026/12/post-2605448.html",
-   "excerpt": "2027年1月10日よりABCテレビ・テレビ朝日系で放送がスタートする『獄中捜査〜死者の最期を視る男〜』にGACKTが出演することが決定。松本まりかとW主演を務める。 本作は、孤高の刑事と檻の中の殺人犯が手を組み、闇",
+   "title": "台湾と韓国の歴代興収No.1作品 『陽だまりの歌が聴こえる』『王と生きる男』コラボ予告公開",
+   "link": "https://realsound.jp/movie/2026/12/post-2605548.html",
+   "excerpt": "台湾映画史上No.1の興行収入を記録した『陽だまりの歌が聴こえる』と韓国映画史における歴代興収No.1ヒット作『王と生きる男』のスペシャルコラボ予告が公開された。 『陽だまりの歌が聴こえる』は2027年1月1日に、『",
    "image": "",
-   "pubDate": "2026-12-06T20:00:06.000Z",
+   "pubDate": "2026-12-07T03:00:01.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -209,11 +220,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Because I, the True Saint, was Banished, that Country is Done For! Volumes 1-6 Manga Review",
-   "link": "https://www.animenewsnetwork.com/review/because-i-the-true-saint-was-banished-that-country-is-done-for/volumes-1-6/.244409",
-   "excerpt": "It probably won’t charm jaded fans who have had it up to <i>here</i> with saints and their storylines, but it’s a remarkably comfortable story.",
+   "title": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-06/the-cynical-knight-and-gentle-princess-fantasy-romance-manga-gets-tv-anime/.244536",
+   "excerpt": "Umetarō Aoi's story of betrothed knight & eccentric princess who build fairy homes together",
    "image": "",
-   "pubDate": "2026-12-06T17:00:00.000Z",
+   "pubDate": "2026-12-07T03:00:00.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
@@ -222,11 +233,50 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Undead Unluck Anime Season 2 to Air in 2028",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
-   "excerpt": "The official website for the television anime of Yoshifumi Tozuka's Undead Unluck manga posted an early teaser visual for the second anime season on Monday....",
+   "title": "Hirayasumi Anime's Trailer Reveals Gen Hoshino's Opening Song, January 9 Debut",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-06/hirayasumi-anime-trailer-reveals-gen-hoshino-opening-song-january-9-debut/.244534",
+   "excerpt": "Anime streams on Netflix on same day as Japaense TV debut",
    "image": "",
-   "pubDate": "2026-12-06T15:18:12.000Z",
+   "pubDate": "2026-12-07T00:49:54.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Dead Account Manga Enters Hiatus Due to Parental Leave",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-06/dead-account-manga-enters-hiatus-due-to-parental-leave/.244526",
+   "excerpt": "Shizumu Watanabe aims to resume series in February",
+   "image": "",
+   "pubDate": "2026-12-07T00:15:13.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Super Psychic Policeman Chojo Anime Casts Jun Fukuyama",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-06/super-psychic-policeman-chojo-anime-casts-jun-fukuyama/.244525",
+   "excerpt": "Fukuyama plays protagonist of creator's <cite>Samon the Summoner</cite> manga",
+   "image": "",
+   "pubDate": "2026-12-06T23:51:24.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Spy×Family Anime Season 4 Streams Teaser",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
+   "excerpt": "New season airs in 2027",
+   "image": "",
+   "pubDate": "2026-12-06T23:41:17.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
@@ -248,19 +298,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Cover Corporation Invests in Korean Virtual Idol Agency VRECORD",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-06/cover-corporation-invests-in-korean-virtual-idol-agency-vrecord/.244465",
-   "excerpt": "VRECORD's virtual idol group MW:MEU has 200,000+ subscribers on YouTube",
-   "image": "",
-   "pubDate": "2026-12-06T14:15:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "ECPR Workshop: “The Limits of Consent: Reassessing its Role as a Standard of Political Legitimacy” (1-4 June, Trieste)",
    "link": "https://www.hegelpd.it/ecpr-workshop-the-limits-of-consent-reassessing-its-role-as-a-standard-of-political-legitimacy-1-4-june-trieste/",
    "excerpt": "We are happy to give notice of the Workshop The Limits of Consent: Reassessing its Role as a Standard of …",
@@ -272,32 +309,6 @@
    "taste": 65,
    "zhTitle": "ECPR 研讨会：“同意的限度：重新评估其作为政治合法性标准的作用”（6 月 1-4 日，的里雅斯特）",
    "zhExcerpt": "我们很高兴地通知研讨会“同意的限制：重新评估其作为……标准的作用”"
-  },
-  {
-   "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523",
-   "excerpt": "Satoshi Hino voices demon Jabara with songs by Mega Shinnosuke, Subaru Ōzora",
-   "image": "",
-   "pubDate": "2026-12-06T12:48:15.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Darkroom Streams The Piano Forest Anime Film",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-06/darkroom-streams-the-piano-forest-anime-film/.244518",
-   "excerpt": "Film adaptation of Makoto Isshiki's manga premiered in Japan in 2007",
-   "image": "",
-   "pubDate": "2026-12-06T12:15:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
   },
   {
    "title": "When I vanished",
@@ -487,6 +498,61 @@
    "taste": 16
   },
   {
+   "title": "《不死不運 第二季》預定 2028 年開播 超前導視覺圖搶先公開",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316260",
+   "excerpt": "由戶塚慶文所著作品改編，電視動畫《不死不運 第二季》近日公開了作品的超前導視覺圖，並且宣布動畫將於 2028 年開播的消息。 《不死不運》故事描述出雲風子（不運）在某日再也受不了自己總是給身旁的人帶來不幸，決定一死了之；此時卻突然出現一名全身赤裸的神秘男子（....",
+   "image": "",
+   "pubDate": "2026-12-07T02:52:49.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "比起悬浮的剧本，唐嫣跌入东非大裂谷的演技才是劝退的根本 (评论: 此刻的生活)",
+   "link": "https://movie.douban.com/review/17942587/",
+   "excerpt": "叮咚叮咚评论: 此刻的生活 (https://movie.douban.com/subject/36449466/) 评价: 较差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u4f5c\\u4e3a\\u4ece\\u5c...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937989359.jpg",
+   "pubDate": "2026-12-07T02:30:53.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《GTA5》在线模式“冬季庆典”预热开启，本月17日迎来雪景地图",
+   "link": "https://www.gcores.com/articles/223208",
+   "excerpt": "为庆祝南圣安地列斯一年之中最美妙的时节,《GTA5》在线模式“冬季庆典”预热活动现已正式开幕。即日起至12月9日，R星将展示洛圣都的隐秘一面，借此炒热节日气氛。“FIB档案”奖励双倍GTA游戏币和声望值，“觅迹行动”和洗钱任务派发三倍GTA游戏币和声望值。 12月10日至16日：飞来横财，空运货物出售提供双倍回报，“颠覆计划”任务提供三倍GTA游戏币和声望值，还有拉机能量高空跳伞提供四倍GTA游戏币和声望值。在飞行学校课程中磨练空中技巧，基础报酬变为双倍GTA游戏币和声望值，然后参加“LSA行动”炫技，并赚取双倍G",
+   "image": "https://image.gcores.com/cc8baea7ef8d09f942fa4568f722ec22-3840-2160.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-07T01:10:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《深空当铺：可能是偷的》废料客免费内容更新将于12月11日实装",
+   "link": "https://www.gcores.com/articles/223206",
+   "excerpt": "《深空当铺：可能是偷的》废料客免费内容更新将于12月11日上线。此次更新将推出全新的废料客初始场景，并扩展枪匠玩法以支持玩家自行制作弹药。开发团队表示，目前公开的只是本次更新的一小部分，其余新增内容将在更新上线当天揭晓。“枪匠扩展：弹药复装”的内容包括： 新弹药：12号口径霰弹 新机器：弹药复装机，可在店铺打烊后的夜间制作弹药 原料：每发弹药都需要一个弹壳、一个弹头、底火和火药 口径规则：每种口径都需要专属的弹壳和弹头。底火和火药适用于所有口径。 回收利用：你可以清洗用过的弹壳并重复使用 火药：使用全新的化学配方制",
+   "image": "https://image.gcores.com/a0272d0ba4dfc5199a641bd73bc3df36-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-07T01:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《守望先锋》公布新英雄“哈德逊”预览，《猪猪侠》联动在路上",
+   "link": "https://www.gcores.com/articles/223209",
+   "excerpt": "《守望先锋》公布全新输出英雄“哈德逊”预览。同时，游戏还确认迎来和《猪猪侠》的重磅联动。官方表示，化身猪猪侠，勇敢向前进。联动内容详情将在未来公布。 哈德逊这位深谙街头门道的私家侦探，可不怕弄脏双手。他用审讯者手枪轰击敌人，撑开挡雨伞抵挡伤害，借助飞檐索灵活切入或撤离战斗，再用大摆拳痛击敌人，使其减速。12月9日，第6赛季正式上线。届时玩家可化身全新输出英雄哈德逊，加入战斗。",
+   "image": "https://image.gcores.com/f334cbb246fb455ae3d0c5e52873463d-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-07T00:45:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "譯者穿越到 RPG 世界？《瘋狂本地化》遊玩影片出爐 同場展出開發中迷你遊戲裝置",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=316259",
    "excerpt": "由三人獨立遊戲開發團隊「顧名不思義（Misnomer）」打造、以遊戲在地化工作為題材的冒險 RPG《瘋狂本地化（Crazy Localization）》於 2026 G-EIGHT 遊戲展開放試玩，巴哈姆特也特別帶來本作的實機遊玩影片，並於現場訪問到負責遊戲程式設計的日本遊戲開發商 LeonaSoftware ....",
@@ -505,6 +571,17 @@
    "pubDate": "2026-12-06T15:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "无人接盘的宇宙级坠落 (评论: 神秘博士 第十二季)",
+   "link": "https://movie.douban.com/review/17941983/",
+   "excerpt": "Protostell_评论: 神秘博士 第十二季 (https://movie.douban.com/subject/30377045/) 评价: 较差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u6211\\u597d\\u5d29\\u6e...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2580146609.jpg",
+   "pubDate": "2026-12-06T14:17:03.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -564,39 +641,6 @@
    "taste": 16
   },
   {
-   "title": "受《GTA 6》發售影響？調查指 Steam 11 月營收首度罕見負成長",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316256",
-   "excerpt": "根據總部位於挪威的遊戲市場數據分析機構 Alinea Analytics 發表的產業電子報 Alinea Insight 報告指出，Steam 2026 年 11 月營收較去年同旗下滑，這是 Valve 史上首度出現該年度 11 月營收較去年負成長的狀況，而研究機構推測原因應該是眾所矚目的遊戲《俠盜獵車手 6（....",
-   "image": "",
-   "pubDate": "2026-12-06T06:57:11.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "末日下最後兩名人類的最後一夜！恐怖視覺小說遊戲《睡前派對》電玩瘋實機試玩影片公開",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316255",
-   "excerpt": "由獨立遊戲研發團隊 KittyWampus 開發、恐怖題材視覺小說遊戲《睡前派對》此次在 G-Eight 2026 遊戲展中開放玩家試玩，巴哈姆特電玩瘋帶來現場一手實機試玩影片，帶領玩家一窺這段在世界末日降臨之際、由地球上最後兩名少女共同度過的神秘一夜。 《睡前....",
-   "image": "",
-   "pubDate": "2026-12-06T06:21:47.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "战争财还可以这样发 (评论: 佩蒂奥医生)",
-   "link": "https://movie.douban.com/review/17941224/",
-   "excerpt": "不懂翁评论: 佩蒂奥医生 (https://movie.douban.com/subject/5114636/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \" \\u4e8c\\u6218\\u...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2553169486.jpg",
-   "pubDate": "2026-12-06T06:18:05.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "在这个最务实的时代，为什么我们依然疯狂迷恋切·格瓦拉？ (评论: 摩托日记)",
    "link": "https://book.douban.com/review/17935061/",
    "excerpt": "理想国imaginist评论: 摩托日记 (https://book.douban.com/subject/38642773/) 评价: 力荐 {\"blocks\":[{\"key\":\"7d7rk\",\"text\":\"一、告别\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":4,\"s...",
@@ -641,17 +685,6 @@
    "taste": 0
   },
   {
-   "title": "大幕方启，虚实有迹：《白银之城》公测前瞻特别节目消息汇总",
-   "link": "https://www.gcores.com/articles/223185",
-   "excerpt": "在今日19时播出的《白银之城》公测前瞻特别节目中，官方公开了1.0版本内容与公测福利。游戏确认将于12月14日开启全球公测，同步登陆 PC、PlayStation 5、iOS 与 Android 平台。目前官网显示的全球预约量已突破3000万。 本次节目由 Rita 主持，制作人帕克、策划 Ding 与发行白水出镜讲解。 世界观与主线 《白银之城》是乐元素开发的虚幻引擎5大世界侦探 ARPG。故事背景设定在19世纪，舞台是围绕虚构能源「液态白银」工业化而建立的白银城，液态白银在城中通常简称为液银。玩家将扮演一名侦探",
-   "image": "https://image.gcores.com/567151e1217bcbe4a4ea91795bb1b53f-1268-713.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-05T12:05:34.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "霸凌不容美化！现实题材创作须坚守价值底线 (评论: 此刻的生活)",
    "link": "https://movie.douban.com/review/17940053/",
    "excerpt": "好心情^_^评论: 此刻的生活 (https://movie.douban.com/subject/36449466/) 评价: 很差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u770b\\u4e86\\u300a\\u6...",
@@ -659,39 +692,6 @@
    "pubDate": "2026-12-05T10:15:37.000Z",
    "source": "豆瓣影评",
    "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "空有精致外壳，难触生活内核 (评论: 此刻的生活)",
-   "link": "https://movie.douban.com/review/17939821/",
-   "excerpt": "茶一白评论: 此刻的生活 (https://movie.douban.com/subject/36449466/) 评价: 较差 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937989359.jpg",
-   "pubDate": "2026-12-05T07:13:36.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《怪物猎人 荒野》NS2版评测：迟到一年多的掌机狩猎",
-   "link": "https://www.gcores.com/articles/222977",
-   "excerpt": "在正式发售一年多之后，《怪物猎人 荒野》终于在12月4日登陆NS2平台，而我也在前几天有幸体验到了这个版本。 对于不少《怪物猎人》系列的老玩家来说，PSP时代的狩猎经历应该是一段很难忘记的回忆。当年能够随时随地拿出掌机，与身边的朋友一起挑战怪物，几乎成为了这个系列最具代表性的游玩方式之一。 当然，《怪物猎人》并没有就此告别掌机，《怪物猎人 崛起》就是在NS上首发的。只不过从《世界》到《荒野》，CAPCOM在系列主轴作品中不断追求更加庞大的场景规模、更加复杂的生态环境，以及更具临场感的狩猎体验。当《荒野》这样一款对硬",
-   "image": "https://image.gcores.com/2f12cd3ccdb20f149a2426a82745b365-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-05T01:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《GTA6》生活压力检测器（上）",
-   "link": "https://www.gcores.com/radios/223179",
-   "excerpt": "主播：卷饼、哈迪、金花、蛋挞、小朱、老袁 因为知乎的游戏制作人大师课活动，恰好凑齐了这个阵容，平时不怎么张扬的卷饼在GTA的世界里展示出了完全不同的一面，现场人多麦少，麦克风递来递去难免收音受些影响，大家见谅吧～感谢蛋挞老师的连夜制作！ 多多互动就是现阶段对超游的最大支持～！",
-   "image": "https://image.gcores.com/afc79d44-d4ac-4585-ad2c-99764f5f0ddf-640-640.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-04T22:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
    "lang": "zh",
    "taste": 0
   },
@@ -705,17 +705,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "如何解决“过于在意他人评价”的问题，核市奇谭Vol.131",
-   "link": "https://www.gcores.com/radios/222860",
-   "excerpt": "本期时间轴制作：老斧子 本期我们想聊的是如何解决“过于在意他人评价”的问题。同时聊了聊近期在看在玩的作品，包括但不限于《GTA6》《后会友期》《乔乔福音》《消失的搭车客》。",
-   "image": "https://image.gcores.com/341a0caca5dde5f086b02f2217580bc3-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-04T15:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "翻译｜《工薪女孩》：你听说过剩余价值吗？ (评论: 工薪女孩)",
@@ -821,17 +810,6 @@
    "taste": 16
   },
   {
-   "title": "新本格的活化石，黄金时代的延续 (评论: 『石球城』殺人事件)",
-   "link": "https://book.douban.com/review/17937108/",
-   "excerpt": "闪光少女🍍评论: 『石球城』殺人事件 (https://book.douban.com/subject/3310024/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u53c8\\u5feb\\u5230\\u5...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35504429.jpg",
-   "pubDate": "2026-12-03T11:36:47.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": -22
-  },
-  {
    "title": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
    "link": "https://fullfrontal.moe/oshi-no-ko/",
    "excerpt": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
@@ -843,6 +821,28 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+  },
+  {
+   "title": "新本格的活化石，黄金时代的延续 (评论: 『石球城』殺人事件)",
+   "link": "https://book.douban.com/review/17937108/",
+   "excerpt": "闪光少女🍍评论: 『石球城』殺人事件 (https://book.douban.com/subject/3310024/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u53c8\\u5feb\\u5230\\u5...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35504429.jpg",
+   "pubDate": "2026-12-03T11:36:47.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": -22
+  },
+  {
+   "title": "《仙剑奇侠传四：重制》公布PC配置要求，需130G可用空间",
+   "link": "https://www.gcores.com/articles/223207",
+   "excerpt": "《仙剑奇侠传四：重制》现已公布 PC 版配置要求。官方表示，本作需要130GB空间，最低需 RTX 2060 Super 方可游玩，详情如下： 最低配置 操作系统：Windows 10 64-bit 处理器：Intel Core i5-8400 / AMD Ryzen 5 1600 内存：12 GB RAM 显卡：NVIDIA RTX 2060 Super / AMD Radeon RX 5700 DirectX：版本12 存储空间：130 GB可用空间 声卡：兼容Windows的音频设备 推荐配置 操作系统：Wi",
+   "image": "https://image.gcores.com/3295f81a0502083801e987dff3f16d09-1600-900.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-07T01:25:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": -38
   },
   {
    "title": "脱离群众的假知识分子的胡言乱语 (评论: 中国菜市场)",
