@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 11 期",
+      "date": "2026-12-09",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "自然应当是可见的精神，精神应当是不可见的自然。",
+        "by": "谢林 · 《自然哲学理念》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "New Release: Simone Farinella, “Hegel e la Qabbalah. Analisi e ricostruzione di una cornice storiografica” (ETS, 2026)",
+          "origTitle": "New Release: Simone Farinella, “Hegel e la Qabbalah. Analisi e ricostruzione di una cornice storiografica” (ETS, 2026)",
+          "summary": "We are glad to give notice of the release of the volume Hegel e la Qabbalah. Analisi e ricostruzione di …",
+          "url": "https://www.hegelpd.it/new-release-simone-farinella-hegel-e-la-qabbalah-analisi-e-ricostruzione-di-una-cornice-storiografica-ets-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "Symposium: “The Logics, Politics and Aesthetics of Mediation” (Utrecht, 11–12 December 2026)",
+          "origTitle": "Symposium: “The Logics, Politics and Aesthetics of Mediation” (Utrecht, 11–12 December 2026)",
+          "summary": "We are pleased to give notice of the symposium The Logics, Politics and Aesthetics of Mediation, which will take place …",
+          "url": "https://www.hegelpd.it/conference-the-logics-politics-and-aesthetics-of-mediation-utrecht-11-12-december-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "APA Issues Letter Defending Philosophy at The New School against Possible Cuts",
+          "origTitle": "APA Issues Letter Defending Philosophy at The New School against Possible Cuts",
+          "summary": "A restructuring of The New School will lead to the institution’s liberal-arts and doctoral-education offerings being “very different” than they are now, and “will both […] The post APA Issues Letter Defending Philosophy at The New School against Possible Cuts appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "『いろはの恋』時空を超えたあまりに切ない三角関係 脚本の巧みさに圧倒された最終章前編",
+          "origTitle": "『いろはの恋』時空を超えたあまりに切ない三角関係 脚本の巧みさに圧倒された最終章前編",
+          "summary": "教師の過重労働や生徒の不登校、保護者からの過度な要求といった現代の教育現場が抱える苦しみに真正面から向き合いながら、タイムスリップという設定を活かした切ない恋模様を丁寧に紡いできた『いろはの恋は時代をかける』（TBS系）。最終章前編となる第9話は、そのすべてが一本の線で繋がる脚本の巧みさに圧倒される回となった。",
+          "url": "https://realsound.jp/movie/2026/12/post-2606687.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "現実世界が舞台の『ポケモン：ワイルドカード』新特報映像 公開時期は2027年夏に決定",
+          "origTitle": "現実世界が舞台の『ポケモン：ワイルドカード』新特報映像 公開時期は2027年夏に決定",
+          "summary": "劇場アニメ『ポケモン：ワイルドカード』が2027年夏に全国公開されることが決定。あわせて30秒の特報映像第2弾が公開された。 本作は、ポケモン映画としては7年ぶりとなる最新作で、シリーズで初めて“ポケモンカードゲーム",
+          "url": "https://realsound.jp/movie/2026/12/post-2607859.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "Phuong Mai Nguyen And AJ Dungo On How A Student Surfing Project Became ‘In Waves’ (EXCLUSIVE VIDEO)",
+          "origTitle": "Phuong Mai Nguyen And AJ Dungo On How A Student Surfing Project Became ‘In Waves’ (EXCLUSIVE VIDEO)",
+          "summary": "In Cartoon Brew’s exclusive video Q&A, the director and author discuss how the animated feature intertwines a Southern California love story with surf history.",
+          "url": "https://www.cartoonbrew.com/feature-film/in-waves-phuong-mai-nguyen-aj-dungo-qa-270310.html"
+        }
+      ]
+    },
+    {
       "issue": "第 10 期",
       "date": "2026-12-08",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
