@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 10 期",
+      "date": "2026-12-08",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "有两样东西，越是经常而持久地对它们反复思考，它们就越是使心灵充满常新而日益增长的惊赞和敬畏：我头上的星空和我心中的道德律。",
+        "by": "康德 · 《实践理性批判》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "Seminar: Zdravko Kode, “Hegel’s Critique of Democracy. The Problem of Representation in the Modern State” (Namur and Online, December 10, 2026)",
+          "origTitle": "Seminar: Zdravko Kode, “Hegel’s Critique of Democracy. The Problem of Representation in the Modern State” (Namur and Online, December 10, 2026)",
+          "summary": "We are pleased to announce that Zdravko Kobe (University of Ljubljana) will give a talk entitled Hegel’s Critique of Democracy. …",
+          "url": "https://www.hegelpd.it/seminar-zdravko-kode-hegels-critique-of-democracy-the-problem-of-representation-in-the-modern-state-namur-and-online-december-10-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "International Workshop: “The Dialectics of Bildung: Freedom, Dependence, and Critique” (Potsdam, 11 December, 2026)",
+          "origTitle": "International Workshop: “The Dialectics of Bildung: Freedom, Dependence, and Critique” (Potsdam, 11 December, 2026)",
+          "summary": "We are please to announce the international workshop “The Dialectics of Bildung: Freedom, Dependence, and Critique”, which will take place …",
+          "url": "https://www.hegelpd.it/international-workshop-the-dialectics-of-bildung-freedom-dependence-and-critique-potsdam-11-december-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Applying to Graduate Programs in Continental Philosophy",
+          "origTitle": "Applying to Graduate Programs in Continental Philosophy",
+          "summary": "The New England Society for Continental Philosophy (NESCP) is publishing a series of blog posts on applying to graduate programs in Continental philosophy. According to […] The post Applying to Graduate Programs in Continental Philosophy appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/07/applying-to-graduate-programs-in-continental-philosophy/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "『南田南弁護士は天才肌』“湊人”高橋文哉が語る愛の哲学 障害者に愛する自由はあるか？",
+          "origTitle": "『南田南弁護士は天才肌』“湊人”高橋文哉が語る愛の哲学 障害者に愛する自由はあるか？",
+          "summary": "『南田南弁護士は天才肌』第8話は、知的障害のある女性への不同意性交等罪の裁判を通じ、障害者の恋愛や「愛の本質」を問う。また、南と湊人（高橋文哉）の対等で真っ直ぐな関係が、愛のあり方への一つの答えを示した。",
+          "url": "https://realsound.jp/movie/2026/12/post-2606902.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "末澤誠也主演ドラマ『奇妙な家』ヒロインに永瀬莉子 未解決事件に迫るポスターも",
+          "origTitle": "末澤誠也主演ドラマ『奇妙な家』ヒロインに永瀬莉子 未解決事件に迫るポスターも",
+          "summary": "2027年1月7日より放送がスタートする読売テレビ・日本テレビ系新木曜ドラマ『奇妙な家 ～【報告】とある未解決事件について～』のヒロインを永瀬莉子が演じることが決定した。 本作は、寺井衒と玄田げんたによる『【報告】と",
+          "url": "https://realsound.jp/movie/2026/12/post-2606967.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "Our Annual Look At The Year’s Oscar-Qualified Animated Shorts: 43 Profiles (And Counting)",
+          "origTitle": "Our Annual Look At The Year’s Oscar-Qualified Animated Shorts: 43 Profiles (And Counting)",
+          "summary": "As Academy shortlist voting opens, catch up on our filmmaker interviews and go behind the scenes with this year’s animated short contenders.",
+          "url": "https://www.cartoonbrew.com/awards/animated-shorts-oscars-interviews-270223.html"
+        }
+      ]
+    },
+    {
       "issue": "第 09 期",
       "date": "2026-12-07",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
