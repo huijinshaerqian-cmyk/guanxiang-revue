@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T17:54:53.593Z",
+ "generatedAt": "2026-12-10T07:37:01.440Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
   {
@@ -25,8 +25,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 105,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "研讨会：兹德拉夫科·科比，“黑格尔对民主的批判。现代国家中的代表权问题”（Namur and Online，2026 年 12 月 10 日）",
+   "zhExcerpt": "我们很高兴地宣布，兹德拉夫科·科比（卢布尔雅那大学）将发表题为“黑格尔的民主批判”的演讲。 ……"
   },
   {
    "title": "International Workshop: “The Dialectics of Bildung: Freedom, Dependence, and Critique” (Potsdam, 11 December, 2026)",
@@ -38,8 +38,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 105,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "国际研讨会：“成长的辩证法：自由、依赖和批判”（波茨坦，2026 年 12 月 11 日）",
+   "zhExcerpt": "我们很高兴地宣布国际研讨会“成长的辩证法：自由、依赖和批判”，该研讨会将举行……"
   },
   {
    "title": "Where “The Most Impactful Research Is Getting Done” in Philosophy",
@@ -51,8 +51,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "哲学中“最有影响力的研究正在哪里完成”",
+   "zhExcerpt": "公认的哲学研究是一个跟踪哲学领域“杰出已发表作品的五个公共标志”的网站，并根据这些提供部门排名[...]哲学中“最有影响力的研究正在完成”的帖子出现在"
   },
   {
    "title": "APA Issues Letter Defending Philosophy at The New School against Possible Cuts",
@@ -64,8 +64,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "APA 发出信函捍卫新学院的哲学，反对可能的削减",
+   "zhExcerpt": "新学院的重组将导致该机构的文科和博士教育课程与现在“非常不同”，并且“都将[……] APA后发出信函，捍卫新学院的哲学，反对可能的削减"
   },
   {
    "title": "James Lesher (1940-2026)",
@@ -77,8 +77,19 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "詹姆斯·莱舍 (1940-2026)",
+   "zhExcerpt": "北卡罗来纳大学教堂山分校哲学名誉教授詹姆斯·莱舍去世。 Lesher 教授因其在古代 [...] 方面的研究而闻名。James Lesher (1940-2026) 的帖子首先出现在 Daily Nous 上。"
+  },
+  {
+   "title": "从《政治的概念》说起——阿甘本的施米特-本雅明解释 (评论: 恶的隐秘)",
+   "link": "https://book.douban.com/review/17946305/",
+   "excerpt": "Peregrinus评论: 恶的隐秘 (https://book.douban.com/subject/37283557/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"fnq5c\", \"text\": \"1.1 \\u4ece\\u201c\\...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35109875.jpg",
+   "pubDate": "2026-12-09T12:11:15.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 61
   },
   {
    "title": "New Release: Simone Farinella, “Hegel e la Qabbalah. Analisi e ricostruzione di una cornice storiografica” (ETS, 2026)",
@@ -90,8 +101,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "新发布：Simone Farinella，“黑格尔和卡巴拉。史学框架的分析和重建”（ETS，2026）",
+   "zhExcerpt": "我们很高兴地通知《黑格尔与卡巴拉》一书的出版。分析和重构……"
   },
   {
    "title": "Applying to Graduate Programs in Continental Philosophy",
@@ -103,8 +114,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "申请大陆哲学研究生课程",
+   "zhExcerpt": "新英格兰大陆哲学学会（NESCP）正在发布一系列关于申请大陆哲学研究生课程的博客文章。根据 […] 申请大陆哲学研究生课程的帖子首先出现在 Dail 上"
   },
   {
    "title": "Online Philosophy Resources Weekly Update",
@@ -116,8 +127,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "在线哲学资源每周更新",
+   "zhExcerpt": "在线哲学资源的新条目和修订条目、哲学书籍的新评论、新的播客剧集、最近出版的开放获取哲学书籍等等……。 […] 在线哲学资源每周更新一文首先出现在 Daily Nous 上。"
   },
   {
    "title": "Symposium: “The Logics, Politics and Aesthetics of Mediation” (Utrecht, 11–12 December 2026)",
@@ -129,8 +140,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "研讨会：“调解的逻辑、政治和美学”（乌得勒支，2026 年 12 月 11 日至 12 日）",
+   "zhExcerpt": "我们很高兴地通知研讨会“调解的逻辑、政治和美学”，该研讨会将举行……"
   },
   {
    "title": "A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)",
@@ -142,173 +153,173 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "关于证明和进一步改进《手指公约》的温和建议（客座文章）",
+   "zhExcerpt": "《Daily Nous》的大多数读者都会熟悉在会谈中进行讨论管理的“手/手指”方法：您可以举手以将其放在[...]帖子《为手手指公约辩护和进一步改进的温和建议》（客座文章）"
   },
   {
-   "title": "Hirayasumi Volumes 1-3 Manga Review",
-   "link": "https://www.animenewsnetwork.com/review/hirayasumi/volumes-1-3/.244212",
-   "excerpt": "Life is often best appreciated in moments when we stop to slow down, and <i>Hirayasumi</i> is a story all about taking it as it comes.",
-   "image": "",
-   "pubDate": "2026-12-09T17:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "The Fable Season 2 Anime's Main Trailer Reveals Opening Theme Song",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-09/the-fable-season-2-anime-main-trailer-reveals-opening-theme-song/.244616",
-   "excerpt": "Reol performs \"NOIR\" for January 9 series",
-   "image": "",
-   "pubDate": "2026-12-09T15:02:59.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『ソニック vs メタルソニック／超！時空決戦！』2027年4月2日公開 予告＆ビジュアルも",
-   "link": "https://realsound.jp/movie/2026/12/post-2608467.html",
-   "excerpt": "映画『ソニック』シリーズ最新作『Sonic The Hedgehog 4（原題）』が、『ソニック vs メタルソニック／超！時空決戦！』の邦題で2027年4月2日に日本公開されることが決定。あわせて字幕版予告とティザー",
-   "image": "",
-   "pubDate": "2026-12-09T15:00:11.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Live-Action Sonic the Hedgehog 4 Film's Trailer Introduces Amy, Metal Sonic",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-sonic-the-hedgehog-4-film-trailer-introduces-amy-metal-sonic/.244623",
-   "excerpt": "Film opens on March 19",
-   "image": "",
-   "pubDate": "2026-12-09T14:59:41.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "The Apothecary Diaries: The Late Lady's Treasure Film Screens in N. America on March 26",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-09/the-apothecary-diaries-the-late-lady-treasure-film-screens-in-n-america-on-march-26/.244624",
-   "excerpt": "English-subbed trailer streamed",
-   "image": "",
-   "pubDate": "2026-12-09T14:49:10.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『ポリティカルパン』“玉矢”香取慎吾の独裁が恐ろしい ポピュリズム描写が現代の写し鏡に",
-   "link": "https://realsound.jp/movie/2026/12/post-2608317.html",
-   "excerpt": "『ポリティカルパン』第9話は、独裁へ走る総理と本分を尽くすうちに危機を見逃す人々を描き、政治の表と裏を見極める大切さを問いかける。",
-   "image": "",
-   "pubDate": "2026-12-09T14:10:19.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Nia Liston: The Merciless Maiden ‒ Episode 10",
-   "link": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-10/.244609",
-   "excerpt": "Even if this episode had adult characters being just a little too sexually verbose around children for my liking, it’s still setting up some really interesting television.",
-   "image": "",
-   "pubDate": "2026-12-09T13:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "ジェシー主演『ハボウの轍』主題歌はSixTONES新曲 「ドラマの世界にもぴったりの一曲」",
-   "link": "https://realsound.jp/movie/2026/12/post-2608695.html",
-   "excerpt": "フジテレビ系にて2027年1月12日より放送がスタートする、ジェシー主演ドラマ『ハボウの轍 公安調査官・テロを防ぐ公務員』の主題歌が、SixTONESの新曲「バディーズ」に決定した。",
-   "image": "",
-   "pubDate": "2026-12-09T12:54:54.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "敘事恐怖驚悚遊戲《深海屏息》公開宣傳影片 珍惜每一口氣、回到家人身邊",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316473",
-   "excerpt": "獨立遊戲團隊 SHHHH Studio 公開自製新作《深海屏息（暫譯，原名：Breathless）》宣傳影片，玩家要在深海中掌握最珍貴的空氣資源，努力存活下去。 《深海屏息》是款第一人稱敘事恐怖驚悚遊戲，玩家必須為每一口呼吸而戰，找到回到摯愛之人身邊的路。探索這艘仍在下沉並不斷解體的巨型拖....",
-   "image": "",
-   "pubDate": "2026-12-09T11:27:11.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
+   "title": "【会员抽奖】赶牛群、造哥布林筏：《Moove》与《Raftcraft》12月10日正式发售",
+   "link": "https://www.gcores.com/articles/223342",
+   "excerpt": "两款主打物理效果的冒险新作即将上线，支持最多 4 人同乐：其中《Moove》以抢先体验形式登场，两款游戏在发售初期均提供 10% 折扣优惠。 瑞典开发商 The Gang Studio 今日在 Steam 平台推出两款全新在线合作游戏：物理驱动的「赶牛」冒险《Moove》，以及哥布林造筏寻宝游戏《Raftcraft》。两款游戏均支持最多 4 人游玩，售价均为人民币18元，首发14 天可享 9 折优惠。 该工作室此前已在 Roblox、PC、主机及 UEFN 平台推出超过 100 款游戏。《Moove》与《Raftc",
+   "image": "https://image.gcores.com/4f55111e69a30b3051baab733e6424b0-700-401.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T04:21:33.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
    "lang": "zh",
    "taste": 40
   },
   {
-   "title": "扮演蕾普利深入 LV-426 血戰異形！《異形三部曲：決定版》2027 年問世",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316472",
-   "excerpt": "Nightdive Studios 與 Atari 攜手 20th Century Games 共同宣布將推出《異形三部曲：決定版》（暫譯，原名：Alien Trilogy: Definitive Edition），將這款忠實重現《異形》系列電影恐懼感、1996 年經典第一人稱射擊遊戲帶向現代平台，預定 202....",
-   "image": "",
-   "pubDate": "2026-12-09T10:54:05.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
+   "title": "一家葡萄牙的独立游戏工作室，正在复刻30年前的二次元",
+   "link": "https://www.gcores.com/articles/223341",
+   "excerpt": "如果说二次元也分段位，那么二次元的黄金年代毫无疑问是上世纪80年代至90年代。 这一时期的动漫产量远超以往，产业规模和协作程度也盛况空前。二次元动画可以登堂入室，在电视台成为主流节目。作品风格则极其丰富，涵盖多元的题材，囊括百变的画风，诉诸作者的自我表达。 随着ACG工业化水准的不断演进，这种长期依赖个人手感、难以标准化复制的传统手绘风二次元逐渐走向式微。市面上的主流作品中，再难看到这种手作气质拉满的美术风格。偶尔涌现，也极为稀缺。 例如类幸存者作品《地狱公主》，EA期间广收好评的它，可说是目前市场上依旧坚持传统二",
+   "image": "https://image.gcores.com/2bfd4b0cc92ed198609d56e984b4b0ad-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T04:11:14.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
    "lang": "zh",
    "taste": 40
   },
   {
-   "title": "劇場先行版 アニメ『ゴールデンカムイ』暴走列車編、2027年3月26日公開 KV＆特報映像も",
-   "link": "https://realsound.jp/movie/2026/12/post-2608927.html",
-   "excerpt": "劇場先行版 アニメ『ゴールデンカムイ』暴走列車編が、2027年3月26日に公開されることが決定した。 2014年より集英社『週刊ヤングジャンプ』にて連載を開始し、2022年に約8年に及ぶ連載を終了した野田サトルによる",
+   "title": "『映画ちいかわ』ロッテルダム国際映画祭に出品へ 興行収入は193.8億円を突破",
+   "link": "https://realsound.jp/movie/2026/12/post-2609343.html",
+   "excerpt": "公開中の『映画ちいかわ 人魚の島のひみつ』が第56回ロッテルダム国際映画祭Limelight部門に出品されることが決定。あわせて7点の新場面写真が公開された。 本作は、イラストレーター・ナガノがX（旧Twitter）",
    "image": "",
-   "pubDate": "2026-12-09T09:00:34.000Z",
+   "pubDate": "2026-12-10T03:50:44.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "《千井川剧场版》将在鹿特丹国际电影节展映 票房收入突破193.8亿日元",
+   "zhExcerpt": "目前正在上映的《千井川剧场版：人鱼岛的秘密》已决定在第56届鹿特丹国际电影节Limelight单元展映。共公开7张新场景照片。本作品由X（原Twitter）插画家长野创作"
   },
   {
-   "title": "ミケランジェロ・アントニオーニ監督『欲望』2027年2月13日より再上映",
-   "link": "https://realsound.jp/movie/2026/12/post-2608581.html",
-   "excerpt": "ミケランジェロ・アントニオーニ監督作『欲望』が、2027年2月13日よりユーロスペースほかで全国順次ロードショーされることが決定した。 本作は、『情事』『太陽はひとりぼっち』『赤い砂漠』などで知られるイタリアの巨匠、",
+   "title": "『藤本タツキ17-26』異例のアニメ化はいかに実現した？ 大山良Pが語る制作の裏側",
+   "link": "https://realsound.jp/movie/2026/12/post-2608880.html",
+   "excerpt": "『チェンソーマン』『ルックバック』に続いて公開された『藤本タツキ17-26』は、漫画家の藤本タツキが17歳（高校生の頃）から26歳（『チェンソーマン』連載開始まで）の間に描いた短編漫画8作を、7人の監督と6つのスタジオ",
    "image": "",
-   "pubDate": "2026-12-09T09:00:23.000Z",
+   "pubDate": "2026-12-10T03:30:41.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "《藤本达己17-26》的不同寻常的动画改编是如何实现的？由 RyoP Oyama 讲述制作的幕后花絮",
+   "zhExcerpt": "继《电锯男》和《回头》之后推出的《藤本达己17-26》是漫画家藤本达己在17岁（高中时）到26岁（《电锯侠》连载之前）之间绘制的8部短篇漫画集，由7位导演和6个工作室创作。"
   },
   {
-   "title": "ONE N' ONLY 沢村玲が“クズ男”に 森香澄主演『やっとお前が地獄に行くとこ見れるね』出演",
-   "link": "https://realsound.jp/movie/2026/12/post-2608588.html",
-   "excerpt": "2027年1月4日より日本テレビ系で放送がスタートする森香澄主演の月曜プラチナイト枠ドラマDEEP『やっとお前が地獄に行くとこ見れるね』に沢村玲（ONE N' ONLY）が出演することが決定。あわせてメインビジュアルが",
+   "title": "『デューン 砂の惑星PART3』ポールVSサイテールの特別予告 IMAX入場者特典にA3ポスター",
+   "link": "https://realsound.jp/movie/2026/12/post-2609147.html",
+   "excerpt": "12月18日に日米同時公開される映画『デューン 砂の惑星PART3』の特別予告が公開された。 本作は、フランク・ハーバートの同名小説を原作としたSFシリーズの完結編。長らく“映像化困難”と言われてきた原作を、『メッセ",
    "image": "",
-   "pubDate": "2026-12-09T09:00:16.000Z",
+   "pubDate": "2026-12-10T03:00:57.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "《沙丘：沙星球第 3 部分》Paul VS Cytale 特别预告片 A3 海报，作为 IMAX 观众的奖励",
+   "zhExcerpt": "将于12月18日在日本和美国同步上映的电影《沙丘：沙之星球 第三部》公开了特别预告片。这是根据弗兰克·赫伯特的同名小说改编的科幻小说系列的最后一部。一直被认为“难以想象”的原作被改编成《The Messe》。"
+  },
+  {
+   "title": "佐々木希主演ドラマ『ヨソジの春』に武田航平＆大西礼芳が出演 ティザー映像も",
+   "link": "https://realsound.jp/movie/2026/12/post-2609154.html",
+   "excerpt": "2027年1月7日より読売テレビ・日本テレビ系で放送がスタートする佐々木希主演ドラマ『ヨソジの春』に武田航平と大西礼芳が出演することが発表され、あわせてティザー映像が公開された。 本作は、「コミックシーモア」のオリジ",
+   "image": "",
+   "pubDate": "2026-12-10T03:00:24.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "武田航平和大西丽吉出演佐佐木希主演的电视剧《青春之春》，附预告片",
+   "zhExcerpt": "武田航平和大西丽吉将出演佐佐木希主演的电视剧《青春之春》，该剧将于 2027 年 1 月 7 日起在读卖电视台和日本电视台播出，并公开了预告片。本作品为《漫画西摩》原作"
+  },
+  {
+   "title": "朝ドラ『ブラッサム』一路の“書けない”苦悩 染谷将太が『バクマン。』と正反対の役柄に",
+   "link": "https://realsound.jp/movie/2026/12/post-2609144.html",
+   "excerpt": "NHK連続テレビ小説『ブラッサム』第54話では、作家として自信を失いつつある一路（染谷将太）の胸の内が明かされた。執筆に専念するため、珠（石橋静河）と暮らす馬込村を離れ、湯ヶ島の旅館にこもった一路だったが、場所を変えてみても一向に筆が進まない。",
+   "image": "",
+   "pubDate": "2026-12-10T03:00:03.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "晨间剧《花》一郎的“无法写作”的痛苦，染谷翔太扮演“爆满”。",
+   "zhExcerpt": "NHK电视剧《花》第54集中，揭露了作为作家失去信心的一郎（染谷翔太饰）的内心感受。为了专心写作，他离开了与小玉（石桥静川 饰）居住的马込村，隐居到汤岛的一家旅馆，但即使换了地方，也没有任何进展。"
+  },
+  {
+   "title": "松下洸平、『デューン』の“砂歩き”を常に練習？ 「いつ何があるかわからないですから」",
+   "link": "https://realsound.jp/movie/2026/12/post-2609168.html",
+   "excerpt": "映画『デューン 砂の惑星PART3』の公開記念没入体験イベントが12月9日に清澄白河BASEで開催され、アンバサダーを務める松下洸平が登壇した。 本作は、フランク・ハーバートによるSF小説を原作とするシリーズの最新作",
+   "image": "",
+   "pubDate": "2026-12-10T02:19:36.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "松下航平是否经常练习《沙丘》中的“沙行”？ “你永远不知道会发生什么。”",
+   "zhExcerpt": "12月9日，纪念电影《沙丘：砂之星球 第三部》上映的沉浸式体验活动在清澄白河基地举行，大使松下航平登台。该作品是根据弗兰克·赫伯特的科幻小说改编的系列作品的最新作品。"
+  },
+  {
+   "title": "Anime World Offers Condolences After Kanon, Air, Clannad Writer Jun Maeda's Death, Part II",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-09/anime-world-offers-condolences-after-kanon-air-clannad-writer-jun-maeda-death-part-ii/.244625",
+   "excerpt": "Creators, artists, fans come together for their farewells",
+   "image": "",
+   "pubDate": "2026-12-10T02:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "动画世界对 Kanon、Air、Clannad 作家 Jun Maeda 去世表示哀悼（第二部分）",
+   "zhExcerpt": "创作者、艺术家、粉丝齐聚一堂告别"
+  },
+  {
+   "title": "Anjo the Mischievous Gal Manga Has Anime in the Works",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-09/anjo-the-mischievous-gal-manga-has-anime-in-the-works/.244639",
+   "excerpt": "Yūichi Katō's comedy about boy meets trendy, attractive gal in class",
+   "image": "",
+   "pubDate": "2026-12-10T01:40:19.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "淘气辣妹漫画《安城》正在制作动画",
+   "zhExcerpt": "加藤雄一的喜剧讲述了男孩在课堂上遇见时尚迷人女孩的故事"
+  },
+  {
+   "title": "Tsumiki Ogami's Not-So-Ordinary Life Manga Gets TV Anime in 2027",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638",
+   "excerpt": "May Tachibana, Shūichirō Umeda star in Miyu Morishita's boy-meets-werewolf-girl comedy from A-1 Pictures",
+   "image": "",
+   "pubDate": "2026-12-10T01:14:34.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "大上月树的漫画《不寻常的生活》将于 2027 年电视动画化",
+   "zhExcerpt": "立花梅和梅田修一郎主演森下美优出品的 A-1 Pictures 男孩遇见狼人女孩喜剧"
+  },
+  {
+   "title": "Even the Student Council Has Its Holes! ‒ Episode 9",
+   "link": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-9/.244637",
+   "excerpt": "This is not a random, stereotypical outing; the zoo aligns with Komaro's interests, making this slice of life more engaging.",
+   "image": "",
+   "pubDate": "2026-12-10T00:30:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "就连学生会也有漏洞！ – 第 9 集",
+   "zhExcerpt": "这不是一次随机的、刻板的郊游；它是一次。动物园符合 Komaro 的兴趣，让这一生活变得更加有趣。"
+  },
+  {
+   "title": "Strategic Lovers Manga Ends with 13th Volume",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-09/strategic-lovers-manga-ends-with-13th-volume/.244635",
+   "excerpt": "Series debuted in 2021; 12th volume shipped on Wednesday",
+   "image": "",
+   "pubDate": "2026-12-09T23:30:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "战略恋人漫画第13卷完结",
+   "zhExcerpt": "系列于 2021 年首次推出；第12卷周三发货"
   },
   {
    "title": "Animation Study: Mitsuo Iso, How The World Comes Into View",
@@ -320,15 +331,15 @@
    "cat": "intl",
    "lang": "en",
    "taste": 60,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "动画研究：矶光雄，《世界如何进入视野》",
+   "zhExcerpt": "是什么让矶光夫的动画能够如此有效地合成物理现象，同时又如此能唤起人们的情感？专业动画师兼评论家 yohan 研究了他的序列中的小选择，这些选择使它们能够像某些内容一样点击在一起。"
   },
   {
-   "title": "徐霞客是如何在管理严苛的明代纵横万里如入无人之境的？ (评论: 徐霞客游记)",
-   "link": "https://book.douban.com/review/17942585/",
-   "excerpt": "Fal Conde评论: 徐霞客游记 (https://book.douban.com/subject/26417288/) 评价: {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u660e\\u671d\\u7684\\u5f...",
-   "image": "https://img9.doubanio.com/view/subject/m/public/s28101845.jpg",
-   "pubDate": "2026-12-07T02:30:18.000Z",
+   "title": "一定、一定要活下去 (评论: Femicide: The Politics of Woman Killing)",
+   "link": "https://book.douban.com/review/17945959/",
+   "excerpt": "Wenjing评论: Femicide: The Politics of Woman Killing (https://book.douban.com/subject/26312292/) 评价: 力荐 {\"blocks\":[{\"key\":\"1kv4n\",\"text\":\"读完快一周了，很想写个长书评又没有时间，一直拖到现在。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityR...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s28283549.jpg",
+   "pubDate": "2026-12-09T07:47:38.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
@@ -452,13 +463,178 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
-   "title": "《模擬農場 25》發布第 8 波免費更新 《模擬農場 26》也預計近期進行更新",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316475",
-   "excerpt": "世雅股份有限公司宣布，PlayStation 5／Xbox Series X|S／PC（Steam／Epic Games Store／Windows）／Mac 專用遊戲軟體《模擬農場 25》（Farming Simulator 25）已在 12 月 8 日（二）發布免費內容更新。 ....",
+   "title": "徐霞客是如何在管理严苛的明代纵横万里如入无人之境的？ (评论: 徐霞客游记)",
+   "link": "https://book.douban.com/review/17942585/",
+   "excerpt": "Fal Conde评论: 徐霞客游记 (https://book.douban.com/subject/26417288/) 评价: {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u660e\\u671d\\u7684\\u5f...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s28101845.jpg",
+   "pubDate": "2026-12-07T02:30:18.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
+   "title": "經典街頭籃球遊戲《FreeStyle 2 Classic》上市 台灣原創角色「凌依」登場",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316508",
+   "excerpt": "由樂意傳播代理的《FreeStyle 2 Classic：Street Basketball》於今（10）日起在台灣、香港、澳門地區正式上市，並釋出台灣原創角色「凌依」。 《FreeStyle 2 Classic：Street Basketball》以重現經典街頭籃球的競技樂趣為核心，官方....",
    "image": "",
-   "pubDate": "2026-12-09T15:58:13.000Z",
+   "pubDate": "2026-12-10T07:27:19.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "体感音乐游戏《旋转音律》今日起永久免费，3.0版本同步上线",
+   "link": "https://www.gcores.com/articles/223346",
+   "excerpt": "12月10日，由Dream Engine Games开发、心动发行的体感音乐游戏《旋转音律》（Rotaeno）正式迎来了3.0版本更新。除了全新的主线故事、赛季活动以及一系列新增曲目之外，此次更新还有一个值得玩家们关注的好消息： 从即日起，游戏本体将转为永久免费下载。 转动手机，开启一场星际音乐之旅 在移动端的音乐游戏中，《旋转音律》算是一款颇有辨识度的作品。自2022年在海外推出，并于2023年正式登陆国服以来，游戏凭借富有创意的体感操作方式，收获了不少玩家的喜爱。 与传统音游不同，《旋转音律》充分利用了手机内置",
+   "image": "https://image.gcores.com/968cf8cb989095eaa7b838b55704240a-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T07:12:56.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "攀上海加爾山之巔 《魔獸世界：永恆》今日開放三個新團隊副本",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316504",
+   "excerpt": "Blizzard 旗下《魔獸世界：永恆》即日起開放三個全新團隊副本，角色等級 60 的玩家將可以前往挑戰地深獸穴、海加爾山，或奧妮克希亞巢穴，官方同步釋出相關介紹。 即日起，等級 60 的冒險者可以在《魔獸世界：永恆》的三個全新團隊副本中，測試自己的戰前準備、團隊合作，以及對職業的熟悉度。....",
+   "image": "",
+   "pubDate": "2026-12-10T07:10:00.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《召喚圖板》日版 ×《無職轉生 III》合作活動開跑 魯迪烏斯、露菲葉特及洛琪希等角色登場",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316503",
+   "excerpt": "GungHo Online Entertainment 宣布，智慧型手機遊戲《召喚圖板》（サモンズボード）日版自 2026 年 12 月 10 日（四）起，與已確定播出第 3 期第 2 季度的電視動畫《無職轉生～到了異世界就拿出真本事～第三季》（以下簡稱《無職轉生 III》）展開合作活動。 ....",
+   "image": "",
+   "pubDate": "2026-12-10T07:06:37.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "「TAMASHII FEATURE AREA」12 月 17 日至 12 月 27 日誠品生活新店登場",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316502",
+   "excerpt": "由台灣萬代南夢宮收藏玩具事業部主辦的「TAMASHII FEATURE AREA」將於 12 月 17 日（四）至 12 月 27 日（日）在「誠品生活新店」三樓黑盒子登場。本次集結日本萬代 SPIRITS 收藏玩具事業部 TAMASHII NATIONS 旗下眾多品牌商品，包含《航海王》、《七龍珠》、《火影忍....",
+   "image": "",
+   "pubDate": "2026-12-10T07:00:47.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《桃源暗鬼 Crimson Inferno》介紹主線故事與角色支線、交流要素等遊戲專屬內容",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316501",
+   "excerpt": "Com2uS Japan 預定 12 月 15 日（二）在日本推出的全新回合制 RPG《桃源暗鬼 Crimson Inferno》於今日釋出主線故事、角色的支線故事、以及交流要素等可以在本作中體驗的故事內容，供感興趣的玩家參考。 《桃源暗鬼 Crimson In....",
+   "image": "",
+   "pubDate": "2026-12-10T06:58:16.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "ROG玩家国度官宣成为《流浪地球3》电脑行业战略合作伙伴",
+   "link": "https://www.gcores.com/articles/223345",
+   "excerpt": "ROG玩家国度官宣成为《流浪地球3》电脑行业战略合作伙伴。官方表示，如果希望就在未知的方向，那就向未知出发。据悉，ROG此次以“逐梦同行者”身份参与，为影片美术组提供拍摄期所需的硬件、AI算力与生产力支持，而非简单的品牌露出。 在《流浪地球2》中，ROG 双屏笔记本曾作为道具出镜，用于连接水下根服务器。到第三部则升级为拍摄期的算力支持方。",
+   "image": "https://image.gcores.com/4c470ffda18425a8ca022555e5b7607c-1854-1042.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T06:55:32.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "“虚构是我们理解现实的方式”（与导演的对话） (评论: 距离的组织)",
+   "link": "https://movie.douban.com/review/17947407/",
+   "excerpt": "天使蓝评论: 距离的组织 (https://movie.douban.com/subject/39089485/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937922343.jpg",
+   "pubDate": "2026-12-10T06:05:34.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "物理狩猎生存游戏《狩力全开》现已发售",
+   "link": "https://www.gcores.com/articles/223344",
+   "excerpt": "北京时间12月10日，物理狩猎生存游戏《狩力全开》正式登陆Steam。本作由Lazy Turtle Games开发、Polden Publishing发行，支持1至4人在线合作，Windows平台同步上线。本体定价29元，首发期间7折特惠，持续至12月23日；此外还有一份7.05元的支持者礼包，包含全部武器的24K黄金皮肤、一只金色腕表和一副金色墨镜。 一次野外露营兜风，你们把全地形车撞坏在荒野深处。想买更大的枪，想回到营地，就得先学会怎么狩猎。这是一款把打猎做成合伙人之间的体力活的游戏：你和最多三名队友轮流坐上驾",
+   "image": "https://image.gcores.com/91f6a70766bcaab9f103aa836ed298c3-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T05:42:32.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《刺猬索尼克4》首曝预告 索尼克VS机械索尼克 开启跨时空冒险",
+   "link": "https://www.gcores.com/articles/223343",
+   "excerpt": "由美国派拉蒙影片公司出品、改编自全球知名游戏的电影《刺猬索尼克4》发布首支预告与首款海报。索尼克小队再度回归，这一次更有新成员艾咪加入，他们将携手对抗不同时空的蛋头博士以及神秘的机械索尼克，蛋头博士通过在不同时空制造混乱，让索尼克所在的宇宙毁于一旦，为了解决这场巨大危机，索尼克不得不穿越时空，从过去到未来，阻止蛋头博士的邪恶阴谋，改写历史拯救世界。 索尼克的昔日战友与宿敌——塔尔斯、纳克鲁斯、夏特以及由金·凯瑞饰演的蛋头博士悉数回归，共同开启索尼克宇宙的全新篇章，影片将于2027年3月19日北美上映，敬请期待！ 曾",
+   "image": "https://image.gcores.com/59bcb72d812b44e8a65463104dbca55a-1280-720.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T05:22:51.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "明明在身边，却又不在的星期天 (评论: 夜之电车)",
+   "link": "https://movie.douban.com/review/17947286/",
+   "excerpt": "电子洗衣液评论: 夜之电车 (https://movie.douban.com/subject/36149930/) 评价: 力荐 {\"blocks\":[{\"key\":\"3jo4a\",\"text\":\"关于暴力的表现形式，在我心里有一个节点，就是《夜之电车》之前和之后。……《夜之电车》之前，我对暴力的表现一直是间接的。之后我转向了更直接的表现形式——危机就在那儿，一直都在，而且是可以显...",
+   "image": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2935194641.jpg",
+   "pubDate": "2026-12-10T05:02:01.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "【会员抽奖】赌石赌到开灵视，珠宝工坊经营游戏《地渊珠宝匠》现已正式发售！",
+   "link": "https://www.gcores.com/articles/223340",
+   "excerpt": "10月新品节备受关注的克苏鲁题材珠宝工坊经营游戏——《地渊珠宝匠》现已正式发售，原价55元。自12月10日起，游戏首发两周内享88折优惠，折后价48.4元。 此外，《地渊珠宝匠》分别与《深空当铺》、《维修物语》及《渊舟蚀影》推出了联动捆绑包，提供额外9折优惠，已拥有上述任意作品的玩家到手价最低仅为43.56 元。 Steam商店页： https://store.steampowered.com/app/3797790/ 《地渊珠宝匠》是一款以包含「赌石」元素的工坊经营模拟游戏。作为没落珠宝店「朱红馆」的唯一继承人，",
+   "image": "https://image.gcores.com/d091919db38afd2e302809d5bf7a4788-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T04:06:52.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《酒鬼女神的酒诡》销量突破百万",
+   "link": "https://www.gcores.com/articles/223329",
+   "excerpt": "Alliance Arts 宣布，本周二发售的《酒鬼女神的酒诡》销量突破一百万份。本作中，玩家与一位爱你爱到想杀了自己的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。 “亲爱的，死掉吧？死掉，然后永远和我在一起吧？”在地狱酒吧“万魔殿”中迎候你的酒魔。她爱你，爱到想要夺走你的性命。规矩只有一条。把恶魔灌到烂醉，让她把灵魂都吐个一干二净，你就赢了！",
+   "image": "https://image.gcores.com/b589b8ab0de621ba6cbf66254c7a936e-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T01:30:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《魔筑时光》2027年4月23日登陆 PC 与主机平台",
+   "link": "https://www.gcores.com/articles/223330",
+   "excerpt": "在今日举办的 Women-Led Games Showcase 发布会期间，开发商 Tiny Kiwi Games 与发行商热脉游戏正式宣布，融合轻度解谜元素的治愈系魔法装扮游戏 《魔筑时光》 将于 2027 年 4 月 23 日登陆 PC（Steam 及 Epic 游戏商城）、Nintendo Switch、PlayStation 5 以及 Xbox Series X|S 平台。在这个充满奇幻魔力与极致舒缓氛围的神秘世界里，你可以完全按照自己的节奏悠闲游玩，在 7 个关卡与 12 片魔法区域中逐步揭开达莉亚故乡的",
+   "image": "https://image.gcores.com/9e8767616d8f47791d94fbfbad1f5ab2-1266-712.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-10T01:25:50.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "云初令：剧方挺好的，有种我也能演的亲切感 (评论: 云初令)",
+   "link": "https://movie.douban.com/review/17946664/",
+   "excerpt": "今天看好戏评论: 云初令 (https://movie.douban.com/subject/37069655/) 评价: 还行 {\"blocks\":[{\"key\":\"4co3d\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRan...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936060033.jpg",
+   "pubDate": "2026-12-09T16:07:51.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -474,39 +650,6 @@
    "taste": 16
   },
   {
-   "title": "游戏帝国S3 Vol.0丨导读",
-   "link": "https://www.gcores.com/radios/223235",
-   "excerpt": "本期时间轴制作：阿机Adji 在这短短的几十年中，电子游戏在内容、技术、形态上都发生了翻天覆地的拓展和变化。本季《游戏帝国》会将视角从单一的公司身上移开，转而从更大的视角去看游戏产业的发展，并从一定程度上回答“电子游戏为何如是”这一问题。",
-   "image": "https://image.gcores.com/2a7bd02b44aca7c4c24314db9a5a2e84-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T13:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "游戏帝国S3 Vol.1丨虚拟世界（上）",
-   "link": "https://www.gcores.com/radios/221881",
-   "excerpt": "本期时间轴制作：阿机Adji 1972 年，六名探洞者在肯塔基州的地下河里跋涉了十几个小时，忽然看见了游客步道。他们因历史性地连通了两个洞窟系统被写入历史，却不知道它们对一个新世界来说的起源意义。 这期《游戏帝国》，我们聊聊这些洞窟如何变成了一个可以走进去的虚拟世界，以及电子游戏的先驱们在其中看见了怎样不同的可能。",
-   "image": "https://image.gcores.com/5050d8225fb8505182ba2be3b2f572b8-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T13:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "機器人生存沙盒新作《廢土重生 Reboop》明年 1 月在 Steam 展開玩家測試 即日起開放報名",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316474",
-   "excerpt": "Plot Twist 與 Atari 旗下發行品牌 Infogrames 公開新作《廢土重生》（暫譯，原名：Reboop）。遊戲故事描述人類已經消失卻留下了失控的爛攤子，玩家是一台剛剛甦醒的機器人，整片廢墟都是你的遊樂場，還有滿坑滿谷、遍布整顆星球的廢棄垃圾等著你和好友一起回收再利用。 ....",
-   "image": "",
-   "pubDate": "2026-12-09T11:28:48.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "The mystery of ‘Green Arabia’",
    "link": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
    "excerpt": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
@@ -516,96 +659,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 0,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "800万预约，这款像素风新游还有多少潜能？",
-   "link": "https://www.gcores.com/articles/223319",
-   "excerpt": "作者：丁旦 编辑：柏亚舟 “冇错！就系这个味。”如果你看过国漫《伍六七》且印象还不错，刷到IP衍生游戏《伍六七：暗影交锋》的各种物料时，可能也会想用粤语来上这么一句。 在年底上线的一众国产新游里，《暗影交锋》本身也是比较亮眼的那个。项目从公布至今历时两年，经过三次内测后，它积攒下了超过800万玩家预约数，在安卓端的独家发行平台TapTap上，则有超过1万人打出高达9.2的期待分。12月9日游戏正式公测，“期待分”有多少能转化为实打实的玩家评价让人好奇。 如果翻翻评论内容，大部分显然是出自原作粉之口，这倒不让人意外，",
-   "image": "https://image.gcores.com/46a3ea66553d826b65e8ad9f183fc1ef-1920-1080.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T10:47:08.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "G-EIGHT 2026 入場人數再破紀錄 揭開 2027 四大新願景、計畫推出周邊快閃店等",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316471",
-   "excerpt": "第五屆 G-EIGHT 獨立遊戲展於 12 月 6 日在台北花博爭艷館落幕，主辦單位今日宣布入場人數再破紀錄，展期三日共計吸引破 4 萬人次入場，更於 12 月 5 日下午首度實施入場人數管制。此外，官方透露 2027 年四大新願景，計畫推出周邊快閃店、啟動「G88 玩家票選計畫」等。 ....",
-   "image": "",
-   "pubDate": "2026-12-09T10:42:00.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "GTA 式的丰满，和「少即是多」的悖论，录音笔VOL.843",
-   "link": "https://www.gcores.com/radios/223306",
-   "excerpt": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
-   "image": "https://image.gcores.com/f22f29b121111c7e9caf422110158776-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T09:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《流浪地球3》公布首支正片片段“蚂蚁”",
-   "link": "https://www.gcores.com/articles/223309",
-   "excerpt": "《流浪地球3》公布首支正片片段“蚂蚁”。片段首次曝光“感官投影”“丘脑”等概念，还揭开 MOSS 将代表人类文明的数据构建成光子存储平台，送往黑洞视界的计划。《流浪地球3（上）》计划于2027年2月6日（农历新年大年初一）上映，《流浪地球3（下）》则为2028年。 制作方面，剧组采用上下部连拍模式，拍摄周期预计8个月，预算较前作翻倍，并引入国内科技企业的技术支持，力求在视觉效果上达到系列巅峰。影片继续在青岛东方影都拍摄，延续前两部的工业化制作模式。",
-   "image": "https://image.gcores.com/efebcfc9a66db6ce420c7a0bc007a98f-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T05:57:28.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "【会员抽奖】《遥遥西土》圣诞更新现已上线，史低折扣同步开启",
-   "link": "https://www.gcores.com/articles/223267",
-   "excerpt": "从超绝枪法到酸雨法术，从死灵飞龙到幽灵列车，《遥遥西土》带给玩家的西部牛仔体验一向与众不同。这款由法国独立工作室Evil Raptor开发的合作射击游戏，已于12月4日上线了圣诞节冬季更新【圣钓节快乐】，并于今日开启8折折扣，折后57.6元。 Steam商店页链接： https://store.steampowered.com/app/3124540/Far_Far_West/ https://www.bilibili.com/video/BV1VJkCzqEhY/ 不一样的牛仔，不一样的《遥遥西土》 今年4月28",
-   "image": "https://image.gcores.com/15570790d7e9ed3c38a0d23ac5f0bf05-517-294.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T03:40:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《末世神枪》现已登陆 PC、PlayStation 5 与 Xbox Series X|S",
-   "link": "https://www.gcores.com/articles/223305",
-   "excerpt": "发行商 4Divinity 与开发商 Eschatology Entertainment 今日欣然宣布， 《末世神枪》 现已登陆 PC、PlayStation 5 与 Xbox Series X|S。作为工作室的首部作品，玩家将扮演一名枪手，在一片被名为“焚世”的超自然末日浩劫吞噬的美国西部边疆中开辟前路。这款原创类魂FPS支持单人游玩或双人合作，邀玩家沉浸于每一发子弹都至关重要的全新玩法体验。 《末世神枪》 以19世纪火器机制重新诠释经典类魂玩法。玩家无需依赖传统第一人称射击游戏所惯用的主动射击直觉，而须观察敌人",
-   "image": "https://image.gcores.com/ce9f5f2210eb7659445c3b715d40c6f3-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T03:02:22.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "Vol.148 《复联5》上映前夕，回顾漫威最好的导演",
-   "link": "https://www.gcores.com/radios/223307",
-   "excerpt": "封面/剪辑/后期：Ac 聊聊乔斯.韦登的想法产生已久，恰逢《复仇者联盟5》上映前夕，我们便将其作为一期预热节目。 2010年，乔斯.韦登接下《复仇者联盟》导演的重任，两年后的他创造了一个从无到有的奇迹。2015年，《复联2》上映，制作本片让他几近崩溃，但他仍旧顶着压力交出一份优秀的答卷。此后的韦登离开了漫威影业，2020年陷入舆论风波，如今也不再推出作品。11年转瞬，一切已成过眼云烟；但无论《复联5》那极其有限的卖相，还是过去几年MCU作品质量的滑坡，都让我们无比怀念他还在漫威的时代。 韦登不酷，但他很认真。履历之",
-   "image": "https://image.gcores.com/b1421665-01bb-427e-b2dd-233423beddf2-1280-1280.jpeg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T03:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "2027电竞发展基金会俱乐部计划：驱动全球100家电竞俱乐部发展，开启全新增长机遇",
-   "link": "https://www.gcores.com/articles/223304",
-   "excerpt": "电竞发展基金会（EF）12月3日宣布，俱乐部合作伙伴计划（以下简称“俱乐部计划”）正式迈入新阶段，参与俱乐部规模将从2026年的40家扩大至2027年的100家。这项行业领先的计划将为世界各地的电竞组织创造新机遇，助力其触达全新受众、强化品牌影响力并创造商业收入。 此次扩容是EF构建全球互联、可持续电竞生态所迈出的又一重要布局。通过汇聚来自各地区的老牌与新兴俱乐部，基金会将把电竞世俱杯（EWC）、电竞世界杯（ENC）及其全球生态合作所带来的发展机遇，开放给更广泛的行业组织。 该计划自2024年伴随首届电竞世俱杯启动",
-   "image": "https://image.gcores.com/a1d7c77ac19ee89fc577a1e563eab7b6-1920-1280.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-09T02:56:12.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
+   "zhTitle": "“绿色阿拉伯”之谜",
+   "zhExcerpt": "世界上的这个“空旷的地方”告诉我们，古代人类所寻求的不仅仅是合适的气候 - 作者：Aeon Video Watch on Aeon"
   },
   {
    "title": "独立游戏团队该怎么搞发行？我们和《幻兽帕鲁》社区与发行负责人聊了聊",
@@ -650,8 +705,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 0,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "整个资本主义",
+   "zhExcerpt": "创造现代世界的经济秩序既是亚洲的，也是欧洲的。只有完整的历史才能解释现在 - 作者：Sven Beckert Read on Aeon"
   },
   {
    "title": "书摘｜这一天实在太美了，以至于我把我的这一天送给了你。 (评论: 写作与生活)",
@@ -668,7 +723,7 @@
    "title": "笔记｜记忆中的风景 (评论: 无处安放我的双眼)",
    "link": "https://movie.douban.com/review/17943561/",
    "excerpt": "水中的沙发评论: 无处安放我的双眼 (https://movie.douban.com/subject/38208000/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936863130.jpg",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933961498.jpg",
    "pubDate": "2026-12-07T14:43:56.000Z",
    "source": "豆瓣影评",
    "cat": "book",
@@ -696,8 +751,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 0,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "根织者",
+   "zhExcerpt": "普通的草叶在这位土著艺术家耐心而熟练的手中变成了艺术品 - by Aeon Video Watch on Aeon"
   },
   {
    "title": "编辑手记 | 一种事无巨细的书写今天仍被需要吗？ (评论: 教汉语)",
@@ -709,17 +764,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "电影手册评论与导演专访 (评论: 纸老虎)",
-   "link": "https://movie.douban.com/review/17942965/",
-   "excerpt": "树上躺着默而索评论: 纸老虎 (https://movie.douban.com/subject/37100986/) 评价: 力荐 {\"blocks\":[{\"key\":\"cucmi\",\"text\":\"原文来自电影手册第836期，使用Claude Opus 5.5 翻译，已调整系统指令。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936024907.jpg",
-   "pubDate": "2026-12-07T07:08:37.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "评论区清一色的AI五星，别让水军毁了豆瓣评分公正性 (评论: 此刻的生活)",
@@ -742,39 +786,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 0
-  },
-  {
-   "title": "比起悬浮的剧本，唐嫣跌入东非大裂谷的演技才是劝退的根本 (评论: 此刻的生活)",
-   "link": "https://movie.douban.com/review/17942587/",
-   "excerpt": "叮咚叮咚评论: 此刻的生活 (https://movie.douban.com/subject/36449466/) 评价: 较差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u4f5c\\u4e3a\\u4ece\\u5c...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937989359.jpg",
-   "pubDate": "2026-12-07T02:30:53.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "春天的放牛班观影团第109期周限定——《泥面人》 (评论: 泥面人)",
-   "link": "https://movie.douban.com/review/17941718/",
-   "excerpt": "扶不起先生评论: 泥面人 (https://movie.douban.com/subject/37154591/) 评价: 推荐 {\"blocks\":[{\"key\":\"8tkrm\",\"text\":\"我会一个个找到你们，地狱将随我而至\",\"type\":\"blockquote\",\"depth\":0,\"inlineStyleRanges\":[],...",
-   "image": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937582871.jpg",
-   "pubDate": "2026-12-06T12:00:10.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "重审张光直“萨满主义论” (评论: 美术、神话与祭祀)",
-   "link": "https://book.douban.com/review/17935495/",
-   "excerpt": "艾䜭恪评论: 美术、神话与祭祀 (https://book.douban.com/subject/20516441/) 评价: 还行 {\"blocks\":[{\"key\":\"11la4\",\"text\":\"https://mp.weixin.qq.com/s/oKRkr6g41ex7s-a293-5eQ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s29735778.jpg",
-   "pubDate": "2026-12-02T10:51:42.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
   },
   {
    "title": "序言 (评论: Die Sache der Logik)",
@@ -812,17 +823,6 @@
    "taste": 16
   },
   {
-   "title": "谁会想到，《守望先锋》能这样度过自己的十周年",
-   "link": "https://www.yystv.cn/p/14728",
-   "excerpt": "上周末，在广州体育馆举行的2026年《守望先锋》冠军系列赛（OWCS）全球总决赛现场，韩国战队T1以4∶3战胜了ZETA DIVISION，拿下冠军，为今年的整体赛事划下了一个句点。 对于《守望先锋》来说，这是非比寻常的一年。 今年是这款游戏发售十周年。年初暴雪宣布游戏名称去掉此前更新的“2”，重置赛季编号，并在第一赛季一口气推出五名新英雄，更公开了全年加入十名新英雄的计划。如今，这个计划中的最后一名新英雄哈德逊，也已在广州世界赛的舞台上通过表演赛亮相，即将随第六赛季上线。 中国赛区则在去年回归OWCS之后，第一次",
-   "image": "https://alioss.yystv.cn/doc/14728/69dd73e7bc34db15d7883adfb5bfb328.jpg_mw680water",
-   "pubDate": "2026-12-09T09:15:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": -38
-  },
-  {
    "title": "脱离群众的假知识分子的胡言乱语 (评论: 中国菜市场)",
    "link": "https://book.douban.com/review/17914141/",
    "excerpt": "丹阳评论: 中国菜市场 (https://book.douban.com/subject/38425442/) 评价: 很差 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
@@ -834,6 +834,17 @@
    "taste": 16
   },
   {
+   "title": "谁会想到，《守望先锋》能这样度过自己的十周年",
+   "link": "https://www.yystv.cn/p/14728",
+   "excerpt": "上周末，在广州体育馆举行的2026年《守望先锋》冠军系列赛（OWCS）全球总决赛现场，韩国战队T1以4∶3战胜了ZETA DIVISION，拿下冠军，为今年的整体赛事划下了一个句点。 对于《守望先锋》来说，这是非比寻常的一年。 今年是这款游戏发售十周年。年初暴雪宣布游戏名称去掉此前更新的“2”，重置赛季编号，并在第一赛季一口气推出五名新英雄，更公开了全年加入十名新英雄的计划。如今，这个计划中的最后一名新英雄哈德逊，也已在广州世界赛的舞台上通过表演赛亮相，即将随第六赛季上线。 中国赛区则在去年回归OWCS之后，第一次",
+   "image": "https://alioss.yystv.cn/doc/14728/69dd73e7bc34db15d7883adfb5bfb328.jpg_mw680water",
+   "pubDate": "2026-12-09T09:15:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": -38
+  },
+  {
    "title": "《塔塔冒险队》《猛兽派对》参展！星图嘉年华这届“萌度”超标",
    "link": "https://www.yystv.cn/p/14721",
    "excerpt": "12月18日至20日，2026星图游戏嘉年华将在上海西岸国际会展中心一层一号展厅举办。本次展会，除了《猛兽派对》之外，莉莉丝游戏、Hit Academy与波克也将分别带来自己的作品参展！ 《塔塔冒险队》：把“塔塔森林营地”搬进展馆 莉莉丝游戏自研手游《塔塔冒险队》将在A01展位搭建一座“塔塔森林营地”，把游戏里的场景还原到线下。帐篷、篝火等氛围装饰铺开，玩家可以现场寻找萌趣的“塔塔”、欣赏周边与画册卡片，也能在露营主题试玩区上手体验手游。 展位设有打卡活动，参加活动的玩家需先关注对应的小红书账号，并将拍下的展位现场",
@@ -843,17 +854,6 @@
    "cat": "criticism",
    "lang": "zh",
    "taste": -38
-  },
-  {
-   "title": "新本格的活化石，黄金时代的延续 (评论: 『石球城』殺人事件)",
-   "link": "https://book.douban.com/review/17937108/",
-   "excerpt": "闪光少女🍍评论: 『石球城』殺人事件 (https://book.douban.com/subject/3310024/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u53c8\\u5feb\\u5230\\u5...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35504429.jpg",
-   "pubDate": "2026-12-03T11:36:47.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": -22
   }
  ]
 }
