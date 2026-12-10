@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 13 期",
+      "date": "2026-12-11",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "有两样东西，越是经常而持久地对它们反复思考，它们就越是使心灵充满常新而日益增长的惊赞和敬畏：我头上的星空和我心中的道德律。",
+        "by": "康德 · 《实践理性批判》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "妈妈从安特卫普到香港",
+          "origTitle": "Nanay from Antwerp to Hong Kong",
+          "summary": "现任安特卫普大学哲学教授的本斯·纳奈（Bence Nanay）将调往香港大学哲学系。 [...]从安特卫普到香港的Nanay帖子首先出现在Daily Nous上。",
+          "url": "https://dailynous.com/2026/12/10/nanay-from-antwerp-to-hong-kong/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "哲学中“最有影响力的研究正在哪里完成”",
+          "origTitle": "Where “The Most Impactful Research Is Getting Done” in Philosophy",
+          "summary": "公认的哲学研究是一个跟踪哲学领域“杰出已发表作品的五个公共标志”的网站，并根据这些提供部门排名[...]哲学领域“最有影响力的研究正在完成”的帖子首先出现在 Daily Nous 上。",
+          "url": "https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "把握人工智能前沿？",
+          "origTitle": "Pacing the AI Frontier?",
+          "summary": "据路透社报道，2026 年 9 月 29 日，通过泄露的 IPO（首次公开募股）招股说明书，Anthropic 发出了关于人工智能可能对人类造成灾难性或生存风险的警告，从而促成了本文的撰写。这并非来自警报",
+          "url": "https://blog.apaonline.org/2026/12/10/pacing-the-ai-frontier/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "打破历史开画记录，《VIVANT》之后电影票房进入新时代",
+          "origTitle": "歴代初動記録更新 映画興行は『VIVANT』以降で新しい時代に突入",
+          "summary": "电影《VIVANT》上映三天票房收入突破58亿日元，打破了包括动画在内的日本国内纪录。虽然电视台主导的提前预约策略获得成功，但当天上映的迪士尼新电影票房收入却高达2.4亿日元，差距巨大。",
+          "url": "https://realsound.jp/movie/2026/12/post-2609461.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "“夫妻美和”夏海和泷正成为真正意义上的“平等伙伴”同时，战争成为真正的威胁",
+          "origTitle": "『めおと日和』なつ美×瀧昌が本当の意味で“対等なパートナー”に 同時に戦争が現実の脅威へ",
+          "summary": "在《浦良奈美、美和夫妇》续集第九集中，就在两人成为真正意义上的“平等伙伴”之后，战争的阴影无情地威胁着那个时代。",
+          "url": "https://realsound.jp/movie/2026/12/post-2609549.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "Animation First 推出十周年纪念阵容，包括《露西迷失》美国首映、《吉姆·奎因》和《布莱斯》放映（独家）",
+          "origTitle": "Animation First Unveils 10th Anniversary Lineup With ‘Lucy Lost’ U.S. Debut, ‘Jim Queen’ And ‘Blaise’ Screenings (EXCLUSIVE)",
+          "summary": "为期六天的纽约电影节以《波斯波利斯》20 周年纪念放映拉开帷幕，并将展示 7 个节目的 45 部短片。",
+          "url": "https://www.cartoonbrew.com/festivals/animation-first-lineup-persepolis-lucy-lost-jim-queen-blaise-270392.html"
+        }
+      ]
+    },
+    {
       "issue": "第 12 期",
       "date": "2026-12-10",
       "editorNote": "本期聚焦概念的否定性劳作与光影表象的裂解。从黑格尔主义逻辑的澄明、古典诗意的弥赛亚时间，到当代影像中游移的面容与凝视，我们重返形式与经验相遇的激进前沿。",
