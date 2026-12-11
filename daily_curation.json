@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 14 期",
+      "date": "2026-12-12",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "自然应当是可见的精神，精神应当是不可见的自然。",
+        "by": "谢林 · 《自然哲学理念》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Klugman Wins Sanders Early Modern Prize",
+          "origTitle": "Klugman Wins Sanders Early Modern Prize",
+          "summary": "马克·桑德斯基金会将早期现代哲学奖授予普林斯顿大学博士生丹尼尔·克鲁格曼。早期现代哲学 […] 克卢格曼赢得桑德斯早期现代奖后首先出现在 Daily Nous 上。",
+          "url": "https://dailynous.com/2026/12/11/klugman-wins-sanders-early-modern-prize/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Mini-Heap",
+          "origTitle": "Mini-Heap",
+          "summary": "最近的链接…迷你堆帖子通常会在链接堆中累积多个新项目时出现，链接堆是来自网络的项目集合，可能 […] 迷你堆帖子首先出现在 Daily Nous 上。",
+          "url": "https://dailynous.com/2026/12/11/mini-heap-742/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "AI and Embodiment: Hume, Wittgenstein, and the Record of Experience",
+          "origTitle": "AI and Embodiment: Hume, Wittgenstein, and the Record of Experience",
+          "summary": "对大型语言模型的一个常见反对意见是，它们的知识依赖于其他人的具体经验。谷歌 DeepMind 的哲学家兼剑桥大学副教授 Henry Shevlin 最近在“X”上重要地指出，我们大多数人也是如此。几千年来，我们一直在构建信息化",
+          "url": "https://blog.apaonline.org/2026/12/10/ai-and-embodiment-hume-wittgenstein-and-the-record-of-experience/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "マーク・ラファロ×クラーク・グレッグ×ポム・クレメンティエフ、MCUが愛される理由を語る",
+          "origTitle": "マーク・ラファロ×クラーク・グレッグ×ポム・クレメンティエフ、MCUが愛される理由を語る",
+          "summary": "马克·鲁法洛、克拉克·格雷格和庞·克莱门捷夫将登上 2026 年东京动漫展的漫威舞台。他热情洋溢地讲述了他对日本的感激之情、他的服装背后的故事以及漫威作品为何长久以来受到喜爱，让观众兴奋不已。",
+          "url": "https://realsound.jp/movie/2026/12/post-2611898.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "森川智之、東京コミコンで「私はドゥームだ」生披露 盟友・藤原啓治さんの思いを胸に",
+          "origTitle": "森川智之、東京コミコンで「私はドゥームだ」生披露 盟友・藤原啓治さんの思いを胸に",
+          "summary": "日本版电影《复仇者联盟：末日》的配音演员三宅健太、森洼翔太郎、森川智之将亮相“2026年东京动漫展”的漫威舞台。他讲述了自己的角色准备过程以及对已故藤原圭二的感想，并通过现场表演台词让观众兴奋不已。",
+          "url": "https://realsound.jp/movie/2026/12/post-2611682.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "Lord & Miller ‘Hail Mary’ BTS; Game Awards Reveals; ‘Garfield’s’ 2D Return",
+          "origTitle": "Lord & Miller ‘Hail Mary’ BTS; Game Awards Reveals; ‘Garfield’s’ 2D Return",
+          "summary": "我们将与 Phil Lord 和 Chris Miller 就“万福玛丽计划”、塑造他们真人制作的动画技术以及他们的内容进行详细对话，以结束本周的活动……继续",
+          "url": "https://www.cartoonbrew.com/newsletter/lord-game-awards-reveals-garfields-2d-return-270475.html"
+        }
+      ]
+    },
+    {
       "issue": "第 13 期",
       "date": "2026-12-11",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
