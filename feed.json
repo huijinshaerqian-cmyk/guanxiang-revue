@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:59:49.716Z",
+ "generatedAt": "2026-12-13T15:56:20.743Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -10,9 +10,9 @@
   "Sakuga Blog": 6,
   "Full Frontal": 5,
   "Real Sound 映画部": 6,
-  "Daily Nous 哲学界": "fail: This operation was aborted",
+  "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -157,11 +157,37 @@
    "zhExcerpt": "我们很高兴地通知《黑格尔与卡巴拉》一书的出版。分析和重构……"
   },
   {
-   "title": "『ノンレムの窓』バカリズムらしさが今年も炸裂 染谷将太が宇宙船打ち上げでまさかの珍事",
-   "link": "https://realsound.jp/movie/2026/12/post-2611541.html",
-   "excerpt": "バカリズムと金沢知樹が脚本を務めるドラマ『ノンレムの窓 2026・冬』は、不思議な世界観と実力派俳優の会話劇で日常の葛藤を描く注目作だ。",
+   "title": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
+   "excerpt": "Hayami voices Ushimitsumaru, Izawa voices Tetra in January 10 anime",
    "image": "",
-   "pubDate": "2026-12-12T22:30:30.000Z",
+   "pubDate": "2026-12-13T15:05:11.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+   "excerpt": "Manga about strongest exorcist who is afraid of fighting demons launched in June 2024",
+   "image": "",
+   "pubDate": "2026-12-13T15:03:39.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『豊臣兄弟！』は最後まで“冒険活劇”だった 最終回でたどり着いた黄金色の景色",
+   "link": "https://realsound.jp/movie/2026/12/post-2612203.html",
+   "excerpt": "NHK大河ドラマ『豊臣兄弟！』は秀長（仲野太賀）を主人公に据えた“秀長物語”であり、秀長と秀吉（池松壮亮）の兄弟の物語――そう思わせる最終回であった。 最終回、第48回のタイトルは「天下の先に」。秀吉は北条を平らげ、",
+   "image": "",
+   "pubDate": "2026-12-13T11:45:24.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -170,11 +196,37 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Aぇ! group 小島健、高梨臨主演『DYS CASCADE』で片腕の謎多き男役に 杉本哲太も出演へ",
-   "link": "https://realsound.jp/movie/2026/12/post-2612267.html",
-   "excerpt": "2027年1月5日よりMBS／TBSドラマイズム枠で放送がスタートする高梨臨主演ドラマ『DYS CASCADE -連鎖する猟奇殺人-』に小島健（Aぇ! group）と杉本哲太が出演することが決定し、あわせてキービジュア",
+   "title": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+   "excerpt": "Monaga Iwazu draws manga launching on December 25",
    "image": "",
-   "pubDate": "2026-12-12T22:00:51.000Z",
+   "pubDate": "2026-12-13T11:15:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "A Girl & Her Guard Dog Manga Resumes on January 13",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+   "excerpt": "Manga went on hiatus in December 2023",
+   "image": "",
+   "pubDate": "2026-12-13T09:15:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "齊藤なぎさ主演『女帝』シーズン2放送決定 Travis Japan 中村海人、GENIC 増子敦貴も続投",
+   "link": "https://realsound.jp/movie/2026/12/post-2612460.html",
+   "excerpt": "齊藤なぎさ主演ドラマ『女帝』のシーズン2が、2027年1月14日深夜より読売テレビのドラマDiVE枠で放送されることが決定した。 累計発行部数250万部を超え、これまでに2度実写化されてきた人気漫画をドラマ化した本作",
+   "image": "",
+   "pubDate": "2026-12-13T09:00:55.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -183,11 +235,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "一ノ瀬颯、高橋克典ら、『獄中捜査』出演決定 松本まりかを取り巻く刑事役に",
-   "link": "https://realsound.jp/movie/2026/12/post-2612205.html",
-   "excerpt": "2027年1月10日よりABCテレビ・テレビ朝日系で放送がスタートするGACKTと松本まりかのW主演ドラマ『獄中捜査〜死者の最期を視る男〜』に、一ノ瀬颯、清水伸、松本麗世、高橋克典が出演することが決定した。 本作は、",
+   "title": "【ネタバレあり】『VIVANT』を“映画”として評価 “トンチキエンタメ”こそ現代フィクションだ",
+   "link": "https://realsound.jp/movie/2026/12/post-2611574.html",
+   "excerpt": "劇場版『VIVANT』は構図を明確化し映画的スケールと謎解きエンタメに特化したが、情報戦の果ての空虚さも際立つトンチキ大作だ。",
    "image": "",
-   "pubDate": "2026-12-12T20:30:45.000Z",
+   "pubDate": "2026-12-13T08:30:36.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -196,11 +248,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "『豊臣兄弟！』の“少年ジャンプ大河”は正解だったのか？ “痛快さ”の裏で失われたもの",
-   "link": "https://realsound.jp/movie/2026/12/post-2612149.html",
-   "excerpt": "三英傑のひとり、秀吉（池松壮亮）の弟・秀長（仲野太賀）を主人公にした大河ドラマ『豊臣兄弟！』（NHK総合）がついに完結を迎える。秀長が病で亡くなるのは、秀吉が栄華を誇り、やがて豊臣家が滅亡するよりも前のことだ。ドラマは",
+   "title": "宮沢氷魚、前田真剣佑と8年ぶりの共演 『SIDE by SIDE』で主人公を支えるエンジニア役に",
+   "link": "https://realsound.jp/movie/2026/12/post-2612530.html",
+   "excerpt": "フジテレビ系にて2027年4月から放送される前田真剣佑主演ドラマ『SIDE by SIDE』に、宮沢氷魚が出演することが発表された。",
    "image": "",
-   "pubDate": "2026-12-12T20:30:36.000Z",
+   "pubDate": "2026-12-13T08:00:05.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -209,11 +261,11 @@
    "zhExcerpt": ""
   },
   {
-   "title": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked Chapters 1-8 Manga Review",
-   "link": "https://www.animenewsnetwork.com/review/in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked/chapters-1-8/.244565",
-   "excerpt": "<i>In a World Full of Zombies</i> is a mix of utterly distasteful and a pretty decent zombie story.",
+   "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+   "excerpt": "Asaka performs ending theme",
    "image": "",
-   "pubDate": "2026-12-12T17:00:00.000Z",
+   "pubDate": "2026-12-13T06:39:41.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
@@ -222,53 +274,27 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
-   "excerpt": "A-1 Pictures, Psyde Kick Studio produce anime of Kuwahali, Tetsuo Ideuchi's manga",
+   "title": "アニメファンの皆さん見逃してませんか？ 『めざめざ』の魅力にハマったライターが語る",
+   "link": "https://realsound.jp/movie/2026/12/post-2611325.html",
+   "excerpt": "TVアニメ『目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい』の魅力を、アニメライターの徳田要太と舞風つむじが語り合った。永瀬アンナら声優陣の芝居や、テンポのよい物語展開、細部まで作り込まれたSF設定に注目している。",
    "image": "",
-   "pubDate": "2026-12-12T15:01:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
+   "pubDate": "2026-12-13T05:30:19.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
    "taste": 40,
    "zhTitle": "",
    "zhExcerpt": ""
   },
   {
-   "title": "The Apothecary Diaries Season 3 ‒ Episode 59",
-   "link": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
-   "excerpt": "Who is more dangerous, Jinshi or a lion?",
+   "title": "ICEx 八神遼介＆SEVENIC 原田旺慈、連ドラ初主演 『睨めば恋』でW主演に",
+   "link": "https://realsound.jp/movie/2026/12/post-2612282.html",
+   "excerpt": "2027年1月23日よりABCテレビ（関西ローカル）で放送される連続ドラマ『睨めば恋』のW主演を八神遼介（ICEx）と原田旺慈（SEVENIC）が務めることが決定した。 本作は、2013年に第1巻が出版され、全4巻で",
    "image": "",
-   "pubDate": "2026-12-12T14:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Fool Night Anime Series Review",
-   "link": "https://www.animenewsnetwork.com/review/fool-night/anime-series/.244709",
-   "excerpt": "<i>Fool Night</i>'s world is one of the most well-realized that I have seen in any recent anime, and it is a delightfully horrific pleasure to simply exist within such an abattoir of wretched misery.",
-   "image": "",
-   "pubDate": "2026-12-12T14:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-   "excerpt": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
-   "image": "",
-   "pubDate": "2026-12-12T11:34:05.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
+   "pubDate": "2026-12-13T03:00:38.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
    "taste": 40,
    "zhTitle": "",
    "zhExcerpt": ""
@@ -285,19 +311,6 @@
    "taste": 40
   },
   {
-   "title": "仲野太賀、大河ドラマ主演の夢の先に見た“特別な景色” 『豊臣兄弟！』最終回に込めた思い",
-   "link": "https://realsound.jp/movie/2026/12/post-2612113.html",
-   "excerpt": "仲野太賀が主演を務める大河ドラマ『豊臣兄弟！』（NHK総合）が、いよいよ最終回を迎える。戦国乱世を駆け抜けた豊臣秀長（小一郎）と兄・秀吉（藤吉郎／池松壮亮）の絆を、1年半にわたる撮影で描いてきた。主演を務めた仲野に、最",
-   "image": "",
-   "pubDate": "2026-12-12T10:30:56.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "《星际战甲》：天诺在中国",
    "link": "https://www.gcores.com/videos/223438",
    "excerpt": "在这部纪录片中，我们采访了《星际战甲》开发商 DE Studio、腾讯国区运营团队，以及多位中国玩家。从 DE 的发展历程、游戏设计理念与长线运营经验，到中国社区的成长、国服运营中的挑战与改变，再到玩家与开发者之间的故事，他们从各自的经历出发，分享了对这款游戏的理解与感情。 这些来自不同位置的讲述，共同拼出了《星际战甲》在中国的故事，也让我们看到，一款游戏能被玩家一直喜爱,背后有哪些值得坚持的东西。",
@@ -307,19 +320,6 @@
    "cat": "criticism",
    "lang": "zh",
    "taste": 40
-  },
-  {
-   "title": "&TEAM JO、『ワンダンス』ダンス監修との初対面を回想 「人生で初めての経験」",
-   "link": "https://realsound.jp/movie/2026/12/post-2612293.html",
-   "excerpt": "映画『ワンダンス』の公開御礼舞台挨拶が12月12日に東京・TOHOシネマズ 六本木ヒルズで行われ、主演のJO（&TEAM）、共演の池端杏慈、山口綺羅（Girls²）、RAN（MAZZEL）、TSUKKI、髙松ア",
-   "image": "",
-   "pubDate": "2026-12-12T09:24:43.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "&TEAM JO回忆与《One Dance》舞蹈监督的第一次见面“人生第一次经历”",
-   "zhExcerpt": ""
   },
   {
    "title": "以日本兒童遊戲為主題線上對戰遊戲《踢罐子》公開 目標是在時間內多踢幾次罐子",
@@ -364,28 +364,6 @@
    "excerpt": "𝑌💤评论: 南风雾露 (https://book.douban.com/subject/39027727/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u201c\\u5357\\u98ce\\u96...",
    "image": "https://img3.doubanio.com/view/subject/m/public/s35687920.jpg",
    "pubDate": "2026-12-12T07:59:06.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
-   "title": "母女关系如何作为公共议题？ (评论: 我的母親是清潔工)",
-   "link": "https://book.douban.com/review/17947287/",
-   "excerpt": "张小满评论: 我的母親是清潔工 (https://book.douban.com/subject/39082921/) 评价: {\"blocks\":[{\"key\":\"7vdmj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":...",
-   "image": "https://img9.doubanio.com/view/subject/m/public/s35726364.jpg",
-   "pubDate": "2026-12-10T05:02:10.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
-   "title": "李颖迪x袁长庚：最想“断亲”的一代，放不下千疮百孔的家 (评论: 空地)",
-   "link": "https://book.douban.com/review/17947027/",
-   "excerpt": "新经典评论: 空地 (https://book.douban.com/subject/38613720/) 评价: 力荐 {\"blocks\":[{\"key\":\"afju7\",\"text\":\"代际间的同情和理解是一种双向的责任吗？\",\"type\":\"blockquote\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35635029.jpg",
-   "pubDate": "2026-12-10T03:17:46.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
@@ -509,6 +487,72 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "母女关系如何作为公共议题？ (评论: 我的母親是清潔工)",
+   "link": "https://book.douban.com/review/17947287/",
+   "excerpt": "张小满评论: 我的母親是清潔工 (https://book.douban.com/subject/39082921/) 评价: {\"blocks\":[{\"key\":\"7vdmj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35726364.jpg",
+   "pubDate": "2026-12-10T05:02:10.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
+   "title": "李颖迪x袁长庚：最想“断亲”的一代，放不下千疮百孔的家 (评论: 空地)",
+   "link": "https://book.douban.com/review/17947027/",
+   "excerpt": "新经典评论: 空地 (https://book.douban.com/subject/38613720/) 评价: 力荐 {\"blocks\":[{\"key\":\"afju7\",\"text\":\"代际间的同情和理解是一种双向的责任吗？\",\"type\":\"blockquote\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35635029.jpg",
+   "pubDate": "2026-12-10T03:17:46.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
+   "title": "江湖不是打打杀杀，而是人情故事：《影之刃零》的隐秘情事",
+   "link": "https://www.gcores.com/radios/223161",
+   "excerpt": "本期时间轴制作：天行 本期节目将是《影之刃零》系列故事节目的收尾。 之前几期节目我们聊的都是这个江湖的骨架，这次我们来聊聊这个世界的灵魂——那些身处局中的人与情。",
+   "image": "https://image.gcores.com/7f2ccd180eb3dce5f447a979f0159537-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-13T15:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "胡先煦已成为现发的核心之一 (评论: 现在就出发 第四季)",
+   "link": "https://movie.douban.com/review/17952291/",
+   "excerpt": "土鸡小锅米线评论: 现在就出发 第四季 (https://movie.douban.com/subject/37816990/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"2\", \"text\": \"\\u73b0\\u53d1\\u8fd9\\u4...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936261227.jpg",
+   "pubDate": "2026-12-13T11:56:46.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "今年TGA有哪些值得关注的全新游戏？【视频播客音频版】",
+   "link": "https://www.gcores.com/radios/223479",
+   "excerpt": "欢迎回到“核电波”！看完今年的TGA，来聊聊那些将在明年和后年发售的大作。 本期为机核视频播客节目音频版 ，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【 核电波 】 本期主播：Nadya / 西蒙 / Ryoma",
+   "image": "https://image.gcores.com/c53d14047e7137e7b4d275a82ba1fbe3-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-13T11:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "外行歪批TGA 不靠谱推荐小游戏",
+   "link": "https://www.gcores.com/radios/223450",
+   "excerpt": "主播：蛋挞、小朱、野人 如题，趁热聊一聊，普通玩家视角，想听专业解读可以顺手换台～ 后期：蛋挞",
+   "image": "https://image.gcores.com/3c83fdde-d6b9-45f9-a7c2-a633380e2395-640-640.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-13T08:30:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "一定、一定要活下去 (评论: Femicide: The Politics of Woman Killing)",
    "link": "https://book.douban.com/review/17945959/",
    "excerpt": "Wenjing评论: Femicide: The Politics of Woman Killing (https://book.douban.com/subject/26312292/) 评价: 力荐 {\"blocks\":[{\"key\":\"1kv4n\",\"text\":\"读完快一周了，很想写个长书评又没有时间，一直拖到现在。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityR...",
@@ -555,7 +599,7 @@
   {
    "title": "高朋满座，核周报 12.12",
    "link": "https://www.gcores.com/radios/223158",
-   "excerpt": "本期时间轴制作：佟和 本期要闻： TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。",
+   "excerpt": "本期时间轴制作：佟和 本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。",
    "image": "https://image.gcores.com/21290c8cd814592a2dfdcaec5a1d34ef-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
    "pubDate": "2026-12-12T15:00:00.000Z",
    "source": "机核 GCORES",
@@ -685,39 +729,6 @@
    "taste": 0
   },
   {
-   "title": "外行歪批TGA 不靠谱推荐小游戏",
-   "link": "https://www.gcores.com/radios/223450",
-   "excerpt": "主播：蛋挞、小朱、野人 如题，趁热聊一聊，普通玩家视角，想听专业解读可以顺手换台～ 后期：蛋挞",
-   "image": "https://image.gcores.com/3c83fdde-d6b9-45f9-a7c2-a633380e2395-640-640.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-11T22:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "在纽约看决赛、逛中央公园、吃披萨 | 英雄联盟 S16 决赛游记",
-   "link": "https://www.gcores.com/radios/223157",
-   "excerpt": "本期时间轴制作：老斧子 上个月，我代表机核网前往纽约，现场观看了《英雄联盟》S16全球总决赛的决赛。赛场之外，我也在这座城市有了不少新鲜的体验和见闻。所以今天就拉上四十二和萝卜从出发那天讲起，一起聊聊我的纽约六天五夜之旅。",
-   "image": "https://image.gcores.com/f595359ccbca3981deaddc3afa7822da-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-11T15:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《装甲核心》新作《ARMORED CORE PRISONER’S VIGIL》公布，2027年发售",
-   "link": "https://www.gcores.com/articles/223392",
-   "excerpt": "代南梦宫娱乐宣布，与FromSoftware共同开发的全新动作游戏《ARMORED CORE PRISONER’S VIGIL》（中文名称待定）将于2027年上市。 《ARMORED CORE PRISONER’S VIGIL》首支宣传视频： 《ARMORED CORE PRISONER’S VIGIL》游戏简介 本作为可以自由替换零件，打造出自己理想中的机器人、完成各式各样任务的机器人动作游戏《机战佣兵》系列最新作。 各式各样的特色零件，让机体组装有更多丰富的选择，并新增满足各种游玩风格的新要素，完成更进一步的进",
-   "image": "https://image.gcores.com/24d6f9205ce58ec5aad6752fff5e9595-720-405.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-11T14:30:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "开拓芯、4Divinity、波克将参展，200余款游戏齐聚星图游戏嘉年华",
    "link": "https://www.yystv.cn/p/14742",
    "excerpt": "12月18日至20日，2026星图游戏嘉年华将在上海西岸国际会展中心一层一号展厅举办。本次展会，开拓芯将携15款投资作品亮相，4Divinity（神方宇宙）带来已于12月8日正式发售的类魂FPS《末世神枪》，波克也将携AI创作、公益教育与职业技能主题的多个项目参展。 开拓芯：15款投资支持作品亮相展会 开拓芯是专注于游戏早期投资与孵化的全球投资品牌，本次将携15款投资游戏参展。作品覆盖PC、主机等平台，涉及塔防、Roguelike、平台解谜、自走棋、CRPG、动作冒险、模拟经营、悬疑推理及文字角色扮演等品类。 其中",
@@ -797,17 +808,6 @@
    "taste": 0,
    "zhTitle": "年",
    "zhExcerpt": ""
-  },
-  {
-   "title": "明明在身边，却又不在的星期天 (评论: 夜之电车)",
-   "link": "https://movie.douban.com/review/17947286/",
-   "excerpt": "电子洗衣液评论: 夜之电车 (https://movie.douban.com/subject/36149930/) 评价: 力荐 {\"blocks\":[{\"key\":\"3jo4a\",\"text\":\"关于暴力的表现形式，在我心里有一个节点，就是《夜之电车》之前和之后。……《夜之电车》之前，我对暴力的表现一直是间接的。之后我转向了更直接的表现形式——危机就在那儿，一直都在，而且是可以显...",
-   "image": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2935194641.jpg",
-   "pubDate": "2026-12-10T05:02:01.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "李贺的时间意识，或鬼魂的弥赛亚力量 (评论: 李賀詩歌集注)",
