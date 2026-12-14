@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:56:20.743Z",
+ "generatedAt": "2026-12-14T06:25:25.871Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
   {
@@ -131,6 +131,17 @@
    "zhExcerpt": "公认的哲学研究是一个跟踪哲学领域“杰出已发表作品的五个公共标志”的网站，并根据这些提供部门排名[...]哲学中“最有影响力的研究正在完成”的帖子出现在"
   },
   {
+   "title": "庆祝《影之刃零》TGA获奖，咪咕游戏60元抵扣券、66小时云时长免费送",
+   "link": "https://www.gcores.com/articles/223489",
+   "excerpt": "12月11日，备受全球游戏玩家关注的2026年TGA（The Game Awards）颁奖典礼在美国洛杉矶落下帷幕。国产3A武侠动作游戏《影之刃零》斩获最佳动作游戏大奖，为国产游戏再添国际荣誉。作为《影之刃零》独家云游戏授权平台，咪咕游戏特别推出“影零出鞘 剑耀全球”岁末特惠活动，带来专属游戏购买补贴及云游戏时长福利，标准版领券后仅需208元，邀广大玩家共贺国产游戏高光时刻。 东方武侠再获国际认可，国产3A展现创作实力 《影之刃零》以独具特色的“功夫朋克”美学，将中国传统武术、东方武侠文化与现代游戏制作技术深度融合",
+   "image": "https://image.gcores.com/30eef482c0dc1d710aab676e36b5f884-1268-628.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T02:30:11.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 45
+  },
+  {
    "title": "APA Issues Letter Defending Philosophy at The New School against Possible Cuts",
    "link": "https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/",
    "excerpt": "A restructuring of The New School will lead to the institution’s liberal-arts and doctoral-education offerings being “very different” than they are now, and “will both […] The post APA Issues Letter Defending Philosophy at The New School against Possible Cuts ",
@@ -155,6 +166,121 @@
    "taste": 65,
    "zhTitle": "新发布：Simone Farinella，“黑格尔和卡巴拉。史学框架的分析和重建”（ETS，2026）",
    "zhExcerpt": "我们很高兴地通知《黑格尔与卡巴拉》一书的出版。分析和重构……"
+  },
+  {
+   "title": "映画『VIVANT』公開10日間で興収105億円突破 『南極物語』に次ぐ歴代邦画実写第4位に",
+   "link": "https://realsound.jp/movie/2026/12/post-2613118.html",
+   "excerpt": "映画『VIVANT』が、12月4日の公開から12月13日までの10日間で観客動員671万人、興行収入105億円を突破した。 本作は、2023年7月期に放送された第1シーズンから3年の時を経て、2026年7月から2クー",
+   "image": "",
+   "pubDate": "2026-12-14T06:00:22.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『劇場版 薬屋のひとりごと』公開3日間で興行収入11億円、観客動員74万人突破",
+   "link": "https://realsound.jp/movie/2026/12/post-2612898.html",
+   "excerpt": "12月11日に公開された『劇場版 薬屋のひとりごと 亡妃の秘宝』が、公開3日間で観客動員74万人、興行収入11億円を記録した。あわせて、映画の公開を記念した特別番組『オールナイトニッポンGOLD ～劇場版 薬屋のひとり",
+   "image": "",
+   "pubDate": "2026-12-14T03:30:46.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "八木莉可子、キュートすぎる“うさ耳（？）”オフショット 写真展開催に大反響",
+   "link": "https://realsound.jp/movie/2026/12/post-2612960.html",
+   "excerpt": "俳優の八木莉可子が12月13日、自身のInstagramを更新。モデルを務めた写真展「KIM YEONG JUN × YUNI YOSHIDA EXHIBITION \"Face to face”」のオフショットを公開し",
+   "image": "",
+   "pubDate": "2026-12-14T03:30:06.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『ドラゴンボール超 ビルス』第10話「黄金のF」場面カット公開 ゴールデンフリーザが登場",
+   "link": "https://realsound.jp/movie/2026/12/post-2612908.html",
+   "excerpt": "アニメ『ドラゴンボール超 ビルス』第10話「黄金のF」の場面カットが公開された。 本作は、鳥山明による漫画『DRAGON BALL』を原作とし、2015年から放送された『ドラゴンボール超』を“エンハンスド版”として新",
+   "image": "",
+   "pubDate": "2026-12-14T03:20:11.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "BUDDiiS 西田祥、『サレ妻双子、復讐します。』でドラマ初出演 KV＆トレーラーも公開",
+   "link": "https://realsound.jp/movie/2026/12/post-2612829.html",
+   "excerpt": "テレビ大阪にて2027年1月6日より放送がスタートする三倉茉奈と三倉佳奈のW主演ドラマ『サレ妻双子、復讐します。』の追加キャストとして、西田祥（BUDDiiS / EBiDAN）、景井ひな、中島亜梨沙、川上麻衣子らの出",
+   "image": "",
+   "pubDate": "2026-12-14T03:05:21.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『孤独のグルメ』大晦日SPにシソンヌ じろうら出演 松重豊「今だけは好き勝手放題に」",
+   "link": "https://realsound.jp/movie/2026/12/post-2612830.html",
+   "excerpt": "12月31日22時よりテレ東系で放送される、松重豊が主演を務める『孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ国へ』のゲストキャストとして、じろう（シソンヌ）、財前直見、江口直人・森慎太郎",
+   "image": "",
+   "pubDate": "2026-12-14T03:00:22.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "在线派对游戏《你画我猜》现已推出“漫画模式”更新",
+   "link": "https://www.gcores.com/articles/223480",
+   "excerpt": "在线派对游戏《你画我猜》现已推出“漫画模式”更新更新。据悉，漫画模式是一种支持 2-16 位玩家的全新游戏模式。玩家将和朋友们轮番执笔，共创属于自己的漫画，最后在漫画展会上售卖它们。默认设置下，玩家只能看到漫画标题和当前画格的前两幅画格，所以要发动聪明的小脑瓜和最佳绘画实力才能让故事精彩继续。 开发团队表示，希望这个模式能提供充足的空间让大家可以自由地探索尝试，玩出想要的感觉：无论是时间更充裕的绘画轮次，还是更长的漫画（更多分格），甚至可以同时显示所有已画完的分格，让创作过程能够更具连贯性。",
+   "image": "https://image.gcores.com/bd8d250e1963af16465358b04a98d27e-800-450.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T00:45:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 40
+  },
+  {
+   "title": "Zeikin de Katta Hon Anime's Teaser Unveils Cast, Staff, April Debut",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
+   "excerpt": "KENN, Ai Kayano, Katsuyuki Konishi star in April comedy about librarians",
+   "image": "",
+   "pubDate": "2026-12-13T23:58:56.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Aoashi Omnibus Volume 2 Manga Review",
+   "link": "https://www.animenewsnetwork.com/review/aoashi-omnibus-volume-2/manga/.243885",
+   "excerpt": "<i>Aoashi</i> is a delicious slice of sports manga comfort food, undercut by a disastrous English release.",
+   "image": "",
+   "pubDate": "2026-12-13T17:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa",
@@ -183,19 +309,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "『豊臣兄弟！』は最後まで“冒険活劇”だった 最終回でたどり着いた黄金色の景色",
-   "link": "https://realsound.jp/movie/2026/12/post-2612203.html",
-   "excerpt": "NHK大河ドラマ『豊臣兄弟！』は秀長（仲野太賀）を主人公に据えた“秀長物語”であり、秀長と秀吉（池松壮亮）の兄弟の物語――そう思わせる最終回であった。 最終回、第48回のタイトルは「天下の先に」。秀吉は北条を平らげ、",
-   "image": "",
-   "pubDate": "2026-12-13T11:45:24.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
    "link": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
    "excerpt": "Monaga Iwazu draws manga launching on December 25",
@@ -207,130 +320,6 @@
    "taste": 40,
    "zhTitle": "",
    "zhExcerpt": ""
-  },
-  {
-   "title": "A Girl & Her Guard Dog Manga Resumes on January 13",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
-   "excerpt": "Manga went on hiatus in December 2023",
-   "image": "",
-   "pubDate": "2026-12-13T09:15:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "齊藤なぎさ主演『女帝』シーズン2放送決定 Travis Japan 中村海人、GENIC 増子敦貴も続投",
-   "link": "https://realsound.jp/movie/2026/12/post-2612460.html",
-   "excerpt": "齊藤なぎさ主演ドラマ『女帝』のシーズン2が、2027年1月14日深夜より読売テレビのドラマDiVE枠で放送されることが決定した。 累計発行部数250万部を超え、これまでに2度実写化されてきた人気漫画をドラマ化した本作",
-   "image": "",
-   "pubDate": "2026-12-13T09:00:55.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "【ネタバレあり】『VIVANT』を“映画”として評価 “トンチキエンタメ”こそ現代フィクションだ",
-   "link": "https://realsound.jp/movie/2026/12/post-2611574.html",
-   "excerpt": "劇場版『VIVANT』は構図を明確化し映画的スケールと謎解きエンタメに特化したが、情報戦の果ての空虚さも際立つトンチキ大作だ。",
-   "image": "",
-   "pubDate": "2026-12-13T08:30:36.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "宮沢氷魚、前田真剣佑と8年ぶりの共演 『SIDE by SIDE』で主人公を支えるエンジニア役に",
-   "link": "https://realsound.jp/movie/2026/12/post-2612530.html",
-   "excerpt": "フジテレビ系にて2027年4月から放送される前田真剣佑主演ドラマ『SIDE by SIDE』に、宮沢氷魚が出演することが発表された。",
-   "image": "",
-   "pubDate": "2026-12-13T08:00:05.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
-   "excerpt": "Asaka performs ending theme",
-   "image": "",
-   "pubDate": "2026-12-13T06:39:41.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "アニメファンの皆さん見逃してませんか？ 『めざめざ』の魅力にハマったライターが語る",
-   "link": "https://realsound.jp/movie/2026/12/post-2611325.html",
-   "excerpt": "TVアニメ『目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい』の魅力を、アニメライターの徳田要太と舞風つむじが語り合った。永瀬アンナら声優陣の芝居や、テンポのよい物語展開、細部まで作り込まれたSF設定に注目している。",
-   "image": "",
-   "pubDate": "2026-12-13T05:30:19.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "ICEx 八神遼介＆SEVENIC 原田旺慈、連ドラ初主演 『睨めば恋』でW主演に",
-   "link": "https://realsound.jp/movie/2026/12/post-2612282.html",
-   "excerpt": "2027年1月23日よりABCテレビ（関西ローカル）で放送される連続ドラマ『睨めば恋』のW主演を八神遼介（ICEx）と原田旺慈（SEVENIC）が務めることが決定した。 本作は、2013年に第1巻が出版され、全4巻で",
-   "image": "",
-   "pubDate": "2026-12-13T03:00:38.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "点击式冒险游戏《鬼灵精探》将于2027年3月10日发售",
-   "link": "https://www.gcores.com/articles/223442",
-   "excerpt": "Daedalic Entertainment 与 Three Headed Monkey Studios 今日公布了《鬼灵精探》（Ghost Haunting）的发售日期。 这款致敬90年代点击式冒险经典之作的新作在德国独立游戏展示会上公布发售日期，灵感来自《猴岛小英雄》《疯狂时代》等作品。 这款点击式冒险游戏将于 2027年3月10日 发售。发售日期在 German Indie Showcase 上正式揭晓，同时公开的还有一支全新短预告片，其中展示了此前未曾曝光的游戏画面。 Steam地址： https://st",
-   "image": "https://image.gcores.com/9b1aaa810f020b6e6c0e475250a9be28-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-12T10:31:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 40
-  },
-  {
-   "title": "《星际战甲》：天诺在中国",
-   "link": "https://www.gcores.com/videos/223438",
-   "excerpt": "在这部纪录片中，我们采访了《星际战甲》开发商 DE Studio、腾讯国区运营团队，以及多位中国玩家。从 DE 的发展历程、游戏设计理念与长线运营经验，到中国社区的成长、国服运营中的挑战与改变，再到玩家与开发者之间的故事，他们从各自的经历出发，分享了对这款游戏的理解与感情。 这些来自不同位置的讲述，共同拼出了《星际战甲》在中国的故事，也让我们看到，一款游戏能被玩家一直喜爱,背后有哪些值得坚持的东西。",
-   "image": "https://image.gcores.com/1bdbe21575d390192dc3867f3f12e71a-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-12T10:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 40
-  },
-  {
-   "title": "以日本兒童遊戲為主題線上對戰遊戲《踢罐子》公開 目標是在時間內多踢幾次罐子",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316724",
-   "excerpt": "用踢罐子，再過一次那天的放學後。獨立遊戲開發團隊 WAIWAI STUDIO 公開線上對戰遊戲《踢罐子（暫譯，原名：KANKERI - Kick the Can Online）》Steam 頁面，遊戲預計 12 月 25 日以搶先體驗形式推出。 《踢罐子》是一款以日本兒童遊戲「踢罐子」為主....",
-   "image": "",
-   "pubDate": "2026-12-12T03:30:00.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 40
   },
   {
    "title": "Our vital systems",
@@ -357,6 +346,17 @@
    "taste": 60,
    "zhTitle": "动画研究：矶光雄，《世界如何进入视野》",
    "zhExcerpt": "是什么让矶光夫的动画能够如此有效地合成物理现象，同时又如此能唤起人们的情感？专业动画师兼评论家 yohan 研究了他的序列中的小选择，这些选择使它们能够像某些内容一样点击在一起。"
+  },
+  {
+   "title": "一些感受 (评论: 永恒森林之狼)",
+   "link": "https://book.douban.com/review/17950363/",
+   "excerpt": "麒麟评论: 永恒森林之狼 (https://book.douban.com/subject/38560469/) 评价: 力荐 {\"blocks\":[{\"key\":\"fau9v\",\"text\":\"森林狼无论被人类驯养多久，总会向往森林的幽深。“人的本性里，永远有一块无法被世俗、理性、亲情完全驯化的部分，它向着未知...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35660764.jpg",
+   "pubDate": "2026-12-12T08:26:48.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "走出南风雾露 (评论: 南风雾露)",
@@ -487,6 +487,28 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "谢锋发文祝贺《影之刃零》TGA 获奖，向世界传递中国功夫内核",
+   "link": "https://www.gcores.com/articles/223498",
+   "excerpt": "2026年TGA颁奖典礼于北京时间12月11日早上落下帷幕，国产3A武侠动作游戏《影之刃零》斩获最佳动作游戏奖项，中国驻美大使谢锋在海外社交平台公开发文祝贺，还同时发布了央视新闻关于本次活动的报道视频——游戏制作人梁其伟在颁奖典礼现场发表获奖感言。 谢锋在推文里写到，继《黑神话：悟空》之后，《影之刃零》成为第二款拿下TGA最佳动作游戏的国产游戏，中国功夫的意义是守护所爱之人，为正义挺身而出。这也正是《影之刃零》想要传达的功夫理念。 梁其伟在领奖台上表示：中国功夫不在于杀戮，而在于止杀。游戏中主角在残酷江湖里对抗罪恶",
+   "image": "https://image.gcores.com/1f042dcaf9bc0560a1e78bf2a48e79c7-1702-942.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T06:05:59.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "FPS 肉鴿冒險動作遊戲《火湖》確定登陸 Switch 與 PS5 即日起開放實體版預購",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316745",
+   "excerpt": "Neos Corporation 宣布將與瑞典開發商 Perfect Random 攜手合作，以旗下獨立遊戲品牌「IndieTech Games」推出第 6 款發行作品《火湖（SULFUR） 》。本作的 Nintendo Switch 與 PlayStation 5 實體盒裝版將於 2027 年 3 月 11 日....",
+   "image": "",
+   "pubDate": "2026-12-14T05:22:40.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "母女关系如何作为公共议题？ (评论: 我的母親是清潔工)",
    "link": "https://book.douban.com/review/17947287/",
    "excerpt": "张小满评论: 我的母親是清潔工 (https://book.douban.com/subject/39082921/) 评价: {\"blocks\":[{\"key\":\"7vdmj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":...",
@@ -496,6 +518,72 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
+  },
+  {
+   "title": "《鳴潮》4.0 版本「歸於暮鄉的舊痂」12/22 上線 年度篇章《永明的燼焰》正式揭幕",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316744",
+   "excerpt": "庫洛遊戲宣布，開放世界動作 RPG《鳴潮》的 4.0 版本「歸於暮鄉的舊痂」將於 2026 年 12 月 22 日（二）正式開啟。在 4.0 版本中，年度篇章《永明的燼焰》即將正式揭幕。漂泊者將前往西境的大地「新聯邦」，於全新地區「布法羅山脈」遇見生活在荒野與文明狹縫之間的人們。除此之外，全新五星共鳴者「安娜」、....",
+   "image": "",
+   "pubDate": "2026-12-14T05:00:09.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "藏壽司攜手《超人力霸王》21 款限定扭蛋 12 月 18 日起登場",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316742",
+   "excerpt": "藏壽司攜手今年迎來 60 週年的經典 IP《超人力霸王》，自 12 月 18 日起推出系列聯名活動，此次也是超人力霸王首次與連鎖餐飲品牌合作，邀請不同世代的藏友一同重溫英雄陪伴成長的熱血回憶。 本次聯名特別集結從初代至近年登場的歷代人氣角色，展現....",
+   "image": "",
+   "pubDate": "2026-12-14T04:53:17.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《流亡黯道 2》1.0 版上市後 Steam 最高同上衝破 68.9 萬人 打破搶先體驗紀錄",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316740",
+   "excerpt": "由 Grinding Gear Games 開發的動作角色扮演遊戲《流亡黯道 2》（Path of Exile 2)近日以免費形式推出 1.0 版正式版後，週末在 Steam 平台最高同時上線人數不斷攀高，週日最高同上人數突破了 68 萬人。 《流亡黯道 2》當....",
+   "image": "",
+   "pubDate": "2026-12-14T04:38:05.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "【TiCA26】東立宣布《人偶》銀甫《那天，我綁架了一隻蘿莉》午夜藍與奶昔簽名會參加辦法",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316739",
+   "excerpt": "配合 2027 台北國際動漫節即將於明年 1 月底於世貿一館展開，東立出版社在今天公開了即將於動漫節中舉行的國人原創場簽名會活動的消息。本次活動將會邀請到《人偶：魔女與咒的碎片》銀甫以及《那天，我綁架了一隻蘿莉》作者午夜藍、繪師奶昔舉行簽名會，活動詳情如下。 ....",
+   "image": "",
+   "pubDate": "2026-12-14T04:34:30.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "一起玩，一起造！2026星图游戏嘉年华亮点抢先看",
+   "link": "https://www.yystv.cn/p/14747",
+   "excerpt": "12月18日至20日，2026星图游戏嘉年华（SGC）将在上海西岸国际会展中心一层一号展厅举办。本届嘉年华由中国音像与数字出版协会游戏出版工作委员会指导，北京君如云科技有限公司、上海游研文化传播有限公司主办，特邀合作方 IndieFun 倾力支持。 作为2026年度中国游戏产业年会的重要组成部分，2026星图游戏嘉年华以“一起玩，一起造”为理念，集中呈现300余款游戏作品，涵盖国产动作游戏、独立游戏、原创桌游及高校创作等多个领域，搭建起游戏企业、创作团队与广大游戏爱好者交流互动的线下平台，展现国内游戏创新发展活力。",
+   "image": "https://alioss.yystv.cn/doc/14747/7cf44bdff85f14e6d0600daf2464f106.jpeg_mw680water",
+   "pubDate": "2026-12-14T04:25:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《逃离塔科夫》开启无限期停服维护",
+   "link": "https://www.gcores.com/articles/223494",
+   "excerpt": "12月13日，Battlestate Games 宣布将临时关停《逃离塔科夫》服务器进行维护，预计为停机6小时。随后官方表示将6小时改为无限期停服维护。据悉，团队在维护期间发现必须采取额外措施，以确保游戏重新上线后顺利稳定运行。 官方对造成的不便致歉，并表示确认所有系统正常后便会恢复访问。工作室还承诺向所有玩家提供停服补偿，维护完成后也会发布最新消息。在延长维护时，Battlestate Games 通常会给出具体时长。这次却毫无预兆地无限期推迟，引发部分网友猜测 Battlestate Games 可能遭遇网络攻",
+   "image": "https://image.gcores.com/75ed0e20744dadf44b70f05bb805c0d0-800-420.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T03:47:09.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
   },
   {
    "title": "李颖迪x袁长庚：最想“断亲”的一代，放不下千疮百孔的家 (评论: 空地)",
@@ -509,13 +597,68 @@
    "taste": 16
   },
   {
-   "title": "江湖不是打打杀杀，而是人情故事：《影之刃零》的隐秘情事",
-   "link": "https://www.gcores.com/radios/223161",
-   "excerpt": "本期时间轴制作：天行 本期节目将是《影之刃零》系列故事节目的收尾。 之前几期节目我们聊的都是这个江湖的骨架，这次我们来聊聊这个世界的灵魂——那些身处局中的人与情。",
-   "image": "https://image.gcores.com/7f2ccd180eb3dce5f447a979f0159537-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-13T15:00:00.000Z",
+   "title": "格斗迷的年末狂欢，八位堂杯年度总决赛观赛小记",
+   "link": "https://www.gcores.com/articles/223486",
+   "excerpt": "历时八个月，参与选手横跨多个不同领域和年龄段，作为游戏外设品牌「八位堂」在年底举办的《街霸6》项目收官之战，「八位堂杯·街霸同盟赛年度总决赛」上个周末在深圳南山区风华大剧院正式打响！作为格斗游戏爱好者的我很高兴能够受邀前往现场观赛。 今年的八位堂杯自 4 月 3 日揭幕战开赛以来，赛事先后覆盖高校赛、大众赛与 KOL 选秀三个不同维度进行选拔，从校园到社区，从职业选手到民间草根，不设年龄、性别与段位门槛，总计共有数千名选手报名参与，可以说真真正正把机会给到每一位热爱《街霸6》的玩家，也同时把比赛做的既专业又有趣。 ",
+   "image": "https://image.gcores.com/253cacca5b111b88436b38c09b397ef3-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T03:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "2027年ENC电竞世界杯增设预选赛，ENC电子竞技队（中国）已锁定14个项目的正赛席位",
+   "link": "https://www.gcores.com/articles/223491",
+   "excerpt": "电竞发展基金会（Esports Foundation，简称EF）于11月18日启动了2027电竞世界杯征程（Road to ENC 2027）。该项目支持电竞世界杯队伍合作伙伴举办当地活动和赛事，增设资格赛，允许已晋级的团队项目扩充备战阵容，并推出全年更新的ENC排名榜。首届ENC电竞世界杯正赛阶段将于2027年11月在沙特阿拉伯利雅得举行。 电竞发展基金会首席执行官Ralf Reichert 表示：“2027电竞世界杯征程为各队创造了更多参赛机会，也让观众有机会认识选手、关注赛季中的新看点，陪伴自己支持的队伍成长",
+   "image": "https://image.gcores.com/b641d6ea7364db8a28fce589093965eb-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T02:40:24.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《九段坂怪奇丛书》正式公布Steam页面",
+   "link": "https://www.gcores.com/articles/223478",
+   "excerpt": "由 nekonotes 发行的日式怪奇视觉小说《九段坂怪奇丛书》正式公布 Steam 页面。开发团队表示，本作的故事独立成篇，沿单一剧情推进。剧情文本提供日语、英语、简体中文与繁体中文。 剧情方面，九段坂山彦是大学不可思议研究会的一员。某天，在社团集训时结识的阿莉耶来找他，说起一件怪事：有人在水乃渡的海边看见了一个白色的东西，身子像鱼，却又有几分像人。 山彦拗不过阿莉耶，只好陪她去一趟水乃渡。当地流传着一个传说：异形会从海中现身，预告灾祸。两人抵达后，却发现约他们来的人已经失踪。他们跟着筹办小镇振兴活动的人一起寻找",
+   "image": "https://image.gcores.com/9a6f15d3371196c336ff096509c07358-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T01:30:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《酒鬼女神的酒诡》销量突破两百万",
+   "link": "https://www.gcores.com/articles/223477",
+   "excerpt": "Alliance Arts 宣布，上周二发售的《酒鬼女神的酒诡》销量突破两百万份。本作中，玩家与一位爱你爱到想杀了自己的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。 制作人表示：“望大家能像品一杯烈酒那样，带着轻松的心情享受本作。怀着这样的心愿诞生的本作，能够传递到世界各地如此多的玩家手中，全体开发团队由衷地感到高兴。 向与梵·醺儿一同举杯的各位。向通过直播和实况为本作魅力奔走宣传的各位。以及在发售前就一直期待着本作的各位。真心地感谢大家。 ",
+   "image": "https://image.gcores.com/620a4eb19d52a7d7cc7d24dc81f36f59-800-374.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T01:10:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《控制：共振》现已推出试玩Demo",
+   "link": "https://www.gcores.com/articles/223475",
+   "excerpt": "《控制：共振》现已推出试玩Demo。在这款由 Remedy Entertainment 开发、广受好评的动作角色扮演游戏中，玩家可以体验游戏的开篇章节，感受战斗系统的魅力，还能在撤离区的专属区域自由构建构筑。据悉试玩版提供两种难度供玩家选择： 剧情模式： 降低战斗难度，让你能更轻松地体验剧情。 普通模式： 游戏默认难度，敌人更强，战斗也更具挑战性。 完成第一个主线任务「醒来」后，还会解锁两个额外任务： 训练场： 位于撤离区的一处特殊区域。在这里，你可以尝试不同的构筑，与各种敌人交手，还能提前体验一些原本要到游戏后期",
+   "image": "https://image.gcores.com/39ee1d03bd3bf1ba8e38f17015fe5ffe-800-450.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-14T01:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "Yukta会怎么看待这群不远万里跑来这里寻求生命意义的人呢？ (评论: 珠穆朗玛：云中彼岸)",
+   "link": "https://movie.douban.com/review/17952980/",
+   "excerpt": "癫癫小井评论: 珠穆朗玛：云中彼岸 (https://movie.douban.com/subject/37822528/) 评价: 还行 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u201c\\u5728\\u8ffd\\u6...",
+   "image": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937280981.jpg",
+   "pubDate": "2026-12-13T21:35:57.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -531,28 +674,6 @@
    "taste": 0
   },
   {
-   "title": "今年TGA有哪些值得关注的全新游戏？【视频播客音频版】",
-   "link": "https://www.gcores.com/radios/223479",
-   "excerpt": "欢迎回到“核电波”！看完今年的TGA，来聊聊那些将在明年和后年发售的大作。 本期为机核视频播客节目音频版 ，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【 核电波 】 本期主播：Nadya / 西蒙 / Ryoma",
-   "image": "https://image.gcores.com/c53d14047e7137e7b4d275a82ba1fbe3-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-13T11:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "外行歪批TGA 不靠谱推荐小游戏",
-   "link": "https://www.gcores.com/radios/223450",
-   "excerpt": "主播：蛋挞、小朱、野人 如题，趁热聊一聊，普通玩家视角，想听专业解读可以顺手换台～ 后期：蛋挞",
-   "image": "https://image.gcores.com/3c83fdde-d6b9-45f9-a7c2-a633380e2395-640-640.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-13T08:30:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "一定、一定要活下去 (评论: Femicide: The Politics of Woman Killing)",
    "link": "https://book.douban.com/review/17945959/",
    "excerpt": "Wenjing评论: Femicide: The Politics of Woman Killing (https://book.douban.com/subject/26312292/) 评价: 力荐 {\"blocks\":[{\"key\":\"1kv4n\",\"text\":\"读完快一周了，很想写个长书评又没有时间，一直拖到现在。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityR...",
@@ -564,99 +685,11 @@
    "taste": 16
   },
   {
-   "title": "新加坡也不是天堂 (评论: 不平等的样貌)",
-   "link": "https://book.douban.com/review/17945729/",
-   "excerpt": "麒麟评论: 不平等的样貌 (https://book.douban.com/subject/37147281/) 评价: 力荐 {\"blocks\":[{\"key\":\"3c72p\",\"text\":\"新加坡给我们的传统印象，一直是一座高度现代化、拥有高社会福利、践行居者有其屋理念的国家。国民普遍可以接受良好的教育，工作收入也很不错，常被视...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35129418.jpg",
-   "pubDate": "2026-12-09T06:05:10.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
-   "title": "《數碼寶貝物語 時空異客》大型 DLC「英雄之遺願」公開劇情宣傳影片 揭曉登場角色及聲優陣容",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316728",
-   "excerpt": "萬代南夢宮娛樂於 12 月 12 日播出的數碼寶貝情報節目「DIGIMON TIMES」Vol.04 中，公開了育成角色扮演遊戲《數碼寶貝物語 時空異客（Digimon Story Time Stranger）》預定於 2027 年推出的大型 DLC「英雄之遺願」最新劇情宣傳影片，一舉揭曉本作登場的人類角色、數....",
-   "image": "",
-   "pubDate": "2026-12-12T19:45:14.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "老牌歷史模擬遊戲最新作《三國志 15》確定展開製作",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316727",
-   "excerpt": "KOEI TECMO Games 今日（12/12）公開了歷史模擬遊戲《三國志 15》的製作告知影片，確定問世超過 40 年之老牌歷史模擬遊戲《三國志》系列最新作正全力開發中，但目前尚未公開製作平台與上市時程。 《三國志》系列於今年 9 月推出了《三國志 14》的決定....",
-   "image": "",
-   "pubDate": "2026-12-12T15:20:51.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "高朋满座，核周报 12.12",
-   "link": "https://www.gcores.com/radios/223158",
-   "excerpt": "本期时间轴制作：佟和 本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。",
-   "image": "https://image.gcores.com/21290c8cd814592a2dfdcaec5a1d34ef-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-12T15:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "CAPCOM 於 TGA 公開最多遊戲情報 《FFVII》成「跨界參戰王」",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316726",
-   "excerpt": "年度遊戲盛事 The Game Awards 2026（TGA 2026）已於台灣時間 12 月 11 日落幕，除了 Rockstar Games 旗下《俠盜獵車手 6》囊括年度最佳遊戲等 8 項大獎之外，典禮中接連公開的遊戲新作及最新情報也是玩家們關注的焦點。 綜觀本屆 TGA 的發表內....",
-   "image": "",
-   "pubDate": "2026-12-12T13:18:22.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "对谈：祝新：在远和近的碰撞中探索现实与虚构 (评论: 凤凰山下·词)",
    "link": "https://movie.douban.com/review/17950766/",
    "excerpt": "满冰居士评论: 凤凰山下·词 (https://movie.douban.com/subject/36941224/) 评价: 还行 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\\uff08\\u300a\\...",
    "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2912659498.jpg",
    "pubDate": "2026-12-12T12:54:02.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "【電玩瘋】手機週報《星布谷地》、《忍者連結 -閃亂神樂-》與《我的英雄學院 終極亂鬥 Mobile》等遊戲",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316725",
-   "excerpt": "巴哈姆特電玩瘋本週介紹共 10 款手機遊戲，包含HoYoverse 首款溫馨星球生活模擬遊戲《星布谷地》、戰術策略遊戲《破門而入（Door Kickers）》系列最新續作《破門而入 2：北方特遣隊（暫譯，Door Kickers 2: Task Force North）》、自由規劃路線的策略塔防遊戲《PLOTW....",
-   "image": "",
-   "pubDate": "2026-12-12T12:00:01.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "Daedalic 在 Women-Led Games Showcase 展示《德波尼亚求生》与《木木屋》",
-   "link": "https://www.gcores.com/articles/223441",
-   "excerpt": "别人眼中的废品，或许正是另一个人的宝藏；有时，只需几块木制拼图，就能让心绪慢慢平静下来。在 Women-Led Games Showcase: The Game Awards Edition 上，Daedalic Entertainment 带来了两个截然不同的游戏世界：一款是即将推出、以游戏史上最著名的垃圾星球为舞台的生存冒险游戏 《德波尼亚求生 - Surviving Deponia》 ；另一款则是由主创开发者 Julia Prohorova 打造的温馨立体模型解谜游戏 Woodo（木木屋） 。后者已于今日在 ",
-   "image": "https://image.gcores.com/3292f8ce61c3885d4be45d60691ae919-700-394.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-12T10:30:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "读过原著，不等于读懂原著 ——评一种按图索骥式的电影批评 (评论: 悲惨世界)",
-   "link": "https://movie.douban.com/review/17950453/",
-   "excerpt": "微暗的火评论: 悲惨世界 (https://movie.douban.com/subject/36778103/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937801208.jpg",
-   "pubDate": "2026-12-12T09:40:03.000Z",
    "source": "豆瓣影评",
    "cat": "book",
    "lang": "zh",
@@ -702,28 +735,6 @@
    "image": "https://alioss.yystv.cn/doc/14743/01ec16f34fd08dc963daf91f9eace2dc.jpeg_mw680water",
    "pubDate": "2026-12-12T03:20:00.000Z",
    "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "基操基操<(ˉ^ˉ)>",
-   "link": "https://www.gcores.com/videos/223446",
-   "excerpt": "留个档 （Zhuang Ge B） Nad 扮演 瑞稀 蛙蛙 扮演 卢西奥 弧弧 扮演 他自己",
-   "image": "https://image.gcores.com/2f7213e7d109631dbace862a64801057-742-463.JPG?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-12T02:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "Behaviour独立游戏新厂牌Miss Behaviour 携手小团队打造惊悚体验，首次亮相 WePlay",
-   "link": "https://www.gcores.com/articles/223440",
-   "excerpt": "Miss Behaviour 团队与《黎明杀机》《七日杀》和《暗黑地牢》一同参展WePlay。活动已于 11 月 21 日至 22 日举行。Miss Behaviour 作为 Behaviour Interactive 的独立游戏发行品牌，在加拿大展馆及 Behaviour 展台亮相，展示了一系列即将推出的恐怖游戏。 惊悚又独特 Miss Behaviour 在《黎明杀机》十周年直播活动中首次公布，是 Behaviour Interactive 旗下专注于独立恐怖游戏的发行品牌，致力于发掘并扶持新一代优秀恐怖游戏。",
-   "image": "https://image.gcores.com/e1abc28cd8050f7e3c6d56be65429eb9-700-467.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-12T02:00:00.000Z",
-   "source": "机核 GCORES",
    "cat": "criticism",
    "lang": "zh",
    "taste": 0
@@ -775,17 +786,6 @@
    "taste": 16
   },
   {
-   "title": "十万人和美少女互相灌酒，硬是喝酒喝出了年末最爆独游？",
-   "link": "https://www.yystv.cn/p/14735",
-   "excerpt": "老实喝水，很枯燥吧。 因为至今坚持绝不饮酒，每年饭桌上我总能听到一种“人道关怀”： “实在不行你喝点儿啤的。” 为了健康还是劝大家少喝酒。我承认有时在ACG作品中，看到大家因喝酒搭建起邂逅的桥段，确实会有些许向往。从这个角度来看，或许在我此刻这条人生时间线上，我因为不喝酒错失了和美少女相识对饮的机会…… 比如像《赛博朋克酒保行动》这样的 调侃到此为止，但，若你有过这种类似的微妙想象，就完全可以来试试最近刚上线的《酒鬼女神的酒诡》。你将会在其中遇到有史以来最爱你的恶魔——梵醺儿，跟她在地狱里痛饮一晚。 梵醺儿跟你喝酒",
-   "image": "https://alioss.yystv.cn/doc/14735/d35a59e22163f693e2b8d0eed29b90d8.jpg_mw680water",
-   "pubDate": "2026-12-10T16:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "照镜子时的松弛感已然消逝 · 我的女性影像政治笔记 (评论: 某种物质)",
    "link": "https://movie.douban.com/review/17948149/",
    "excerpt": "发条评论: 某种物质 (https://movie.douban.com/subject/35882838/) 评价: 还行 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
@@ -832,17 +832,6 @@
    "taste": 16
   },
   {
-   "title": "序言 (评论: Die Sache der Logik)",
-   "link": "https://book.douban.com/review/17932186/",
-   "excerpt": "Walt评论: Die Sache der Logik (https://book.douban.com/subject/36285720/) 评价: 力荐 {\"blocks\":[{\"key\":\"7tnhh\",\"text\":\" 【】中的数字对应原书页码。差不多到交稿的时间了，简单预热一下。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRang...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s34450279.jpg",
-   "pubDate": "2026-11-30T17:42:31.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
    "title": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
    "link": "https://fullfrontal.moe/oshi-no-ko/",
    "excerpt": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
@@ -854,6 +843,17 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+  },
+  {
+   "title": "序言 (评论: Die Sache der Logik)",
+   "link": "https://book.douban.com/review/17932186/",
+   "excerpt": "Walt评论: Die Sache der Logik (https://book.douban.com/subject/36285720/) 评价: 力荐 {\"blocks\":[{\"key\":\"7tnhh\",\"text\":\" 【】中的数字对应原书页码。差不多到交稿的时间了，简单预热一下。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRang...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s34450279.jpg",
+   "pubDate": "2026-11-30T17:42:31.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   }
  ]
 }
