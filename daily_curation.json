@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 18 期",
+      "date": "2026-12-16",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "动画不是对现实的模仿，而是通过线条与时间间隔重新发明运动的机器。",
+        "by": "托马斯·拉马尔 · 《动画机器》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "Lectures: Stefania Achella (Ljubljana, 15-16-17 December, 2026)",
+          "origTitle": "Lectures: Stefania Achella (Ljubljana, 15-16-17 December, 2026)",
+          "summary": "We are pleased to announce that Stefania Achella (University of Chieti-Pescara) will give three lectures entitled The Concept of Hegemony …",
+          "url": "https://www.hegelpd.it/lectures-stefania-achella-ljubljana-15-16-17-december-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "AI & the Demand for College Professors",
+          "origTitle": "AI & the Demand for College Professors",
+          "summary": "According to the National Center for Education Statistics, the total number of college and university faculty in the United States, including full-time and part-time faculty, […] The post AI & the Demand for College Professors appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Hilde Lindemann (1947-2026)",
+          "origTitle": "Hilde Lindemann (1947-2026)",
+          "summary": "Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy […] The post Hilde Lindemann (1947-2026) appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "『ハッピーリスト』阿部寛の様々な表情を捉えた新場面写真公開 永瀬廉「可愛い方だな」",
+          "origTitle": "『ハッピーリスト』阿部寛の様々な表情を捉えた新場面写真公開 永瀬廉「可愛い方だな」",
+          "summary": "2027年2月5日に全国公開される阿部寛主演映画『ハッピーリスト』の新たな場面写真5点が公開された。 本作は、精神科病院での長い入院生活から40年ぶりに社会へ出た“人生の新人”・59歳の江川太郎（阿部寛）と、夢も目標",
+          "url": "https://realsound.jp/movie/2026/12/post-2614183.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "『いろはの恋』が描いた緻密で優しい“100万分の1の奇跡” 向井康二は今期ドラマのMVP？",
+          "origTitle": "『いろはの恋』が描いた緻密で優しい“100万分の1の奇跡” 向井康二は今期ドラマのMVP？",
+          "summary": "ついに最終回を迎えた『いろはの恋は時代（とき）をかける』（TBS系）は、私たちが何気なくやり過ごしている「今日」という時間の愛おしさを、温かく、そして力強く肯定する物語だった。",
+          "url": "https://realsound.jp/movie/2026/12/post-2614919.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "Full Oscars Shortlists Unveiled: ‘Wildwood’ Makes Four Shortlists, Including Cinematography And VFX",
+          "origTitle": "Full Oscars Shortlists Unveiled: ‘Wildwood’ Makes Four Shortlists, Including Cinematography And VFX",
+          "summary": "‘Toy Story 5’ and ‘Coyote vs. Acme’ also advance, and we’ve got interviews with the directors of 13 of the 15 shortlisted animated shorts.",
+          "url": "https://www.cartoonbrew.com/awards/2027-oscars-shortlists-wildwood-animation-vfx-270638.html"
+        }
+      ]
+    },
+    {
       "issue": "第 17 期",
       "date": "2026-12-15",
       "editorNote": "在理性图谱展开与感官神话重构之间，观念论辩证法与银幕镜像深切交汇。本期聚焦黑格尔的他者性辩难与康德数字工程，解构代际伦理创伤，亦在高达与巨幕史诗中探寻当代的影像感知。",
