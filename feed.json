@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:31:02.430Z",
+ "generatedAt": "2026-12-16T22:11:34.725Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,9 +12,22 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
+  {
+   "title": "Seminar: Gregory Moss, “The Dialectics of Disclosure: Correlationism and the Form of Truth” (Online, December 21, 2026)",
+   "link": "https://www.hegelpd.it/seminar-gregory-moss-the-dialectics-of-disclosure-correlationism-and-the-form-of-truth-online-december-21-2026/",
+   "excerpt": "We are pleased to announce that Gregory Moss (The Chinese University of Hong Kong) will give a talk entitled The …",
+   "image": "",
+   "pubDate": "2026-12-16T06:10:41.000Z",
+   "source": "HegelPd 黑格尔研究",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 105,
+   "zhTitle": "研讨会：Gregory Moss，“披露的辩证法：相关主义和真理的形式”（在线，2026 年 12 月 21 日）",
+   "zhExcerpt": "我们很高兴地宣布 Gregory Moss（香港中文大学）将发表题为……的演讲"
+  },
   {
    "title": "Lectures: Stefania Achella (Ljubljana, 15-16-17 December, 2026)",
    "link": "https://www.hegelpd.it/lectures-stefania-achella-ljubljana-15-16-17-december-2026/",
@@ -25,8 +38,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 105,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "讲座：Stefania Achella（卢布尔雅那，2026 年 12 月 15-16-17 日）",
+   "zhExcerpt": "我们很高兴地宣布 Stefania Achella（基耶蒂-佩斯卡拉大学）将举办三场题为“霸权概念”的讲座……"
   },
   {
    "title": "CfP: “Schelling: The Idea and Nature” (Santiago, 22-23 April 2027)",
@@ -42,6 +55,19 @@
    "zhExcerpt": "我们很高兴地宣布国际会议谢林：思想与自然征集论文，该会议将......"
   },
   {
+   "title": "John Wallace (1938-2026)",
+   "link": "https://dailynous.com/2026/12/16/john-wallace-1938-2026/",
+   "excerpt": "John Wallace, professor emeritus in the Department of Philosophy at the University of Minnesota, has died. Professor Wallace worked in philosophy of language and philosophy of […] The post John Wallace (1938-2026) appeared first on Daily Nous .",
+   "image": "https://dailynous.com/wp-content/uploads/2026/12/Wallace-John-philosophy-minnesota.jpg",
+   "pubDate": "2026-12-16T17:35:58.000Z",
+   "source": "Daily Nous 哲学界",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 65,
+   "zhTitle": "约翰·华莱士 (1938-2026)",
+   "zhExcerpt": "明尼苏达大学哲学系名誉教授约翰·华莱士去世。华莱士教授致力于语言哲学和哲学[...]约翰·华莱士（John Wallace，1938-2026）的帖子首先出现在 Daily Nous 上。"
+  },
+  {
    "title": "AI & the Demand for College Professors",
    "link": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/",
    "excerpt": "According to the National Center for Education Statistics, the total number of college and university faculty in the United States, including full-time and part-time faculty, […] The post AI & the Demand for College Professors appeared first on Daily Nous .",
@@ -51,8 +77,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "人工智能与大学教授的需求",
+   "zhExcerpt": "根据国家教育统计中心的数据，美国学院和大学教师总数，包括全职和兼职教师，[...]人工智能后和对大学教授的需求首先出现在 Daily Nous 上。"
   },
   {
    "title": "Hilde Lindemann (1947-2026)",
@@ -120,28 +146,147 @@
    "zhExcerpt": "格温多林·马歇尔昨天提交了佛罗里达国际大学哲学副教授（终身教授）职位的辞职信。马歇尔专门研究 [...] 终身跨性别哲学家辞职一文首先出现在"
   },
   {
-   "title": "Klugman Wins Sanders Early Modern Prize",
-   "link": "https://dailynous.com/2026/12/11/klugman-wins-sanders-early-modern-prize/",
-   "excerpt": "The Marc Sanders Foundation has awarded its Prize in Early Modern Philosophy to Daniel Klugman, a doctoral student at Princeton University. The Early Modern Philosophy […] The post Klugman Wins Sanders Early Modern Prize appeared first on Daily Nous .",
-   "image": "https://dailynous.com/wp-content/uploads/2026/12/Klugman-Daniel-photo-1024x943.png",
-   "pubDate": "2026-12-11T14:32:20.000Z",
-   "source": "Daily Nous 哲学界",
+   "title": "磯村勇斗主演『台風の目』に鳴海唯、でんでん、猪狩蒼弥が出演 波呂家に関わる人物に",
+   "link": "https://realsound.jp/movie/2026/12/post-2616250.html",
+   "excerpt": "2027年1月よりTBS系で放送がスタートする磯村勇斗主演の金曜ドラマ『台風の目』に、鳴海唯、でんでん、猪狩蒼弥（KEY TO LIT）が出演することが決定した。 本作は、磯村演じる謎多き青年・小川力が、ある家族と出",
+   "image": "",
+   "pubDate": "2026-12-16T22:00:34.000Z",
+   "source": "Real Sound 映画部",
    "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "克鲁格曼荣获桑德斯早期现代奖",
-   "zhExcerpt": "马克·桑德斯基金会将早期现代哲学奖授予普林斯顿大学博士生丹尼尔·克鲁格曼。早期现代哲学 […] 克卢格曼赢得桑德斯早期现代奖后首先出现在 Daily Nous 上。"
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "成海结衣、电电、五十里宗也出演矶村隼人主演的《台风之眼》，饰演与哈罗家族有关的角色",
+   "zhExcerpt": "成海结衣、电电、碇宗也（KEY TO LIT）出演宣布，将出演矶村隼人主演的周五电视剧《台风眼》，该剧将于 2027 年 1 月起在 TBS 开播。这部作品讲述了矶村隼人饰演的神秘青年小川力与某家人交往的故事。"
   },
   {
-   "title": "瓦尔特·本雅明：论历史的概念（Claude翻译） (评论: Illuminations)",
-   "link": "https://book.douban.com/review/17949429/",
-   "excerpt": "Peregrinus评论: Illuminations (https://book.douban.com/subject/3880078/) 评价: {\"blocks\":[{\"key\":\"bj4n3\",\"text\":\"本译的原则。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offse...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s3898400.jpg",
-   "pubDate": "2026-12-11T14:17:28.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 61
+   "title": "与田祐希×吉川愛×菊地姫奈『ガチャ-廻世界-』本予告公開 主題歌は新しい学校のリーダーズ",
+   "link": "https://realsound.jp/movie/2026/12/post-2615564.html",
+   "excerpt": "2027年2月19日に公開される与田祐希、吉川愛、菊地姫奈のトリプル主演映画『ガチャ-廻世界-』の主題歌を新しい学校のリーダーズが担当することが決定し、あわせて本予告と場面写真が公開された。 本作は、廻すだけで生まれ",
+   "image": "",
+   "pubDate": "2026-12-16T22:00:25.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "与田由纪×吉川爱×菊地姬名“扭蛋-Mawarisekai-”预告片公开主题曲是New School Leaders",
+   "zhExcerpt": "由与田有希、吉川爱、菊地姬名主演的电影《扭蛋 -Mawari Sekai-》的主题曲决定由 New School Leaders 担任，该电影将于 2027 年 2 月 19 日上映，并公开了预告片和场景照片。这件作品就是通过转动它而诞生的。"
+  },
+  {
+   "title": "田辺桃子、超特急 小笠原海、加藤史帆ら、関水渚×川島海荷『60点の夫婦でいいのに』出演へ",
+   "link": "https://realsound.jp/movie/2026/12/post-2616170.html",
+   "excerpt": "2027年1月4日よりテレビ東京のドラマプレミア23枠で放送される関水渚と川島海荷のW主演ドラマ『60点の夫婦でいいのに』に、田辺桃子、小笠原海（超特急）、加藤史帆、財木琢磨、矢野ななか、絃瀬聡一、三原羽衣が出演するこ",
+   "image": "",
+   "pubDate": "2026-12-16T22:00:14.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "田边桃子、超级特快小笠原海美、加藤志帆等人出演积水渚×川岛海美香的《60分情侣也可以》",
+   "zhExcerpt": "田边桃子、小笠原海美（特急超）、加藤志穗、宰木琢磨、矢野七中、武濑宗一、三原羽衣将出演由积水渚和川岛海美香主演的双主演电视剧《60分情侣》，该剧将于2027年1月4日起在东京电视台电视剧首映23时段播出。"
+  },
+  {
+   "title": "Shield Hero Creator Yusagi Aneko Launches New Manga",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+   "excerpt": "Artists Ena Shirakaba, Butakara work on <cite>Gacha kara Hajimeru Gendai Dungeon</cite> manga",
+   "image": "",
+   "pubDate": "2026-12-16T22:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "盾牌英雄创作者 Yusagi Aneko 推出新漫画",
+   "zhExcerpt": "艺术家 Ena Shirakaba 和 Butakara 创作<cite>Gacha kara Hajimeru Gendai Dungeon</cite>漫画"
+  },
+  {
+   "title": "蒔田彩珠、川栄李奈主演『騒がしい楽園』で初の先生役に 「楽しみにしていてください」",
+   "link": "https://realsound.jp/movie/2026/12/post-2616384.html",
+   "excerpt": "2027年1月16日からテレビ朝日系で放送がスタートする川栄李奈主演のサタデードラマ10『騒がしい楽園』に、蒔田彩珠が出演することが決定した。 本作は、中山七里の小説『騒がしい楽園』（朝日文庫／朝日新聞出版刊）を実写",
+   "image": "",
+   "pubDate": "2026-12-16T21:00:49.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "牧田西树在河荣里奈主演的《喧闹的天堂》中首次饰演老师角色“敬请期待”",
+   "zhExcerpt": "目前，牧田彩山将出演由川荣莉奈主演的周六剧 10 《喧闹的天堂》，该剧将于 2027 年 1 月 16 日起在朝日电视台播出。该作品是中山七里的小说《喧闹的天堂》（朝日文库/朝日新闻出版社）的真人改编作品。"
+  },
+  {
+   "title": "桜田ひより主演ドラマ『この世は戦う価値がある』ポスター公開 原作書影再現ビジュアルも",
+   "link": "https://realsound.jp/movie/2026/12/post-2616184.html",
+   "excerpt": "1月7日からフジテレビ系にて放送される、桜田ひより主演ドラマ『この世は戦う価値がある』のポスタービジュアルと、原作コミックス全5巻の表紙を実写で再現した特別ビジュアルが公開された。",
+   "image": "",
+   "pubDate": "2026-12-16T21:00:43.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "樱田日和主演的电视剧《这个值得为之奋斗的世界》海报公开，包括原作的视觉再现",
+   "zhExcerpt": "樱田日和主演的电视剧《这个世界值得战斗》将于 1 月 7 日起在富士电视台播出，公开了海报视觉图以及以真人形式再现原作漫画全五卷封面的特别视觉图。"
+  },
+  {
+   "title": "山下智久ら『俺たちの箱根駅伝』クランクアップ 「“信じる”というのはすごく尊いこと」",
+   "link": "https://realsound.jp/movie/2026/12/post-2615817.html",
+   "excerpt": "12月19日に最終回を迎える日本テレビ系土曜ドラマ『俺たちの箱根駅伝』で学生連合や各大学の陸上競技部監督を演じた山下智久、寺尾聰、山本耕史、駿河太郎、金田明夫がクランクアップを迎えた。 本作は、池井戸潤が十余年の歳月",
+   "image": "",
+   "pubDate": "2026-12-16T21:00:31.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "山下智久等人发起了“我们的箱根驿传”“相信”是一件非常珍贵的事情。",
+   "zhExcerpt": "在即将于 12 月 19 日完结的日本电视台周六连续剧《我们的箱根驿传》中，扮演各大学学生会和田径队主任的山下智久、寺尾智、山本浩二、骏河太郎、金田昭夫已经开始出演。这部作品是池井户淳十多年前创作的。"
+  },
+  {
+   "title": "Chama Launches New Manga Based on Shinkoshoto's Light Novels",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
+   "excerpt": "Manga adaptation of <cite>Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai</cite> launched on Tuesday",
+   "image": "",
+   "pubDate": "2026-12-16T21:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "Chama 推出根据 Shinkoshoto 轻小说改编的新漫画",
+   "zhExcerpt": "《Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai》的漫画改编于周二推出"
+  },
+  {
+   "title": "Koei Tecmo Announces Romance of the Three Kingdoms 15 Game",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852",
+   "excerpt": "Game announced to commemorate franchise's 40th anniversary",
+   "image": "",
+   "pubDate": "2026-12-16T20:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "光荣特库摩公布《三国奇缘15》游戏",
+   "zhExcerpt": "宣布推出游戏以纪念系列诞生 40 周年"
+  },
+  {
+   "title": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
+   "excerpt": "Reach Asō's series debuted on April 3",
+   "image": "",
+   "pubDate": "2026-12-16T19:30:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "K漫画增加了年迈的恶棍寻求珍贵的孙子漫画",
+   "zhExcerpt": "Reach Asō 系列于 4 月 3 日首播"
+  },
+  {
+   "title": "Author Haruka Kaburagi Dies",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-16/author-haruka-kaburagi-dies/.244868",
+   "excerpt": "Kaburagi's <cite>Majingoroshi no Kikan Yūsha, Gendai Dungeon demo Musō-suru</cite> novel series will end",
+   "image": "",
+   "pubDate": "2026-12-16T18:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "作者镝木遥去世",
+   "zhExcerpt": "镣木的<cite>Majingoroshi no Kikan Yūsha，Gendai Dungeon demo Musō-suru</cite>小说系列将结束"
   },
   {
    "title": "危機四伏無處得安！雙人合作恐怖遊戲 《生靈重塑》釋出追加故事第 2 章「紅旗」",
@@ -155,19 +300,6 @@
    "taste": 40
   },
   {
-   "title": "藤本洸大×簡秀吉『修学旅行で仲良くないグループに入りました』映画化決定 特報映像も",
-   "link": "https://realsound.jp/movie/2026/12/post-2615450.html",
-   "excerpt": "ドラマ『修学旅行で仲良くないグループに入りました』（ABCテレビ）が映画化され、『修学旅行で仲良くないグループに入りましたTHE MOVIE-卒業-』のタイトルで2027年3月26日に公開されることが決定した。 本作",
-   "image": "",
-   "pubDate": "2026-12-16T12:00:03.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "療癒模擬遊戲《餅乾與緞帶》試玩版推出 親手設計一盒餅乾禮盒",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=316960",
    "excerpt": "由獨立遊戲開發團隊 Petite Fleur Studio 製作的休閒模擬遊戲《餅乾與緞帶（暫譯，原名：Crumb & Ribbon）》釋出體驗版，遊戲預計 2027 年 1 月 13 日上市。 《餅乾與緞帶》是一款擺餅乾禮盒的療癒遊戲，玩家在窗邊經營一間小小的甜點工作室，訂單會變....",
@@ -177,97 +309,6 @@
    "cat": "news",
    "lang": "zh",
    "taste": 40
-  },
-  {
-   "title": "『ナルニア：魔術師のおい』新予告＆ポスター公開 メリル・ストリープ演じるアスランの姿も",
-   "link": "https://realsound.jp/movie/2026/12/post-2615683.html",
-   "excerpt": "2027年2月11日に公開されるグレタ・ガーウィグ監督の新作映画『ナルニア：魔術師のおい』の新予告とポスタービジュアルが公開された。 本作は、C・S・ルイスによる『ナルニア国物語』シリーズの第6巻『魔術師のおい』を実",
-   "image": "",
-   "pubDate": "2026-12-16T09:00:53.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『コードギアス 星追いのアスパル』2027年3月より4カ月連続イベント上映 特報PVも公開",
-   "link": "https://realsound.jp/movie/2026/12/post-2615394.html",
-   "excerpt": "『コードギアス』シリーズ新作アニメーション『コードギアス 星追いのアスパル』が、2027年3月より4カ月連続イベント上映されることが決定。あわせて追加キャラクターとキャストが発表され、新規カットを追加した特報PVが公開",
-   "image": "",
-   "pubDate": "2026-12-16T09:00:18.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『映画 ノーマン・ザ・スノーマン』監督が“手作り”へのこだわりを語る グッズ販売も決定",
-   "link": "https://realsound.jp/movie/2026/12/post-2615349.html",
-   "excerpt": "2027年1月1日に公開される『映画 ノーマン・ザ・スノーマン ～こどもたちのひとつ星～』より、八代健志監督と廣木綾子監督のオフィシャルインタビューが公開された。 本作は、全国120館以上のプラネタリウムで上映され、",
-   "image": "",
-   "pubDate": "2026-12-16T09:00:06.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
-   "excerpt": "Anime to screen in 4 parts in Japan on March 5, April 2, April 30, May 28",
-   "image": "",
-   "pubDate": "2026-12-16T09:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『劇場版 薬屋のひとりごと』なぜ成功？ オリジナルストーリーならではの魅力を解説",
-   "link": "https://realsound.jp/movie/2026/12/post-2614213.html",
-   "excerpt": "※本稿は『劇場版 薬屋のひとりごと 亡妃の秘宝』のネタバレを含みます。 『薬屋のひとりごと』シリーズ初の映画化作品となる『劇場版 薬屋のひとりごと 亡妃の秘宝』が、12月11日より上映開始。公開3日間で興行収入11億円",
-   "image": "",
-   "pubDate": "2026-12-16T08:30:16.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "一ノ瀬美空、待望のドラマ単独初ヒロインへ 乃木坂46 5期生の躍進と近作について解説",
-   "link": "https://realsound.jp/movie/2026/12/post-2615995.html",
-   "excerpt": "乃木坂46の一ノ瀬美空がHulu『水車館の殺人』で初の単独ヒロインに抜擢され、俳優業の躍進が目立つ5期生の一人としてさらなる活躍が期待されている。",
-   "image": "",
-   "pubDate": "2026-12-16T08:00:59.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Kenshi Yonezu Posts Music Video for Apothecary Diaries Film's Theme",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-15/kenshi-yonezu-posts-music-video-for-apothecary-diaries-film-theme/.244811",
-   "excerpt": "Video features clips from The Apothecary Diaries: The Late Lady's Treasure film",
-   "image": "",
-   "pubDate": "2026-12-16T04:59:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
   },
   {
    "title": "日本漫画家近藤和久离世，终年67岁",
@@ -281,56 +322,15 @@
    "taste": 40
   },
   {
-   "title": "Ado Reveals She's Married (Sorta)",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-15/ado-reveals-she-married/.244809",
-   "excerpt": "… On the Nintendo DSi program Flipnote Studio",
-   "image": "",
-   "pubDate": "2026-12-16T04:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Digimon Story Time Stranger Game Posts Story Trailer for 'A Hero's Eternal Legacy' DLC Expansion",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-15/digimon-story-time-stranger-game-posts-story-trailer-for-a-hero-eternal-legacy-dlc-expansion/.244826",
-   "excerpt": "Major DLC expansion launches in 2027 with 50+ additional Digimon, 3-year time-skip",
-   "image": "",
-   "pubDate": "2026-12-16T02:19:05.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "FUNA's I Shall Survive Using Potions! Light Novels to End in 14th Volume",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-15/funa-i-shall-survive-using-potions-light-novels-to-end-in-14th-volume/.244847",
-   "excerpt": "14th volume to ship on December 25",
-   "image": "",
-   "pubDate": "2026-12-16T02:10:48.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "New Release: Simone Farinella, “Hegel e la Qabbalah. Analisi e ricostruzione di una cornice storiografica” (ETS, 2026)",
-   "link": "https://www.hegelpd.it/new-release-simone-farinella-hegel-e-la-qabbalah-analisi-e-ricostruzione-di-una-cornice-storiografica-ets-2026/",
-   "excerpt": "We are glad to give notice of the release of the volume Hegel e la Qabbalah. Analisi e ricostruzione di …",
-   "image": "",
-   "pubDate": "2026-12-08T07:30:14.000Z",
-   "source": "HegelPd 黑格尔研究",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "新发布：Simone Farinella，“黑格尔和卡巴拉。史学框架的分析和重建”（ETS，2026）",
-   "zhExcerpt": "我们很高兴地通知《黑格尔与卡巴拉》一书的出版。分析和重构……"
+   "title": "分娩的过度医疗化：美国走过的弯路，值得中国女性警惕 (评论: Ina May's Guide to Childbirth)",
+   "link": "https://book.douban.com/review/17956866/",
+   "excerpt": "夏冰雹评论: Ina May's Guide to Childbirth (https://book.douban.com/subject/6762687/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s6853416.jpg",
+   "pubDate": "2026-12-16T11:37:08.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "保卫现实，就是保卫人性 (评论: 必须保卫现实)",
@@ -371,17 +371,6 @@
    "excerpt": "折耳刺猬评论: 包法利夫人 (https://book.douban.com/subject/25897678/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \" \", \"type\": \"unstyle...",
    "image": "https://img3.doubanio.com/view/subject/m/public/s34356439.jpg",
    "pubDate": "2026-12-14T09:14:12.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
-   "title": "纵横与妩媚 (评论: 妩媚的忠臣)",
-   "link": "https://book.douban.com/review/17952759/",
-   "excerpt": "薄脆金沙鸡翅评论: 妩媚的忠臣 (https://book.douban.com/subject/38495090/) 评价: {\"blocks\":[{\"key\":\"cab89\",\"text\":\"晚上散步回来，读了一遍此书，觉得确实是通俗与专业兼顾的人物传记，值得一读。不过，作者对宋人关于魏徵的评价落笔不多，似乎只关注了魏徵侍奉二君的问题。事实上，宋人对魏徵格外关心，种种评价收集起来，大概写篇论文也不成问题。这里只谈谈其中我比较关心的...",
-   "image": "https://img9.doubanio.com/view/subject/m/public/s35533375.jpg",
-   "pubDate": "2026-12-13T15:34:21.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
@@ -518,6 +507,28 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "纵横与妩媚 (评论: 妩媚的忠臣)",
+   "link": "https://book.douban.com/review/17952759/",
+   "excerpt": "薄脆金沙鸡翅评论: 妩媚的忠臣 (https://book.douban.com/subject/38495090/) 评价: {\"blocks\":[{\"key\":\"cab89\",\"text\":\"晚上散步回来，读了一遍此书，觉得确实是通俗与专业兼顾的人物传记，值得一读。不过，作者对宋人关于魏徵的评价落笔不多，似乎只关注了魏徵侍奉二君的问题。事实上，宋人对魏徵格外关心，种种评价收集起来，大概写篇论文也不成问题。这里只谈谈其中我比较关心的...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35533375.jpg",
+   "pubDate": "2026-12-13T15:34:21.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
+   "title": "《魔素英雄：勇者刀刀爆》公開代言人 洋蔥首度個人代言化身「勇者天命人」、花絮影片先行釋出",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=316963",
+   "excerpt": "即將上市的點陣風奇幻放置遊戲《魔素英雄：勇者刀刀爆》今日宣布邀請台灣本土天團玖壹壹成員「洋蔥」擔任本作代言人，並公開他在遊戲中飾演的角色形象 —— 手持天命大刀、肌肉猛男造型的「勇者天命人」。此次合作不僅是洋蔥首度以個人身分代言手機遊戲，更親自改編創作並演唱遊戲主題曲〈勇者刀刀爆〉，拍攝花....",
+   "image": "",
+   "pubDate": "2026-12-16T13:34:53.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "未来已来，玩家将迎来春天还是冬天？ | 中国单机游戏30年-免费回（下）",
    "link": "https://www.gcores.com/radios/221876",
    "excerpt": "本期时间轴制作：雏雏 十个问题进入下半场，狼叔想说的东西越发多了起来。中国单机游戏里的诸多故事，在发生的那一刻都显得重如千钧，但多年之后再回首，却发现它只是历史的一瞥。我们从中能够得到哪些值得留存的记忆和故事？有哪些人的名字，作为玩家的我们应当记得？有关中国游戏的问题，仅仅这十个是不够的。在正式节目之中，我们还会听到更多的问题。敬请期待《从神鹰到悟空》的正式版发布！",
@@ -551,17 +562,6 @@
    "taste": 0
   },
   {
-   "title": "《女神異聞錄 4 Revival》公開首部服裝展示影片 同步釋出中文版遊戲截圖",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=316958",
-   "excerpt": "SEGA 世雅今（16）日公開了 ATLUS 預定於 2027 年 2 月推出的角色扮演遊戲《女神異聞錄 4 Revival（Persona 4 Revival）》主角一行人換上各式各樣服裝投入戰鬥的「服裝展示影片 Vol.1」之外，也同步釋出一系列主角將在稻羽市邂逅的角色之中文截圖。 《....",
-   "image": "",
-   "pubDate": "2026-12-16T11:24:22.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "绚烂绘卷和风动作RPG《胧村正怪奇谭》公布“鬼助传”实机演示",
    "link": "https://www.gcores.com/articles/223606",
    "excerpt": "Marvelous Inc. 今日宣布，预计将于 2027 年 2 月 4 日（周四）在 Nintendo Switch 2 / Nintendo Switch / PlayStation 5 / Steam 平台正式发售的绚烂绘卷和风动作 RPG《胧村正怪奇谭》，于今日正式公开“鬼助传 实机演示”以及“鬼助传 经典模式实机演示” 。 两部影片皆以〈鬼助传〉的开头内容为主轴，通过对比不同版本的游玩画面，完整呈现本作相较原作的进化之处。 鬼助传 实机演示： 鬼助传 经典模式实机演示： 官方账号公开实机演示影片详细解说",
@@ -582,8 +582,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 0,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "柏拉图的国家之船",
+   "zhExcerpt": "对于柏拉图来说，国家是一艘由说服力而不是航海艺术统治的船——听起来很熟悉吗？ - by Aeon 视频 在 Aeon 上观看"
   },
   {
    "title": "TGA最佳配乐与音乐，为什么它能拿下？| 玩的核WonderCores",
@@ -771,8 +771,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 0,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "结构限制",
+   "zhExcerpt": "AlphaFold 是人工智能给科学的最伟大礼物。但预测蛋白质的形状并不等同于理解它折叠的原因 - 作者：Gregor Greslehner 在 Aeon 上阅读"
   },
   {
    "title": "“狂热信奉宗教的暴民”vs “离经叛道之人的阴谋” (评论: 峡湾)",
