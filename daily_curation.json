@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 20 期",
+      "date": "2026-12-18",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "密涅瓦的猫头鹰要等黄昏到来，才会起飞。",
+        "by": "黑格尔 · 《法哲学原理》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "New Release: Giorgio Erle, “Natura e libertà. Alla ricerca di una relazione etica nella “Naturphilosophie” di Hegel” (Bibliopolis 2026)",
+          "origTitle": "New Release: Giorgio Erle, “Natura e libertà. Alla ricerca di una relazione etica nella “Naturphilosophie” di Hegel” (Bibliopolis 2026)",
+          "summary": "We are glad to give notice of the release of the volume Natura e libertà. Alla ricerca di una relazione …",
+          "url": "https://www.hegelpd.it/new-release-giorgio-erle-natura-e-liberta-alla-ricerca-di-una-relazione-etica-nella-naturphilosophie-di-hegel-bibliopolis-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "New: Leibniz Online",
+          "origTitle": "New: Leibniz Online",
+          "summary": "An open-access, searchable collection of the philosophical writings and correspondence of Gottfried Wilhelm Leibniz is now online. Leibniz Online: Philosophical Texts and Tools includes all […] The post New: Leibniz Online appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/17/new-leibniz-online/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "John Wallace (1938-2026)",
+          "origTitle": "John Wallace (1938-2026)",
+          "summary": "John Wallace, professor emeritus in the Department of Philosophy at the University of Minnesota, has died. Professor Wallace worked in philosophy of language and philosophy of […] The post John Wallace (1938-2026) appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/16/john-wallace-1938-2026/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "游研社",
+          "lang": "zh",
+          "zhTitle": "因为“太空狼人杀”，少年和他的母亲，救出了被绑架2年的少女",
+          "origTitle": "因为“太空狼人杀”，少年和他的母亲，救出了被绑架2年的少女",
+          "summary": "尔虞我诈的游戏里，你仍然可以保有真心 你或许已经在上个月听过这个新闻：美国一名15岁少女在遭囚禁超过500天之后，通过游玩《AMONG US》，也就是我们熟悉的“太空狼人杀”，来向外求助，最终获救。 当时女孩家属对外发布的寻人启示，而女孩获救时，已经17岁了 这起骇人的案件是上月美国最受关注的社会新闻之一，唯一值得庆幸的就是女孩最终抓住了自救的机会。 近日，BCC则报道了这起事件的另一个侧面，即游戏另一端的那名玩家少年与他的母亲，是如何意识到这名女孩身处险境，并成功伸出援手的。 兰登（Landon Tresp）今年十六岁。一天，在做完日常家务后，他打开电脑，玩起了《Among Us》，。 游戏涉及到讨论、投票等环节，需要玩家之间通过",
+          "url": "https://www.yystv.cn/p/14770"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "游研社",
+          "lang": "zh",
+          "zhTitle": "900万销量的反战游戏开发者，现场教我「怎么拷打玩家良心」",
+          "origTitle": "900万销量的反战游戏开发者，现场教我「怎么拷打玩家良心」",
+          "summary": "这一切真的值得吗？ “电车难题”，或许是中文互联网上流传最广的道德困境。 一辆失控的电车即将驶入一条绑有5个人的轨道，而你站在拉杆的一旁，只要你拉动拉杆，电车将会改道，这五个人就会得救，但是代价是另一条轨道上绑的那个人的生命。 相信很多人也看过它的一系列变体memes，比如「电车消失了，现在你的人生只剩下难题。」，又比如现代人处境.zip版。 作为伦理学中关注功利主义和义务论的经典思想实验，电车难题塑造了一种两难情景，无论你行动与否，都会有人因此死去。不过在这道题里，你只是一个良心受到拷打的旁观者，选哪边都不会影响你自己的处境。 在更具体的情景中，人会遭遇的道德困境可能比这还要复杂得多。 在游戏《这是我的战争》中，玩家需要在被围困的",
+          "url": "https://www.yystv.cn/p/14766"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "14,000 Frames, Zero Cuts: Watch Liron Topaz’s Full Oscar-Shortlisted Short ‘Saba’ (EXCLUSIVE)",
+          "origTitle": "14,000 Frames, Zero Cuts: Watch Liron Topaz’s Full Oscar-Shortlisted Short ‘Saba’ (EXCLUSIVE)",
+          "summary": "Liron Topaz’s Oscar-shortlisted animated short ‘Saba’ makes its exclusive online debut on Cartoon Brew, available to watch free through January 10.",
+          "url": "https://www.cartoonbrew.com/shorts/liron-topaz-oscar-shortlisted-saba-now-online-270775.html"
+        }
+      ]
+    },
+    {
       "issue": "第 19 期",
       "date": "2026-12-17",
       "editorNote": "本期聚焦概念的开显与景观的崩解：从黑格尔辩证法对相关主义的跨越，到影像工业末期超英神话的自我吞噬。在虚拟性泛滥与实在界退潮的夹缝中，重新锚定视听与哲思的真理形式。",
