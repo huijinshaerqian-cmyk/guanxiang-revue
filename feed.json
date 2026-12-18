@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T14:59:03.757Z",
+ "generatedAt": "2026-12-18T20:30:25.077Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": 10,
-  "豆瓣影评": 6,
+  "豆瓣书评": "fail: This operation was aborted",
+  "豆瓣影评": "fail: This operation was aborted",
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
@@ -66,6 +66,19 @@
    "taste": 105,
    "zhTitle": "讲座：Stefania Achella（卢布尔雅那，2026 年 12 月 15-16-17 日）",
    "zhExcerpt": "我们很高兴地宣布 Stefania Achella（基耶蒂-佩斯卡拉大学）将举办三场题为“霸权概念”的讲座……"
+  },
+  {
+   "title": "Mini-Heap",
+   "link": "https://dailynous.com/2026/12/18/mini-heap-743/",
+   "excerpt": "Links you might like… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from around the web […] The post Mini-Heap appeared first on Daily Nous .",
+   "image": "https://dailynous.com/wp-content/uploads/2022/01/miniheap-7-darkmode-compatible-1024x622.png",
+   "pubDate": "2026-12-18T19:24:20.000Z",
+   "source": "Daily Nous 哲学界",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 65,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
@@ -133,17 +146,28 @@
    "zhExcerpt": "根据国家教育统计中心的数据，美国学院和大学教师总数，包括全职和兼职教师，[...]人工智能后和对大学教授的需求首先出现在 Daily Nous 上。"
   },
   {
-   "title": "Hilde Lindemann (1947-2026)",
-   "link": "https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/",
-   "excerpt": "Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy […] The post Hilde Lindemann (1947-2026) appeared first on Daily Nous .",
-   "image": "https://dailynous.com/wp-content/uploads/2026/12/img_2364.jpg",
-   "pubDate": "2026-12-14T19:08:08.000Z",
-   "source": "Daily Nous 哲学界",
+   "title": "『ラスト・サイレン』主題歌は優里の書き下ろし新曲に 趣里「とても感動しました」",
+   "link": "https://realsound.jp/movie/2026/12/post-2620666.html",
+   "excerpt": "2027年1月11日にフジテレビ系にて放送が始まる、趣里×杉野遥亮W主演の月9ドラマ『ラスト・サイレン―命をつなぐものたち―』の主題歌が、優里の書き下ろし新曲「一秒一生」に決まった。",
+   "image": "",
+   "pubDate": "2026-12-18T20:30:08.000Z",
+   "source": "Real Sound 映画部",
    "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "希尔德·林德曼 (1947-2026)",
-   "zhExcerpt": "密歇根州立大学哲学名誉教授希尔德·林德曼去世。林德曼教授因其在生物伦理学、女权主义伦理学、哲学方面的工作而闻名[…]希尔德·林德曼（Hilde Lindemann，1947-2026）的帖子首先出现在 Daily Nous 上。"
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "傳奇情報員歸來！ 暢銷諜報電影改編遊戲《007 初露鋒芒》確定製作續篇作品",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317135",
+   "excerpt": "IO Interactive 宣布，將攜手亞馬遜米高梅工作室（Amazon MGM Studios），投入累計銷售超過 500 萬套之經典諜報電影改編動作冒險遊戲《007 初露鋒芒（007 First Light）》的續作製作。 這款續作將以《007 初露鋒芒》....",
+   "image": "",
+   "pubDate": "2026-12-18T15:14:09.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 40
   },
   {
    "title": "『LOST10』結末の鍵は“登里”松下洸平の正体 “単純な悪”を設定しない重厚なドラマに",
@@ -156,7 +180,7 @@
    "lang": "ja",
    "taste": 40,
    "zhTitle": "",
-   "zhExcerpt": "在《LOST 10》的最后一集中，主谋“津轻”的真实身份被揭露为诺里。讨论了接受牺牲以保护环境的动机，影片描绘了一场深刻的戏剧，不能将其视为简单的邪恶。"
+   "zhExcerpt": ""
   },
   {
    "title": "『人生を変えたコント』せいや＝“イシカワ”大橋和也の健気さは必見 カーストの暴力と離脱",
@@ -214,19 +238,6 @@
    "excerpt": "俳優の原菜乃華が12月17日にInstagramを更新し、自身が出演したドラマのクランクアップを振り返るオフショットを公開した。 原は、同日放送されたテレビ朝日系連続ドラマ『アナログナース～デジタルってなんなんだよ!",
    "image": "",
    "pubDate": "2026-12-18T10:10:36.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『VIVANT ―THE ORIGIN STORY―』チンギス編、12月20日地上波初放送 謎の過去が明らかに",
-   "link": "https://realsound.jp/movie/2026/12/post-2620316.html",
-   "excerpt": "12月20日21時よりTBSで地上波初放送される、TBS日曜劇場『VIVANT』のサイドストーリー『VIVANT ―THE ORIGIN STORY―』チンギス編。放送に向けて、制作陣よりコメントが到着した。 本作は",
-   "image": "",
-   "pubDate": "2026-12-18T10:00:17.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -485,6 +496,61 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "十年里最成功的“非对称对抗游戏”，制作人却说“这玩法永远不可能真平衡”",
+   "link": "https://www.yystv.cn/p/14782",
+   "excerpt": "学我者生，似我者死。 今年是《黎明杀机》上线的第十年。在年中6月时，这款游戏的Steam同时在线人数创下了历史新高——达到了17万人，比此前2025年的纪录一口气多出了5万人。 在此前的上海WePlay文化展现场，伴随着《黎明杀机》官方出展，我们也见证了这款游戏当下在国内的人气——诸多观众盛装出席，COS成游戏中的角色，把展位围了个严严实实。 《黎明杀机》项目的产品副总裁兼执行制作人 José Ramos与合作伙伴关系负责人 Mathieu Côté，也来到现场与玩家们见面。 在后来的采访中，他们反复用“不可思议”",
+   "image": "https://alioss.yystv.cn/doc/14782/0977f6bd1d015327b2e11d73a2b40af0.jpg_mw680water",
+   "pubDate": "2026-12-18T16:00:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "AI彻底征服《杀戮尖塔》后，只留给人类参悟不透的天书",
+   "link": "https://www.yystv.cn/p/14783",
+   "excerpt": "“小卡组是典型的下修思维。” 我有预期《杀戮尖塔》被AI攻克只是时间问题，但没想到，时间其实也算不上什么问题。 两个月前，我们曾报道 主流大模型挑战最高难度《杀戮尖塔》结果全部折戟 的故事，当时的结论是“《杀戮尖塔》在未来很长一段时间内或许还将继续成为AI测试的标杆”。 如今才过了两个月，反倒是AI成了人类玩家的标杆。 从上个月底开始，一批专门针对《杀戮尖塔2》训练的强化学习AI接连放出，最高难度A10的胜率纪录几乎一周一换。 11月24日，AlphaDefect团队发布论文，AI操纵的鸡煲（故障机器人）在1500",
+   "image": "https://alioss.yystv.cn/doc/14783/73e2dd7b2ca5cfc7e02429f320b6f3e4.png_mw680water",
+   "pubDate": "2026-12-18T16:00:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "大众不喜欢，反而自己很喜欢的作品是？核市奇谭Vol.132",
+   "link": "https://www.gcores.com/radios/223430",
+   "excerpt": "本期时间轴制作：佟和 看的作品多了，经常会有“逆风而行”的时候。大家喜欢的作品自己不喜欢，或者自己喜欢的作品评分并不高的，今天我们就想聊聊这个。同时也推荐了最近看的一些书影音作品，包括《名画无感太正常：艺术另一面》《流人》《青春共体》和《黑牢城》等。",
+   "image": "https://image.gcores.com/bcd465e77486210c09da03df844d6fc2-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-18T15:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "回到千禧年！星图游戏嘉年华怀旧展区等你来玩",
+   "link": "https://www.yystv.cn/p/14781",
+   "excerpt": "12月18日-20日，2026星图游戏嘉年华「可以玩的游戏史：回到千禧年」展区，等你亲手玩一台二十年前的老电脑。 中国音数协游戏博物馆位于上海徐汇，是国内规模最大的专业电子游戏博物馆，藏品逾 18000 件。12月18日至20日，我们把「回到千禧年」主题展区带到嘉年华现场——想找一台能坐下来亲手玩的“老电脑”，这个展区值得留出一个下午。 一、千禧年的电脑房 展区用实物还原了九十年代末到本世纪初的电脑房：Windows 98、Windows XP 的开机画面，笨重的立式机箱，还有需要拨号音才能联网的年代。很多观众站在",
+   "image": "https://alioss.yystv.cn/doc/14781/3510b9116f8a2c4505c240ee5531b015.jpg_mw680water",
+   "pubDate": "2026-12-18T15:00:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《007》新作正式公开，继续由IOI开发并发行",
+   "link": "https://www.gcores.com/articles/223737",
+   "excerpt": "《007》新作正式公开，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。",
+   "image": "https://image.gcores.com/10837145131f2e413f7355334e9fcf45-1052-592.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-18T14:59:38.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "《薩爾達傳說》真人電影 Direct 12/22 晚間播出 將帶來首次公開的影像",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=317134",
    "excerpt": "任天堂當家創作者宮本茂今日（12/18）在官方 X 宣布，將於台灣時間 2027 年 12 月 22 日（二）22:00 播出《薩爾達傳說》真人電影的 Nintendo Direct 線上節目「薩爾達傳說 Direct 2026.12.22」。 宮本茂表示，這場 Direct ....",
@@ -545,17 +611,6 @@
    "excerpt": "本週巴哈姆特電玩瘋將帶來 Nihon Falcom 宣布《空之軌跡 the 3rd》《零之軌跡》將推出完全重製版、以及確定 2027 年將推出《英雄傳說 界之軌跡 II -Welcome to NO WORLD-》消息；《仙劍奇俠傳四：重製版》 確定於 2027 年 5 月 28 日在 PS5 跟 PC 全球同步....",
    "image": "",
    "pubDate": "2026-12-18T13:00:01.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "Brook 推出「Ras1ution 3」賽車方向盤轉接器 相容市售熱門方向盤周邊",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317130",
-   "excerpt": "遊戲週邊品牌 Brook Gaming 蘊榮科技宣布，賽車方向盤轉接器系列最新產品「Ras1ution 3」現已推出。Ras1ution 3 在 PS5 上模擬 Thrustmaster T598 直驅方向盤、Logitech G29 方向盤，支援 PS5、PS4 以及Nintendo Switch 1|2&nb....",
-   "image": "",
-   "pubDate": "2026-12-18T12:49:03.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
    "lang": "zh",
@@ -630,34 +685,12 @@
    "taste": 0
   },
   {
-   "title": "Steam冬季特卖开启：《逃脱者2》《永恒空间》等游戏最高优惠90%",
-   "link": "https://www.gcores.com/articles/223724",
-   "excerpt": "Steam冬季特卖现已开启，活动将持续至 2027年1月4日 。Team17、Daedalic Entertainment、astragon Entertainment、Curveball Games、Rockfish 等多家发行商与开发团队携旗下作品参与促销，涵盖合作游戏、动作冒险、生存、策略及模拟经营等多种类型。 本次特卖中，《逃脱者2》《Police Simulator: Patrol Officers》《永恒空间》和《The Wanderer》均优惠90%；《一起开火车！》优惠85%，《永恒空间 2》优惠8",
-   "image": "https://image.gcores.com/1809eae21419266e968fa97e76be354a-630-184.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-18T10:16:26.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "今日开幕！2026星图游戏嘉年华现场人气爆棚",
    "link": "https://www.yystv.cn/p/14777",
    "excerpt": "今日（12月18日），备受瞩目的2026星图游戏嘉年华在上海西岸国际会展中心一层一号展厅正式开幕。300余款游戏、丰富的主舞台节目、有趣的Coser互动和限定周边福利同步和玩家见面，一场属于游戏爱好者的线下狂欢火热开启！ 主舞台：从开场秀到挑战赛，现场氛围拉满 今天中午12点，Opening Show准时开场，全场Coser与玩偶一同登台。其中就有《猛兽派对》的尼莫、瓦特、芭比三只人偶；《黑神话：悟空》的天命人、亢金龙Coser；《影之刃零》的沐小葵、魂Coser等。他们通过十分钟的开场秀和舞台互动迅速点燃现场氛围",
    "image": "https://alioss.yystv.cn/doc/14777/7cf44bdff85f14e6d0600daf2464f106.jpeg_mw680water",
    "pubDate": "2026-12-18T10:05:00.000Z",
    "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "模拟游戏发行商astragon旗下多款模拟游戏参与Steam冬季特卖",
-   "link": "https://www.gcores.com/articles/223722",
-   "excerpt": "Steam冬季特卖现已开启，并将持续至2027年1月4日。活动期间，玩家可优惠购买 astragon Entertainment 旗下多款模拟游戏。无论是想挑选一份游戏礼物，还是准备在新年开启一段新旅程，都可以趁此机会看看有没有心仪之作。祝大家节日愉快！ 本次参与特卖的游戏及折扣如下： 《巴士模拟器27》 游戏本体：5折 季票：9折 Year 1 Edition：7折 Deluxe Pack：8折 Mercedes-Benz Intouro：8折 《建筑模拟器》 游戏本体：3折 Gold Edition：3折 Ai",
-   "image": "https://image.gcores.com/cc3e11136a6c70dd32b1541b41ba46a8-630-355.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-18T10:02:17.000Z",
-   "source": "机核 GCORES",
    "cat": "criticism",
    "lang": "zh",
    "taste": 0
@@ -703,28 +736,6 @@
    "pubDate": "2026-12-18T05:49:36.000Z",
    "source": "豆瓣影评",
    "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《异于天堂》做出了最好玩的“左右脑互搏模拟器”",
-   "link": "https://www.yystv.cn/p/14779",
-   "excerpt": "说真的，能在游戏玩法趋于同质化的年代，看到世嘉旗下的RGG工作室端出像《STRANGER THAN HEAVEN》（以下简称《异于天堂》）这样特立独行的游戏，多少还是让人感到有些意外。 在信息高度流通的今天，已经很难出现“不亲自上手就体会不到其魅力”的新游戏了，但《异于天堂》确实担得起这份夸赞。 简单来说，《异于天堂》的卖点主要可以分为三部分。 其一，游戏的主线剧情，横跨5个不同时代的不同地区。玩家将跟随主角大东真，体验一段贯穿50年的人生旅程，感受国家在近现代化浪潮下的发展与变化。 熟悉RGG工作室的玩家这时候可",
-   "image": "https://alioss.yystv.cn/doc/14779/2c419526d1842d040547ce35d9d2e796.jpg_mw680water",
-   "pubDate": "2026-12-17T16:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "带着对《银翼杀手》最特别的致敬，Warframe又冲上了畅销榜一",
-   "link": "https://www.yystv.cn/p/14778",
-   "excerpt": "如果你喜欢《银翼杀手》或是《少数派报告》这类偏黑色风格的科幻侦探片，那么Warframe（《星际战甲》）最新推出的年度大版本“Tau星系”，应该很对你的胃口。 作为一款长线运营的免费射击刷宝网游，Warframe如今基本保持着每年年底推出一个大版本的节奏——通常会包含长达数小时的剧情章节，推动主线故事向前发展；带来全新的主城、地图和玩法。当然也少不了新战甲，通常会是这一年里风格最鲜明的一套。 这一次是头戴礼帽、使用拳套和手枪战斗、叼着雪茄的“硬汉侦探”战甲 今年这个版本对于Warframe的意义尤为重大。玩家们终于",
-   "image": "https://alioss.yystv.cn/doc/14778/c4d73bbe99cc1eb7cd97f8947284f862.jpg_mw680water",
-   "pubDate": "2026-12-17T16:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
    "lang": "zh",
    "taste": 0
   },
@@ -843,17 +854,6 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
-  },
-  {
-   "title": "一场中日韩游戏聚会，没给出“什么才是好手游”的标准答案",
-   "link": "https://www.yystv.cn/p/14780",
-   "excerpt": "上周，在东京举办的Apple Gaming Showcase现场，来自中日韩三国的开发者们，带着他们的游戏汇聚一堂。 国内团队带来了《粒粒的小人国》《绝区零》《明日方舟：终末地》《鸣潮》《伊莫》和《怪物猎人：旅人》；日本方面则是《PTCG Pocket》《Sanrio Kawaii Me Live!》和流媒体平台U-NEXT参展；韩国团队中，《奥丁Q》《inZOI》和《我独自升级：KARMA》三款游戏带来了现场演示。 在这个手游早已不再是“把游戏搬到手机上”的时代，几个国家的开发者都以自己的理解，展示着自己眼中一款",
-   "image": "https://alioss.yystv.cn/doc/14780/5c60d8e697565bd2430bc57702894ff3.jpg_mw680water",
-   "pubDate": "2026-12-17T16:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": -38
   }
  ]
 }
