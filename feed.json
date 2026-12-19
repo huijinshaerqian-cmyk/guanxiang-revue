@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:22:47.368Z",
+ "generatedAt": "2026-12-19T22:59:43.508Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
   {
@@ -94,6 +94,17 @@
    "zhExcerpt": "该期刊《哲学家印记》在其网站上公开了一套针对作者和审稿人的道德准则，其中包括规则 […] 发表在《哲学家印记》的文章采用了针对作者和审稿人的道德准则"
   },
   {
+   "title": "【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版） (评论: History of Political Philosophy)",
+   "link": "https://book.douban.com/review/17962522/",
+   "excerpt": "遽暗洲際评论: History of Political Philosophy (https://book.douban.com/subject/1419405/) 评价: 力荐 {\"blocks\":[{\"key\":\"903g3\",\"text\":\"速报：施特劳斯与克罗波西编著的《政治哲学史》（第三版）已经由Gemini Hydrogen翻译完成，封面制作利用Codex 6.3 Astra。做有一版正统封面，一版变体...",
+   "image": "https://img2.doubanio.com/view/subject/m/public/s1432251.jpg",
+   "pubDate": "2026-12-19T05:06:51.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 61
+  },
+  {
    "title": "New: Leibniz Online",
    "link": "https://dailynous.com/2026/12/17/new-leibniz-online/",
    "excerpt": "An open-access, searchable collection of the philosophical writings and correspondence of Gottfried Wilhelm Leibniz is now online. Leibniz Online: Philosophical Texts and Tools includes all […] The post New: Leibniz Online appeared first on Daily Nous .",
@@ -146,6 +157,45 @@
    "zhExcerpt": "根据国家教育统计中心的数据，美国学院和大学教师总数，包括全职和兼职教师，[...]人工智能后和对大学教授的需求首先出现在 Daily Nous 上。"
   },
   {
+   "title": "『VIVANT』チンギスはなぜ“救世主”なのか？ スピンオフで明かされる少年時代と“出会い”",
+   "link": "https://realsound.jp/movie/2026/12/post-2620230.html",
+   "excerpt": "公開からわずか10日で興行収入100億円を突破するなど、社会現象を巻き起こしている映画『VIVANT』。その大ヒットを記念し、12月20日の21時より、TBS系日曜劇場枠にてスピンオフドラマ『「VIVANT―THE ORIGIN STORY―」チンギス編―ベキとの出会い―』が地上波初放送される。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261220-vivantspinoff-01.jpg",
+   "pubDate": "2026-12-19T22:30:53.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "松坂桃李、30代最後に巡ってきた大河主演への覚悟 『逆賊の幕臣』で挑む新たな幕末像",
+   "link": "https://realsound.jp/movie/2026/12/post-2609459.html",
+   "excerpt": "2027年放送のNHK大河ドラマ『逆賊の幕臣』（NHK総合）。幕末の江戸幕府で財政や外交を担い、近代日本の礎を築きながらも“逆賊”として歴史の闇に葬られたエリート官僚・小栗忠順の生涯を描くポリティカルサスペンスだ。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-matsuzaka-01-702x468.jpeg",
+   "pubDate": "2026-12-19T20:30:42.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "江口洋介×松嶋菜々子から趣里×杉野遥亮に月9バトンタッチ 『救命』最終回にカメオ出演も",
+   "link": "https://realsound.jp/movie/2026/12/post-2620977.html",
+   "excerpt": "12月21日に放送される『救命病棟24時』（フジテレビ系）の最終回に、趣里と杉野遥亮が『ラスト・サイレン―命をつなぐものたち―』で演じる役柄でカメオ出演することが明らかになった。",
+   "image": "",
+   "pubDate": "2026-12-19T20:30:01.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
    "title": "《白箱 SHIROBAKO》真人版公開主要演員名單 乃木坂 46 成員參與演出 電影明年 4 月上映",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=317153",
    "excerpt": "由 P.A.WORKS 創作的原創動畫《白箱 SHIROBAKO》，繼日前宣布改編真人版電影的消息後，官方於今日進一步公開了主要演員名單。 由 P.A.WORKS 推出的原創電視動畫《白箱 SHIROBAKO》，故事描述著五個追逐動畫製作夢想的女生，在動畫業界....",
@@ -194,45 +244,6 @@
    "taste": 40,
    "zhTitle": "",
    "zhExcerpt": ""
-  },
-  {
-   "title": "『13 DAYS／脱出への最終便』日本版予告 極限状況下で行われた救出劇の様子が明らかに",
-   "link": "https://realsound.jp/movie/2026/12/post-2620912.html",
-   "excerpt": "2027年2月5日より新宿ピカデリーほかで公開されるフランス映画『13 DAYS／脱出への最終便』の日本版予告編が公開された。 本作は、2021年8月にアフガニスタンの首都カブールがタリバンによって制圧された際、10",
-   "image": "",
-   "pubDate": "2026-12-19T04:00:00.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "《13天/最后的逃亡》日版预告揭秘极端条件下发生的救援大戏",
-   "zhExcerpt": "将于2027年2月5日起在新宿皮卡迪利等影院上映的法国电影《13天》的日本预告片已公开。这部作品以2021年8月为背景，当时阿富汗首都喀布尔被塔利班占领。"
-  },
-  {
-   "title": "高橋文哉×田中泯『連続ドラマW 告解』メイキング＆SPインタビュー映像公開 新場面写真も",
-   "link": "https://realsound.jp/movie/2026/12/post-2620611.html",
-   "excerpt": "12月20日22時よりWOWOWプライムにて放送、WOWOWオンデマンドにて配信される『連続ドラマW 告解』のメイキング＆スペシャル映像と新場面写真が公開された。 本作は、ひき逃げ事件の加害者と、愛する妻を奪われた被",
-   "image": "",
-   "pubDate": "2026-12-19T03:00:56.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "高桥文也×田中敏“连续剧W告白”制作＆SP采访视频公开新场景照片",
-   "zhExcerpt": "将于12月20日晚上10点起在WOWOW Prime上播出并在WOWOW On Demand上发行的电视剧《W的告白》的制作和特别视频以及新场景照片已经公开。这部作品讲述了肇事逃逸事件的肇事者和心爱的妻子被带走的受害者的故事。"
-  },
-  {
-   "title": "『豊臣兄弟！』が映した“現代大河”の限界点 なぜ史実より“見たい物語”を優先したのか",
-   "link": "https://realsound.jp/movie/2026/12/post-2620035.html",
-   "excerpt": "大河ドラマ『豊臣兄弟！』（NHK総合）が終わった。当初の話題性に比して、終盤の展開は盛り上がりに欠け、華々しいものとはいえなかった。特に史実を改変し、脚色したエピソードや人物描写に対しては賛否が分かれた。「令和の太閤記",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-toyotomi-05.jpeg",
-   "pubDate": "2026-12-19T02:30:01.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "《丰臣兄弟！》反映了“现代针叶林”的局限性 为什么我们优先考虑“我们想看的故事”而不是历史事实？",
-   "zhExcerpt": "大河剧《丰臣兄弟！》（NHK综合）已经结束。与最初的热闹相比，最后的发展缺乏刺激，称不上壮观。特别是，对于改变或戏剧化历史事实的情节和人物描述存在意见分歧。 “令和太鼓”"
   },
   {
    "title": "Grand Blue Dreaming Season 3 Anime Series Review",
@@ -300,15 +311,26 @@
    "zhExcerpt": "立即发布莫洛托夫以法语、现场直播和 Gulli 重播方式宣布《龙珠大魔》20 集东映动画的首个法语配音..."
   },
   {
-   "title": "瓦尔特·本雅明：论历史的概念（Claude翻译） (评论: Illuminations)",
-   "link": "https://book.douban.com/review/17949429/",
-   "excerpt": "Peregrinus评论: Illuminations (https://book.douban.com/subject/3880078/) 评价: {\"blocks\":[{\"key\":\"bj4n3\",\"text\":\"本译的原则。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offse...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s3898400.jpg",
-   "pubDate": "2026-12-11T14:17:28.000Z",
+   "title": "《野棕榈》译后记 (评论: 野棕榈)",
+   "link": "https://book.douban.com/review/17962496/",
+   "excerpt": "郑轶伦评论: 野棕榈 (https://book.douban.com/subject/39049745/) 评价: 力荐 {\"blocks\":[{\"key\":\"a5mml\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{\"...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35714086.jpg",
+   "pubDate": "2026-12-19T04:45:04.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
-   "taste": 61
+   "taste": 16
+  },
+  {
+   "title": "提前一点的圣诞节祝福？(夏季赛全评 (评论: 四元馆夏季赛 vol.3)",
+   "link": "https://book.douban.com/review/17962128/",
+   "excerpt": "李子树上的瓜评论: 四元馆夏季赛 vol.3 (https://book.douban.com/subject/38924500/) 评价: {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\uff08\\u867d\\u7136\\u4f...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35656153.jpg",
+   "pubDate": "2026-12-18T17:14:47.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "一次证伪的叙事 (评论: 被噤声的音乐)",
@@ -707,17 +729,6 @@
    "taste": 16
   },
   {
-   "title": "浪漫主义的终结 (评论: 包法利夫人)",
-   "link": "https://book.douban.com/review/17953602/",
-   "excerpt": "折耳刺猬评论: 包法利夫人 (https://book.douban.com/subject/25897678/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \" \", \"type\": \"unstyle...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s34356439.jpg",
-   "pubDate": "2026-12-14T09:14:12.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
    "title": "青春是颗酸涩的糖果，含到最后才回甘 (评论: 偷偷藏不住)",
    "link": "https://movie.douban.com/review/17961175/",
    "excerpt": "废话队长评论: 偷偷藏不住 (https://movie.douban.com/subject/37452950/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
@@ -738,17 +749,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 0
-  },
-  {
-   "title": "纵横与妩媚 (评论: 妩媚的忠臣)",
-   "link": "https://book.douban.com/review/17952759/",
-   "excerpt": "薄脆金沙鸡翅评论: 妩媚的忠臣 (https://book.douban.com/subject/38495090/) 评价: {\"blocks\":[{\"key\":\"cab89\",\"text\":\"晚上散步回来，读了一遍此书，觉得确实是通俗与专业兼顾的人物传记，值得一读。不过，作者对宋人关于魏徵的评价落笔不多，似乎只关注了魏徵侍奉二君的问题。事实上，宋人对魏徵格外关心，种种评价收集起来，大概写篇论文也不成问题。这里只谈谈其中我比较关心的...",
-   "image": "https://img9.doubanio.com/view/subject/m/public/s35533375.jpg",
-   "pubDate": "2026-12-13T15:34:21.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
   },
   {
    "title": "The search for dark matter",
