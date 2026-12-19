@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:07:07.555Z",
+ "generatedAt": "2026-12-19T18:22:47.368Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -144,6 +144,17 @@
    "taste": 65,
    "zhTitle": "人工智能与大学教授的需求",
    "zhExcerpt": "根据国家教育统计中心的数据，美国学院和大学教师总数，包括全职和兼职教师，[...]人工智能后和对大学教授的需求首先出现在 Daily Nous 上。"
+  },
+  {
+   "title": "《白箱 SHIROBAKO》真人版公開主要演員名單 乃木坂 46 成員參與演出 電影明年 4 月上映",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317153",
+   "excerpt": "由 P.A.WORKS 創作的原創動畫《白箱 SHIROBAKO》，繼日前宣布改編真人版電影的消息後，官方於今日進一步公開了主要演員名單。 由 P.A.WORKS 推出的原創電視動畫《白箱 SHIROBAKO》，故事描述著五個追逐動畫製作夢想的女生，在動畫業界....",
+   "image": "",
+   "pubDate": "2026-12-19T14:50:14.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 40
   },
   {
    "title": "実写映画『SHIROBAKO』主演に賀喜遥香 共演に遠藤さくら×筒井あやめ×中西アルノ×井上和",
@@ -463,11 +474,55 @@
    "taste": 16
   },
   {
-   "title": "【電玩瘋】手機週報《白銀之城》、《Dispatch》與《SodiumGUI》等遊戲",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317150",
-   "excerpt": "巴哈姆特電玩瘋本週介紹共 10 款手機遊戲，包含大世界動作 RPG《白銀之城》、像素風 Roguelike 動作遊戲《Hunt the Dungeon》、即時策略遊戲《SodiumGUI》、塔防遊戲《Evercastle》、超級英雄題材職場喜劇遊戲《Dispatch》、像素風卡牌 Roguelike RPG《迷....",
+   "title": "《潛水員戴夫》合作 DLC《一番的休日》《哥吉拉》今年底下架、《深海迷航 2》成最終 DLC 新作《料理人班喬》揭露研發進度",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317156",
+   "excerpt": "遊戲團隊 MINTROCKET 公開 2026 年最後一集開發者日誌，說明《潛水員戴夫》相關計畫，其中《潛水員戴夫》兩款合作 DLC《一番的休日》與《哥吉拉》因授權因素確定將於今年底從所有平台下架，而正在開發中《深海迷航 2》合作內容將是本作最後一款 DLC 形式更新內容。 &nbsp....",
    "image": "",
-   "pubDate": "2026-12-19T12:00:01.000Z",
+   "pubDate": "2026-12-19T16:44:26.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《魔獸爭霸》確定將改編成電視影集！《最後一戰》首部電影同步開發中",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317155",
+   "excerpt": "XBOX XP 總裁凱琳·沃爾特斯（Kayleen Walters）今日宣布，將擴大與好萊塢製片公司 Skydance 的合作夥伴關係，計畫將旗下兩大經典遊戲 IP 搬上全新銀幕，分別將開發史上首部《最後一戰》電影長片，以及《魔獸爭霸》電視影集。 ....",
+   "image": "",
+   "pubDate": "2026-12-19T15:38:31.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "你敢應徵這夜班嗎？《日本事故物件監視協會》團隊新作《台灣事故物件監視協會》擬真官網公開",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317154",
+   "excerpt": "凶宅監視恐怖遊戲《日本事故物件監視協會》系列的獨立遊戲開發團隊 Loxarc，繼先前閃電公開最新作《台灣事故物件監視協會》（Taiwan Stigmatized Property）正在開發中後，近日正式公開本作的官方網站，並同步在網站中介紹極具系列世界觀特色的夜間監視員相關資訊。 ....",
+   "image": "",
+   "pubDate": "2026-12-19T15:07:20.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "黑不提白不提，核周报 12.19",
+   "link": "https://www.gcores.com/radios/223431",
+   "excerpt": "本期时间轴制作：西楼 本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》重制版等。",
+   "image": "https://image.gcores.com/257bf301734bd474601a619766eeb9dd-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-19T15:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "不義遊戲參戰！《吸血鬼倖存者》團隊新作《咒術迴戰 激鬥：倖存潮汐》「貓熊」與「東堂葵」加入可操作角色行列",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317152",
+   "excerpt": "由《吸血鬼倖存者》開發團隊 poncle 製作、集英社遊戲發行的《咒術迴戰 激鬥：倖存潮汐》今（19）日在「JUMP FESTA 2027」的「咒術迴戰 JUMP SUPER STAGE」上宣布，「貓熊」與「東堂葵」確定作為全新可操作角色，於本作發售時登場，同步公開兩名角色參戰的最新預告影片。 ....",
+   "image": "",
+   "pubDate": "2026-12-19T14:40:07.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
    "lang": "zh",
@@ -503,50 +558,6 @@
    "pubDate": "2026-12-19T09:10:00.000Z",
    "source": "游研社",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《火影忍者》新作漫畫宣布 2027 年展開短期連載 描述鳴人成為火影前的空白故事",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317149",
-   "excerpt": "由岸本斉史（岸本齊史）所著奇幻冒險漫畫《火影忍者》，官方於今日「Jump Festa 2027」活動舞台上，宣布新作漫畫《火影忍者 SHADOW RISING》將自 2027 年起短期連載的消息。 這次的《火影忍者 SHADOW RISING》，故事將會介於《火影....",
-   "image": "",
-   "pubDate": "2026-12-19T08:55:13.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "台灣 IP 鴨梨子快閃咖啡廳即日起台北登場 一窺可愛聯名餐點與全新商品樣貌",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317148",
-   "excerpt": "由台灣插畫家 C4 創作的 IP 鴨梨子，以悠閒療癒的故事治癒焦慮的內心。C4 筆下的「鴨梨子」與「小鴨鴨」以可愛的筆觸，持續在社群上累積人氣，包括 LINE 貼圖、聯名商品都見得到他們的身影，而其首次舉辦的快閃咖啡廳「鴨梨子的午茶派對」自即日（19 日）起至 12 月 27（日）期間，於台北 LEI....",
-   "image": "",
-   "pubDate": "2026-12-19T08:43:51.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《我的英雄學院》宣布推出新作劇場版 原作堀越耕平親自擔任製作總指揮",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317147",
-   "excerpt": "由堀越耕平所著漫畫作品改編，動畫《我的英雄學院》今日於「Jump Festa 2027」舞台活動上，公開了劇場版的製作消息。 來自原作者的賀圖 《我的英雄學院》描述，在英雄存在於現實世界的社會中。一名名位綠谷出久的少年夢想成為英雄，並決心進入眾多英雄輩出的雄英高....",
-   "image": "",
-   "pubDate": "2026-12-19T07:56:34.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《咒術迴戰 死滅迴游 後篇》宣布 2027 年 10 月開播 首波宣傳影片同步公開",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317146",
-   "excerpt": "由芥見下々所著漫畫改編，動畫作品《咒術迴戰 死滅迴游 後篇》今日於「Jump Festa 2027」舞台活動上，公開了首波動畫宣傳影片以及追加聲優資訊，同時宣布動畫將於 2027 年 10 月開播的消息。 由羂索布局，使咒術持有者互相廝殺的「死滅迴游」終於開始....",
-   "image": "",
-   "pubDate": "2026-12-19T06:57:52.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
    "lang": "zh",
    "taste": 0
   },
@@ -655,17 +666,6 @@
    "excerpt": "【机事本】是机核文章区的栏目，每周五更新。每周五下班之前，我们会收集几位编辑的“小作文”，题材随意，立意自选，栏目名取自Windows系统自带的最轻便的文本编辑器，代表“轻便与畅快”。 本周出场人物：Jerry，柏亚舟，搞搞 Jerry：墙上的画 我最近搬家了。 终于还是搬到了离公司近一点的地方。告别了每天两个半小时的通勤之后，我一度兴奋得每天走路上下班。直到充分感受到北京的寒风有多不解风情（明明是“寒风”怎么能不解“风”情呢...），这种“报复性通勤”才作罢。 我很久没有自己搬出来住了。大学的时候住的是宿舍，留学",
    "image": "https://image.gcores.com/fd51a2e84a59a2ca2f824be70605096f-1080-506.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
    "pubDate": "2026-12-18T11:16:53.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《2026年中国游戏产业报告》正式发布",
-   "link": "https://www.gcores.com/articles/223728",
-   "excerpt": "12月18日，由国家新闻出版署主管，上海市新闻出版局支持，中国音像与数字出版协会、上海市徐汇区人民政府主办，中国音像与数字出版协会游戏出版工作委员会、中国音像与数字出版协会游戏产业研究专家委员会、中共上海市徐汇区委宣传部、上海市徐汇区文化和旅游局、上海西岸开发（集团）有限公司承办的2026年度中国游戏产业年会大会在上海市徐汇区西岸国际会展中心举办。中国音像与数字出版协会游戏出版工作委员会主任委员敖然在大会上正式对外发布《2026年中国游戏产业报告》，并对报告进行详细解读。 中国音像与数字出版协会游戏出版工作委员会主",
-   "image": "https://image.gcores.com/f84469b846043389d47de1b57ae721c3-630-420.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-18T11:13:08.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
    "lang": "zh",
