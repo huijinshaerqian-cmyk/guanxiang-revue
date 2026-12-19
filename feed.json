@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:15:34.506Z",
+ "generatedAt": "2026-12-19T07:51:16.044Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -25,8 +25,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 105,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "研讨会：Federico Orsini、Roberto Morani（佛罗伦萨，2027 年 1 月 12 日）",
+   "zhExcerpt": "我们很高兴地宣布，Federico Orsini（拉夫拉斯联邦大学）和 Roberto Morani（佛罗伦萨大学）将给予……"
   },
   {
    "title": "APA Announces Fall 2026 Prize Winners",
@@ -77,8 +77,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "迷你堆",
+   "zhExcerpt": "您可能喜欢的链接...迷你堆帖子通常会在链接堆（来自网络的项目集合）中累积多个新项目时出现[...] 迷你堆帖子首先出现在 Daily Nous 上。"
   },
   {
    "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
@@ -90,8 +90,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "哲学家印记为作者和审稿人采用道德准则",
+   "zhExcerpt": "该期刊《哲学家印记》在其网站上公开了一套针对作者和审稿人的道德准则，其中包括规则 […] 发表在《哲学家印记》的文章采用了针对作者和审稿人的道德准则"
   },
   {
    "title": "New: Leibniz Online",
@@ -146,6 +146,69 @@
    "zhExcerpt": "根据国家教育统计中心的数据，美国学院和大学教师总数，包括全职和兼职教师，[...]人工智能后和对大学教授的需求首先出现在 Daily Nous 上。"
   },
   {
+   "title": "電視動畫《普通輕音社》公開前導宣傳影片與角色視覺圖 豐崎愛生將參與本作配音演出",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317142",
+   "excerpt": "由桑針擔任原作、出内鐵雄繪製的作品改編，日前宣布改編動畫的《普通輕音社》，官方於今日的「Jump Festa 2027」舞台活動上，公開了前導宣傳影片與角色視覺圖，並且宣布豐崎愛生將參與配音演出的消息。 《普通輕音社》故事描述，喜愛有點深沉韻味的日系搖滾的高....",
+   "image": "",
+   "pubDate": "2026-12-19T04:19:16.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 40
+  },
+  {
+   "title": "『13 DAYS／脱出への最終便』日本版予告 極限状況下で行われた救出劇の様子が明らかに",
+   "link": "https://realsound.jp/movie/2026/12/post-2620912.html",
+   "excerpt": "2027年2月5日より新宿ピカデリーほかで公開されるフランス映画『13 DAYS／脱出への最終便』の日本版予告編が公開された。 本作は、2021年8月にアフガニスタンの首都カブールがタリバンによって制圧された際、10",
+   "image": "",
+   "pubDate": "2026-12-19T04:00:00.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "《13天/最后的逃亡》日版预告揭秘极端条件下发生的救援大戏",
+   "zhExcerpt": "将于2027年2月5日起在新宿皮卡迪利等影院上映的法国电影《13天》的日本预告片已公开。这部作品以2021年8月为背景，当时阿富汗首都喀布尔被塔利班占领。"
+  },
+  {
+   "title": "高橋文哉×田中泯『連続ドラマW 告解』メイキング＆SPインタビュー映像公開 新場面写真も",
+   "link": "https://realsound.jp/movie/2026/12/post-2620611.html",
+   "excerpt": "12月20日22時よりWOWOWプライムにて放送、WOWOWオンデマンドにて配信される『連続ドラマW 告解』のメイキング＆スペシャル映像と新場面写真が公開された。 本作は、ひき逃げ事件の加害者と、愛する妻を奪われた被",
+   "image": "",
+   "pubDate": "2026-12-19T03:00:56.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "高桥文也×田中敏“连续剧W告白”制作＆SP采访视频公开新场景照片",
+   "zhExcerpt": "将于12月20日晚上10点起在WOWOW Prime上播出并在WOWOW On Demand上发行的电视剧《W的告白》的制作和特别视频以及新场景照片已经公开。这部作品讲述了肇事逃逸事件的肇事者和心爱的妻子被带走的受害者的故事。"
+  },
+  {
+   "title": "『豊臣兄弟！』が映した“現代大河”の限界点 なぜ史実より“見たい物語”を優先したのか",
+   "link": "https://realsound.jp/movie/2026/12/post-2620035.html",
+   "excerpt": "大河ドラマ『豊臣兄弟！』（NHK総合）が終わった。当初の話題性に比して、終盤の展開は盛り上がりに欠け、華々しいものとはいえなかった。特に史実を改変し、脚色したエピソードや人物描写に対しては賛否が分かれた。「令和の太閤記",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-toyotomi-05.jpeg",
+   "pubDate": "2026-12-19T02:30:01.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "《丰臣兄弟！》反映了“现代针叶林”的局限性 为什么我们优先考虑“我们想看的故事”而不是历史事实？",
+   "zhExcerpt": "大河剧《丰臣兄弟！》（NHK综合）已经结束。与最初的热闹相比，最后的发展缺乏刺激，称不上壮观。特别是，对于改变或戏剧化历史事实的情节和人物描述存在意见分歧。 “令和太鼓”"
+  },
+  {
+   "title": "『ラスボス少女アカリ』TVアニメ化決定 主演に青山吉能、特報PV＆ティザービジュアルも",
+   "link": "https://realsound.jp/movie/2026/12/post-2621202.html",
+   "excerpt": "「ジャンプTOON」累計PV数No.1の『ラスボス少女アカリ～ワタシより強いやつに会いに現代に行く～』のTVアニメ化が決定した。山本アカリ役は青山吉能が務める。特報PVとティザービジュアルが公開され、クランチロールでの配信も決まった。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261219-lastbossakari-02.jpg",
+   "pubDate": "2026-12-19T01:10:14.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "《Last Boss Girl Akari》将被改编成电视动画，由青山芳乃主演，特别PV和预告视觉",
+   "zhExcerpt": "《Jump TOON》累计PV数最高的《最后的Boss女孩明里～我要到今天去遇见比我更强的人》决定将其改编为TV动画。青山芳乃饰演山本明里。特别PV和预告视觉图已公开，并决定在Crunchyroll上发布。"
+  },
+  {
    "title": "『デューン 砂の惑星PART3』松下洸平のインタビュー映像公開 「想像の100倍すごかった」",
    "link": "https://realsound.jp/movie/2026/12/post-2620429.html",
    "excerpt": "松下洸平が映画『デューン 砂の惑星PART3』を語る特別インタビュー映像が公開された。 本作は、フランク・ハーバートによる同名小説を原作とする『デューン 砂の惑星』シリーズの完結作。『スター・ウォーズ』をはじめとする",
@@ -155,8 +218,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "《沙丘：沙之星球 第三部》松下航平采访视频公开“比我想象的神奇100倍”",
+   "zhExcerpt": "松下幸平谈论电影《沙丘：沙之星球 第三部》的特别采访视频已公开。本作是《沙丘》系列的最终作品，改编自弗兰克·赫伯特的同名小说。包括《星球大战》"
   },
   {
    "title": "朝ドラ『ブラッサム』第61話、洋画家・夏井銀児役で錦戸亮が初登場",
@@ -168,71 +231,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "小林虎之介が『俺たちの箱根駅伝』を締めくくる 大泉洋らベテランと作品の中心人物に",
-   "link": "https://realsound.jp/movie/2026/12/post-2620401.html",
-   "excerpt": "群像劇ドラマ『俺たちの箱根駅伝』でキャプテン役を熱演する小林虎之介は、フルマラソンでの好記録にも表れる真っ直ぐな情熱と努力で、役に確かな真実味を与えている。",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-orehako-03.jpeg",
-   "pubDate": "2026-12-18T22:30:03.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "菊池風磨主演ドラマ『うたおや』主題歌はtimelesz「ザユウノメイ」 楽曲入り予告も公開へ",
-   "link": "https://realsound.jp/movie/2026/12/post-2620796.html",
-   "excerpt": "2027年1月13日から日本テレビ系で放送がスタートするtimeleszの菊池風磨主演ドラマ『うたおや』の主題歌が、timeleszの「ザユウノメイ」に決定した。 本作は、横須賀を舞台にした人情ホームドラマ。地元でし",
-   "image": "",
-   "pubDate": "2026-12-18T21:00:43.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『俺たちの箱根駅伝』最終回で“徳重”大泉洋が中継途絶の危機 学生連合はクライマックスへ",
-   "link": "https://realsound.jp/movie/2026/12/post-2620707.html",
-   "excerpt": "大泉洋主演の日本テレビ系土曜ドラマ『俺たちの箱根駅伝』の最終回が、12月19日21時から15分拡大で放送される。 本作は、池井戸潤が十余年の歳月をかけて執筆した同名小説を原作とする青春群像劇。物語は、箱根駅伝の本選出",
-   "image": "",
-   "pubDate": "2026-12-18T21:00:08.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "朝ドラ『ブラッサム』断髪ブームに隠されたもう一つの物語 “妻”という役割からの解放",
-   "link": "https://realsound.jp/movie/2026/12/post-2620522.html",
-   "excerpt": "ふんだり蹴ったりで、どん底の珠（石橋静河）が断髪して新たな自由を取りに行く。NHK連続テレビ小説『ブラッサム』第12週「新世界と、自由」（演出：中泉慧）では、珠が西尾一路（染谷将太）と別れた。 珠のモデルである『生き",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-blussomkimata-02.jpeg",
-   "pubDate": "2026-12-18T20:30:48.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "傳奇情報員歸來！ 暢銷諜報電影改編遊戲《007 初露鋒芒》確定製作續篇作品",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317135",
-   "excerpt": "IO Interactive 宣布，將攜手亞馬遜米高梅工作室（Amazon MGM Studios），投入累計銷售超過 500 萬套之經典諜報電影改編動作冒險遊戲《007 初露鋒芒（007 First Light）》的續作製作。 這款續作將以《007 初露鋒芒》....",
-   "image": "",
-   "pubDate": "2026-12-18T15:14:09.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 40
+   "zhTitle": "锦户亮在早间剧《Blossom》第61集中首次饰演西洋画家夏井银次",
+   "zhExcerpt": "NHK电视剧《花开》。在12月21日播出的第61集中，锦户亮首次出演西洋画家夏井银次一角。该作品是NHK连续剧第115部电视小说，以明治、大正、昭和时代不断追求自由的作家宇野千代为背景。"
   },
   {
    "title": "【会员抽奖】手绘治愈平台解谜《公主猫物语》Steam冬促迎来史低",
@@ -496,6 +496,61 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "《咒術迴戰 死滅迴游 後篇》宣布 2027 年 10 月開播 首波宣傳影片同步公開",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317146",
+   "excerpt": "由芥見下々所著漫畫改編，動畫作品《咒術迴戰 死滅迴游 後篇》今日於「Jump Festa 2027」舞台活動上，公開了首波動畫宣傳影片以及追加聲優資訊，同時宣布動畫將於 2027 年 10 月開播的消息。 由羂索布局，使咒術持有者互相廝殺的「死滅迴游」終於開始....",
+   "image": "",
+   "pubDate": "2026-12-19T06:57:52.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《鵺之陰陽師》公開前導宣傳影片 追加聲優名單同步曝光",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317145",
+   "excerpt": "由川江康太所著作品改編，日前宣布改編動畫化的同名作品《鵺之陰陽師》，官方於今日舉行的「Jump Festa 2027」舞台活動上公開了前導宣傳影片與追加聲優名單。 《鵺之陰陽師》故事描述，主角夜島學郎從小就能看到名為「幻妖」的存在，他在高中開學當天偶然遇見喜歡次....",
+   "image": "",
+   "pubDate": "2026-12-19T06:33:50.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《SAKAMOTO DAYS 坂本日常 第二季》公開第二波宣傳影片與 JCC 三人組視覺圖",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317144",
+   "excerpt": "由鈴木祐斗所著作品改編，動畫影集《SAKAMOTO DAYS 坂本日常 第二季》今（19）日於「Jump Festa 2027」舞台活動上，公開了第二波宣傳影片與 JCC 三人組視覺圖。 本作故事描述，在悠閒小鎮開設商店的發福男子‧坂本太郎，真實身分竟是在遇見....",
+   "image": "",
+   "pubDate": "2026-12-19T06:20:16.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《境界觸發者 REBOOT》公開特報影片 第一季宣布 2027 年 10 月開播",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317143",
+   "excerpt": "由葦原大介所著作品改編，《境界觸發者》重啟動畫《境界觸發者 REBOOT》，官方於今（19）日的「Jump Festa 2027」舞台活動上，宣布動畫將於 2027 年 10 月開播的消息，並且同步公開了特報影片。 《境界觸發者》故事描述，有一天，三門市內出現....",
+   "image": "",
+   "pubDate": "2026-12-19T05:11:13.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "不做美少女改做历史名将？和制作组聊聊《卫青传》【视频播客音频版】",
+   "link": "https://www.gcores.com/radios/223703",
+   "excerpt": "欢迎回到“核电波”！今天我们邀请到了异美工作室的谣和昊宇，跟他们聊聊《海沙风云》、《梦灯花》以及他们的新游戏《卫青传》。 本期主播：Nadya / Ryoma 本期嘉宾：《卫青传》主策划 谣 《卫青传》执行制作人 昊宇",
+   "image": "https://image.gcores.com/123229edb222805f33d48c950a971953-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-19T04:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "十年里最成功的“非对称对抗游戏”，制作人却说“这玩法永远不可能真平衡”",
    "link": "https://www.yystv.cn/p/14782",
    "excerpt": "学我者生，似我者死。 今年是《黎明杀机》上线的第十年。在年中6月时，这款游戏的Steam同时在线人数创下了历史新高——达到了17万人，比此前2025年的纪录一口气多出了5万人。 在此前的上海WePlay文化展现场，伴随着《黎明杀机》官方出展，我们也见证了这款游戏当下在国内的人气——诸多观众盛装出席，COS成游戏中的角色，把展位围了个严严实实。 《黎明杀机》项目的产品副总裁兼执行制作人 José Ramos与合作伙伴关系负责人 Mathieu Côté，也来到现场与玩家们见面。 在后来的采访中，他们反复用“不可思议”",
@@ -542,22 +597,11 @@
   {
    "title": "《007》新作正式公开，继续由IOI开发并发行",
    "link": "https://www.gcores.com/articles/223737",
-   "excerpt": "《007》新作正式公开，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。",
+   "excerpt": "《007》游戏新作正式公开。据悉，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。",
    "image": "https://image.gcores.com/10837145131f2e413f7355334e9fcf45-1052-592.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
    "pubDate": "2026-12-18T14:59:38.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《薩爾達傳說》真人電影 Direct 12/22 晚間播出 將帶來首次公開的影像",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317134",
-   "excerpt": "任天堂當家創作者宮本茂今日（12/18）在官方 X 宣布，將於台灣時間 2027 年 12 月 22 日（二）22:00 播出《薩爾達傳說》真人電影的 Nintendo Direct 線上節目「薩爾達傳說 Direct 2026.12.22」。 宮本茂表示，這場 Direct ....",
-   "image": "",
-   "pubDate": "2026-12-18T14:24:32.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
    "lang": "zh",
    "taste": 0
   },
@@ -580,39 +624,6 @@
    "pubDate": "2026-12-18T14:17:42.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "進化的破壞美學！ 華麗槍戰動作遊戲《槍神 G.O.R.E. 血熱》確定 2027 年 3 月登場",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317133",
-   "excerpt": "SEGA 世雅宣布，由 IGGYMOB 開發的動作遊戲《槍神 G.O.R.E. 血熱（GUNGRAVE G.O.R.E: BLOOD HEAT）》將於 2027 年 3 月 25 日（四）在 PlayStation 5 與 PC（Steam）平台正式發售。 SEGA 與 IGGYMOB／Li....",
-   "image": "",
-   "pubDate": "2026-12-18T13:25:53.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "搶先一覽《死亡筆記本》沉浸式解謎展「正義的對決」12/19 台北華山開展",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317132",
-   "excerpt": "迎接《死亡筆記本》動畫 20 週，《死亡筆記本》動畫代理商回歸線娛樂與優視傳播將自明天（12 月 19 日）起至 2027 年 4 月 6 日，在華山 1914 文化創意產業園區西一館舉辦「死亡筆記本【正義的對決】沉浸體驗展」。這是《死亡筆記本》全台首次的沉浸式解謎體驗展，現場有動畫還原的經典空間、沉浸式劇情解....",
-   "image": "",
-   "pubDate": "2026-12-18T13:06:43.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "【電玩瘋】836 集 Nihon Falcom 宣布推出《界之軌跡 II》、《空之軌跡 the 3rd》完全重製等消息",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317131",
-   "excerpt": "本週巴哈姆特電玩瘋將帶來 Nihon Falcom 宣布《空之軌跡 the 3rd》《零之軌跡》將推出完全重製版、以及確定 2027 年將推出《英雄傳說 界之軌跡 II -Welcome to NO WORLD-》消息；《仙劍奇俠傳四：重製版》 確定於 2027 年 5 月 28 日在 PS5 跟 PC 全球同步....",
-   "image": "",
-   "pubDate": "2026-12-18T13:00:01.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
    "lang": "zh",
    "taste": 0
   },
@@ -659,17 +670,17 @@
    "cat": "intl",
    "lang": "en",
    "taste": 0,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "导乐师在门槛上",
+   "zhExcerpt": "围绕生育问题的战争将安全与主权对立起来。我是导乐，我了解到双方都只看到一半的风险 - 作者：Sunni Hart 在 Aeon 上阅读"
   },
   {
-   "title": "MINTROCKET公开“Dev Dive”年末视频，《潜水员戴夫》将推出官方模组支持",
-   "link": "https://www.gcores.com/articles/223725",
-   "excerpt": "韩国游戏公司MINTROCKET（CEO 黄载皓）通过官方YouTube频道公开“Dev Dive”年末视频，介绍了混合型海洋冒险游戏《潜水员戴夫》的官方模组支持计划，以及工作室新作的开发进展。 “Dev Dive”是由CEO黄载皓亲自主持的工作室近况视频。在本期年末视频中，他回顾了意义非凡的一年：今年8月，《潜水员戴夫》全球累计销量突破1000万份，成为首款达成这一里程碑的韩国单机游戏；6月推出的剧情扩展DLC《丛林》也广受好评。他也借此向玩家们表达了感谢。 与此同时，MINTROCKET公布了模组（Mod）支持",
-   "image": "https://image.gcores.com/f648f4e1bfcd6182eef693a3b870c86b-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-18T10:23:54.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
+   "title": "追完前四集了，感觉可以放心追 (评论: 雪中悍刀行)",
+   "link": "https://movie.douban.com/review/17961452/",
+   "excerpt": "ZOO评论: 雪中悍刀行 (https://movie.douban.com/subject/35170007/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938355163.jpg",
+   "pubDate": "2026-12-18T10:55:34.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -793,17 +804,6 @@
    "excerpt": "HOPER评论: 复仇者联盟5 (https://movie.douban.com/subject/36011202/) 评价: 很差 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
    "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936595686.jpg",
    "pubDate": "2026-12-16T04:10:53.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "不是影评，聊一聊我自己 (评论: 突如其来)",
-   "link": "https://movie.douban.com/review/17955567/",
-   "excerpt": "Young评论: 突如其来 (https://movie.douban.com/subject/37342630/) 评价: {\"blocks\":[{\"key\":\"8k6mh\",\"text\":\"我爸在广东务工，我妈白天上班，晚上去打牌。另外三位老人在我出生前都已去世，小学在湖南的日子，大部分时光是奶奶陪我度过的，看电视剧，打麻将，斗地主，出去跟团旅游，等等。\",\"type\":\"unstyled\"...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931445409.jpg",
-   "pubDate": "2026-12-15T16:35:06.000Z",
    "source": "豆瓣影评",
    "cat": "book",
    "lang": "zh",
