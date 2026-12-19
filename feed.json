@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T20:30:25.077Z",
+ "generatedAt": "2026-12-19T01:15:34.506Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": "fail: This operation was aborted",
-  "豆瓣影评": "fail: This operation was aborted",
+  "豆瓣书评": 10,
+  "豆瓣影评": 6,
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
@@ -146,11 +146,76 @@
    "zhExcerpt": "根据国家教育统计中心的数据，美国学院和大学教师总数，包括全职和兼职教师，[...]人工智能后和对大学教授的需求首先出现在 Daily Nous 上。"
   },
   {
-   "title": "『ラスト・サイレン』主題歌は優里の書き下ろし新曲に 趣里「とても感動しました」",
-   "link": "https://realsound.jp/movie/2026/12/post-2620666.html",
-   "excerpt": "2027年1月11日にフジテレビ系にて放送が始まる、趣里×杉野遥亮W主演の月9ドラマ『ラスト・サイレン―命をつなぐものたち―』の主題歌が、優里の書き下ろし新曲「一秒一生」に決まった。",
+   "title": "『デューン 砂の惑星PART3』松下洸平のインタビュー映像公開 「想像の100倍すごかった」",
+   "link": "https://realsound.jp/movie/2026/12/post-2620429.html",
+   "excerpt": "松下洸平が映画『デューン 砂の惑星PART3』を語る特別インタビュー映像が公開された。 本作は、フランク・ハーバートによる同名小説を原作とする『デューン 砂の惑星』シリーズの完結作。『スター・ウォーズ』をはじめとする",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-dune3-01-374x468.jpg",
+   "pubDate": "2026-12-19T00:00:21.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "朝ドラ『ブラッサム』第61話、洋画家・夏井銀児役で錦戸亮が初登場",
+   "link": "https://realsound.jp/movie/2026/12/post-2621256.html",
+   "excerpt": "NHK連続テレビ小説『ブラッサム』。12月21日放送の第61話では、洋画家・夏井銀児役で錦戸亮が初登場する。 NHK連続テレビ小説第115作目となる本作は、明治、大正、昭和を駆け抜け自由を求め続けた作家・宇野千代をモ",
    "image": "",
-   "pubDate": "2026-12-18T20:30:08.000Z",
+   "pubDate": "2026-12-18T23:15:36.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "小林虎之介が『俺たちの箱根駅伝』を締めくくる 大泉洋らベテランと作品の中心人物に",
+   "link": "https://realsound.jp/movie/2026/12/post-2620401.html",
+   "excerpt": "群像劇ドラマ『俺たちの箱根駅伝』でキャプテン役を熱演する小林虎之介は、フルマラソンでの好記録にも表れる真っ直ぐな情熱と努力で、役に確かな真実味を与えている。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-orehako-03.jpeg",
+   "pubDate": "2026-12-18T22:30:03.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "菊池風磨主演ドラマ『うたおや』主題歌はtimelesz「ザユウノメイ」 楽曲入り予告も公開へ",
+   "link": "https://realsound.jp/movie/2026/12/post-2620796.html",
+   "excerpt": "2027年1月13日から日本テレビ系で放送がスタートするtimeleszの菊池風磨主演ドラマ『うたおや』の主題歌が、timeleszの「ザユウノメイ」に決定した。 本作は、横須賀を舞台にした人情ホームドラマ。地元でし",
+   "image": "",
+   "pubDate": "2026-12-18T21:00:43.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『俺たちの箱根駅伝』最終回で“徳重”大泉洋が中継途絶の危機 学生連合はクライマックスへ",
+   "link": "https://realsound.jp/movie/2026/12/post-2620707.html",
+   "excerpt": "大泉洋主演の日本テレビ系土曜ドラマ『俺たちの箱根駅伝』の最終回が、12月19日21時から15分拡大で放送される。 本作は、池井戸潤が十余年の歳月をかけて執筆した同名小説を原作とする青春群像劇。物語は、箱根駅伝の本選出",
+   "image": "",
+   "pubDate": "2026-12-18T21:00:08.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "朝ドラ『ブラッサム』断髪ブームに隠されたもう一つの物語 “妻”という役割からの解放",
+   "link": "https://realsound.jp/movie/2026/12/post-2620522.html",
+   "excerpt": "ふんだり蹴ったりで、どん底の珠（石橋静河）が断髪して新たな自由を取りに行く。NHK連続テレビ小説『ブラッサム』第12週「新世界と、自由」（演出：中泉慧）では、珠が西尾一路（染谷将太）と別れた。 珠のモデルである『生き",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-blussomkimata-02.jpeg",
+   "pubDate": "2026-12-18T20:30:48.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -170,32 +235,6 @@
    "taste": 40
   },
   {
-   "title": "『LOST10』結末の鍵は“登里”松下洸平の正体 “単純な悪”を設定しない重厚なドラマに",
-   "link": "https://realsound.jp/movie/2026/12/post-2620303.html",
-   "excerpt": "『LOST10』最終回は黒幕“ツガル”の正体が登里と判明。環境保護のため犠牲を容認した動機が語られ、単純な悪と断罪できない重厚なドラマを描き切った。",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-lost10-08.jpeg",
-   "pubDate": "2026-12-18T14:10:42.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『人生を変えたコント』せいや＝“イシカワ”大橋和也の健気さは必見 カーストの暴力と離脱",
-   "link": "https://realsound.jp/movie/2026/12/post-2620453.html",
-   "excerpt": "せいやのいじめ体験を大橋和也主演で描く映画『人生を変えたコント』。過酷な状況をコントの笑いで乗り越え、悪意さえフリに変える姿が光る。",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261218-syumatu-99-331x468.jpeg",
-   "pubDate": "2026-12-18T14:00:03.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "【会员抽奖】手绘治愈平台解谜《公主猫物语》Steam冬促迎来史低",
    "link": "https://www.gcores.com/articles/223726",
    "excerpt": "由 Why Knot Studio 与 Red Dunes Games 联合开发、Red Dunes Games 发行的手绘独立游戏《公主猫物语》（Princess of the Water Lilies）现已参与 Steam 冬季大促，游戏迎来历史最低折扣，限时 30% 优惠，原价 58 元，折后售价 40.6 元，促销活动持续至 1 月 5 日，同时游戏免费 Demo 可供玩家下载试玩。 【Steam链接： https://store.steampowered.com/app/3102340 】 《公主猫物语》",
@@ -205,45 +244,6 @@
    "cat": "criticism",
    "lang": "zh",
    "taste": 40
-  },
-  {
-   "title": "森香澄、“そっくりでかわいい”妹とカフェ活へ グレーニットであざといピース",
-   "link": "https://realsound.jp/movie/2026/12/post-2620896.html",
-   "excerpt": "タレント・俳優の森香澄が12月17日にInstagramを更新し、オフショットを投稿した。 森は「カフェにとんでもなく詳しい妹と」と綴りながら、姉妹で訪れたカフェの様子を投稿。グレーのニットに身を包んだ森のピースポー",
-   "image": "",
-   "pubDate": "2026-12-18T10:40:50.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "YouTube連載「宇野維正のMOVIE DRIVER」 『デューン 砂の惑星PART3』配信",
-   "link": "https://realsound.jp/movie/2026/12/post-2620878.html",
-   "excerpt": "映画・音楽ジャーナリスト宇野維正によるYouTube連載「宇野維正のMOVIE DRIVER」の最新回『デューン 砂の惑星PART3』が、リアルサウンド映画部のYouTubeチャンネルにて配信された。 前2作と全く違う",
-   "image": "",
-   "pubDate": "2026-12-18T10:13:04.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "原菜乃華、ナース服で花束抱え松下奈緒と笑顔 『アナログナース』最終回オフショ",
-   "link": "https://realsound.jp/movie/2026/12/post-2620709.html",
-   "excerpt": "俳優の原菜乃華が12月17日にInstagramを更新し、自身が出演したドラマのクランクアップを振り返るオフショットを公開した。 原は、同日放送されたテレビ朝日系連続ドラマ『アナログナース～デジタルってなんなんだよ!",
-   "image": "",
-   "pubDate": "2026-12-18T10:10:36.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
   },
   {
    "title": "把自己变成游戏角色的那群人，要来上海过周末了",
@@ -628,17 +628,6 @@
    "taste": 0
   },
   {
-   "title": "千山暮雪随风去，龙沙片影可招魂 (评论: 龙沙)",
-   "link": "https://book.douban.com/review/17953751/",
-   "excerpt": "陶鹿家评论: 龙沙 (https://book.douban.com/subject/38556207/) 评价: 推荐 {\"blocks\":[{\"key\":\"3vkfh\",\"text\":\"山非山兮水非水，生非生兮死非死”——清初诗人吴伟业\",\"type\":\"blockquote\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{\"page\":...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35647057.jpg",
-   "pubDate": "2026-12-14T11:22:43.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
    "title": "墙上的画与脚下的路｜机事本12.12-12.18",
    "link": "https://www.gcores.com/articles/223727",
    "excerpt": "【机事本】是机核文章区的栏目，每周五更新。每周五下班之前，我们会收集几位编辑的“小作文”，题材随意，立意自选，栏目名取自Windows系统自带的最轻便的文本编辑器，代表“轻便与畅快”。 本周出场人物：Jerry，柏亚舟，搞搞 Jerry：墙上的画 我最近搬家了。 终于还是搬到了离公司近一点的地方。告别了每天两个半小时的通勤之后，我一度兴奋得每天走路上下班。直到充分感受到北京的寒风有多不解风情（明明是“寒风”怎么能不解“风”情呢...），这种“报复性通勤”才作罢。 我很久没有自己搬出来住了。大学的时候住的是宿舍，留学",
@@ -738,6 +727,17 @@
    "cat": "book",
    "lang": "zh",
    "taste": 0
+  },
+  {
+   "title": "纵横与妩媚 (评论: 妩媚的忠臣)",
+   "link": "https://book.douban.com/review/17952759/",
+   "excerpt": "薄脆金沙鸡翅评论: 妩媚的忠臣 (https://book.douban.com/subject/38495090/) 评价: {\"blocks\":[{\"key\":\"cab89\",\"text\":\"晚上散步回来，读了一遍此书，觉得确实是通俗与专业兼顾的人物传记，值得一读。不过，作者对宋人关于魏徵的评价落笔不多，似乎只关注了魏徵侍奉二君的问题。事实上，宋人对魏徵格外关心，种种评价收集起来，大概写篇论文也不成问题。这里只谈谈其中我比较关心的...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35533375.jpg",
+   "pubDate": "2026-12-13T15:34:21.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "The search for dark matter",
