@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 23 期",
+      "date": "2026-12-21",
+      "editorNote": "本期《观象》驻足于表象崩解与先验构筑的交界：从自由主义教条与共情危机的思辨审视，到原画肉身形变的动势爆发与银幕残影的幽灵追寻。在思辨与视像之间，重探主体性的确证与溃退。",
+      "quote": {
+        "text": "艺术对于哲学家而言是最高的造物，因为它向他洞开了唯有智性直观方能抵达的至圣所。",
+        "by": "谢林，《先验唯心论体系》（1800）"
+      },
+      "items": [
+        {
+          "tag": "政治哲学",
+          "source": "Aeon Philosophy",
+          "lang": "en",
+          "zhTitle": "自由主义的教条之围：哈茨的意识形态批判与异端之思",
+          "origTitle": "Liberal absolutism",
+          "summary": "路易斯·哈茨敏锐洞察到，当自由主义在美国被升华为一种不言自明的先验信仰时，它便蜕变为吞噬一切异质思想的绝对主义教条。本文通过重新勘定哈茨的政治思想遗产，揭示当代政治语境中‘共识’如何反向演化为对激进批判的系统性规训。在失去辩证对抗维度的社会结构中，重建真正的异质性批判乃是当务之急。",
+          "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"
+        },
+        {
+          "tag": "意识哲学",
+          "source": "Psyche · 哲学与心灵",
+          "lang": "en",
+          "zhTitle": "清醒梦的本体论陷阱：当反思性意识侵蚀现实边界",
+          "origTitle": "Notes on lucidity",
+          "summary": "清醒梦常被视为主体在睡梦中夺回控制权的精神胜利，然而过度膨胀的元认知反思却可能演化为对主体的反噬。作者从个人经验切入，深刻探讨了清醒梦如何从逃避现实的策略退化为吞噬日常实在感的形而上学牢笼。当梦境被绝对理智彻底解构与掌控，随之崩解的恰是主体在觉醒世界中栖居的本真能力与意义根基。",
+          "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap"
+        },
+        {
+          "tag": "伦理批判",
+          "source": "Noema Magazine",
+          "lang": "en",
+          "zhTitle": "共情的终结：情感资本主义下的伦理幻觉与主体溃败",
+          "origTitle": "The End Of Empathy",
+          "summary": "在数字媒介主导的晚期资本主义景观中，共情已沦为一种被高度商品化和仪式化的虚假连带感。本文剖析了‘共情机制’在当代公共生活中的衰退与破产：当单向度的情感投射取代了制度性反思与真实的政治行动，个体的伦理敏感度不仅未曾增进，反而退化为抵御深度创伤的自恋屏障。文章呼吁超越浅层共情，重构直面现实创痛的辩证理性。",
+          "url": "https://www.noemamag.com/the-end-of-empathy"
+        },
+        {
+          "tag": "作画批评",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "肉身先行：宫泽康纪的狂放变形术与动势具象化",
+          "origTitle": "Animation Study: Yasunori Miyazawa, When The Body Moves First",
+          "summary": "作画批评家深入解析了动画师宫泽康纪极具辨识度的运动美学：他的画面并不屈从于解剖学的学院规范，而是坚决服从于‘肉体先行’的本能动势。通过将角色肌体高度抽象化、橡胶化甚至近乎失控地撕裂，宫泽创造出极富爆发力的视觉顿挫感。这种看似杂乱无章的原画设计，在时间轴的流动中却精确啮合为纯粹且极具魅力的运动诗学。",
+          "url": "https://blog.sakugabooru.com/2026/12/20/animation-study-yasunori-miyazawa-when-the-body-moves-first/"
+        },
+        {
+          "tag": "影像谱系",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "霓虹阴影下的怀旧寓言：布拉德·伯德与《雷枪》的冷硬派复兴",
+          "origTitle": "ブラッド・バードが甦らせた“ハリウッドの夢” 『レイ・ガン』に込められたノワール愛",
+          "summary": "名匠布拉德·伯德历经三十载打磨的《雷枪》，不仅是一部融合复古未来主义的硬核动画，更是写给黄金时代好莱坞黑色电影的深情挽歌。影片将冷战阴云、侦探类型叙事与极具工业质感的视觉造型融为一体，打破了主流动画长期受制于儿童向窠臼的局限，在光影明暗的尖锐对立中，重新唤醒了动画作为成人复杂叙事媒介的全部潜能。",
+          "url": "https://realsound.jp/movie/2026/12/post-2621421.html"
+        },
+        {
+          "tag": "电影美学",
+          "source": "MUBI Notebook · 影像美学",
+          "lang": "en",
+          "zhTitle": "凝视火山灰下的幽灵：玛琳·阿特兰与《格拉迪瓦》的步态恋物",
+          "origTitle": "Under the Volcano: Marine Atlan on “La Gradiva”",
+          "summary": "导演玛琳·阿特兰借由《格拉迪瓦》回溯庞贝遗址所封存的潜意识幻觉，将弗洛伊德对延森小说的经典精神分析转化为当代视像实验。影片聚焦于那个著名的浮雕行走少女，步态的凝固与复苏在此不仅是关于欲望的考古学挖掘，更成为探讨影像本体中时间、死亡与幽灵显影的隐喻，在凝滞的火山灰与流动的胶片之间织就了一场现代恋物仪式。",
+          "url": "https://mubi.com/en/notebook/posts/under-the-volcano-marine-atlan-on-la-gradiva"
+        }
+      ]
+    },
+    {
       "issue": "第 22 期",
       "date": "2026-12-20",
       "editorNote": "本期回溯观念论与拟像谱系的重合地带：当生成式智能重塑认知基底，动画元叙事亦在偶像工业与真人视听的夹缝中具象化，唯有批判的凝视能穿透这层技术魅影。",
