@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T02:07:47.064Z",
+ "generatedAt": "2026-12-22T08:51:05.024Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": 10,
-  "豆瓣影评": 6,
+  "豆瓣书评": "fail: HTTP 403",
+  "豆瓣影评": "fail: HTTP 403",
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -170,30 +170,117 @@
    "zhExcerpt": "我们很高兴地通知您《自然与自由》一书的发行。寻找关系..."
   },
   {
-   "title": "杉野遥亮主演『永遠についての証明』NHK総合で放送へ 数学に懸けた若者たちの青春劇",
-   "link": "https://realsound.jp/movie/2026/12/post-2623460.html",
-   "excerpt": "杉野遥亮主演ドラマ『永遠についての証明』が、NHK総合にて2027年1月5日から放送されることが決定した。 本作は、数学者たちが人生を懸けて挑み続ける未解決問題「コラッツ予想」に魅せられた若者たちの情熱と葛藤を描く青",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261221-eien-01-311x468.jpeg",
-   "pubDate": "2026-12-22T01:00:12.000Z",
+   "title": "安達祐実、“再現度高すぎ”湯婆婆メイクに大反響 舞台『千と千尋の神隠し』出演を報告",
+   "link": "https://realsound.jp/movie/2026/12/post-2624491.html",
+   "excerpt": "俳優の安達祐実が12月21日にInstagramを更新。舞台『千と千尋の神隠し Spirited Away』ワールドツアー2026-2028の様子を投稿した。 投稿された写真では、安達は作中のキャラクター・湯婆婆に扮",
+   "image": "",
+   "pubDate": "2026-12-22T08:30:36.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "杉野春介主演的《永恒的证明》将在NHK综合青春剧中播出，讲述致力于数学的年轻人",
-   "zhExcerpt": "杉野晴介主演的电视剧《永恒的证明》已决定自2027年1月5日起在NHK综合电视台播出。这部作品描绘了数学家们毕生挑战的未解难题“科拉茨猜想”所着迷的年轻人的激情与冲突。"
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
-   "title": "遠藤雄弥主演『仏師-BUSSHI-』公開日が2027年4月16日に決定 ポスター＆特報映像も",
-   "link": "https://realsound.jp/movie/2026/12/post-2622935.html",
-   "excerpt": "遠藤雄弥主演映画『仏師-BUSSHI-』の公開日が2027年4月16日に決定し、あわせてポスタービジュアルと特報映像が公開された。 本作は、ある出来事をきっかけに仏を彫ることができなくなってしまった仏師を主人公に、再",
-   "image": "",
-   "pubDate": "2026-12-22T01:00:09.000Z",
+   "title": "アン・ハサウェイが歌い、狂気を魅せる 『マザー・メアリーは二度生まれる』予告編公開",
+   "link": "https://realsound.jp/movie/2026/12/post-2623341.html",
+   "excerpt": "2027年2月26日に公開されるアン・ハサウェイ主演映画『マザー・メアリーは二度生まれる』の予告編とポスタービジュアルが公開された。 本作は、表舞台から姿を消した歌姫“マザー・メアリー”の再起を懸けた運命の一夜を、鮮",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261221-mothermary-01-374x468.jpg",
+   "pubDate": "2026-12-22T08:00:36.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "远藤雄弥主演的《BUSSHI-》上映日期确定为2027年4月16日。还附有海报和特别视频",
-   "zhExcerpt": "远藤雄哉主演的电影《BUSSHI》上映日期确定为2027年4月16日，并公开了海报视觉和特别视频。本作的主人公是一位佛教雕刻家，由于某种事件而无法雕刻佛像，是一位雕刻艺术家。"
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "《星塔旅人》圣诞活动“雪夜对决·梦幻舞台的嫌疑人X”限时开启",
+   "link": "https://www.gcores.com/articles/223842",
+   "excerpt": "由悠星网络出品的俯视角轻·动作游戏《星塔旅人》于12月22日正式开启全新限时活动“雪夜对决·梦幻舞台的嫌疑人X”。当节日的灯火点亮长夜，来自神秘剧场的邀请也悄然送达，一场交织着星光与谜团的特别演出正式拉开帷幕。全新限定5星旅人【小禾（圣夜）】登场，「尖兵陷阵」迎来内容更新，多项体验优化与节日好礼同步上线，敬邀魔王大人与少女们共赴梦幻舞台，珍藏属于这个冬日的特别回忆！ 魔女们的邀请函悄然而至，魔王大人与身着节日盛装的少女们相聚于神秘的星塔剧场，却意外卷入一场发生在雪夜的“舞台凶杀案”。华丽的帷幕之下，错综复杂的线索接",
+   "image": "https://image.gcores.com/f852336b00b69619a710dda62dcb067d-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-22T08:00:17.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 40
+  },
+  {
+   "title": "上白石萌歌、高橋恭平主演《浪漫殺手》漫畫改編電影 1/15 在台上映",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317266",
+   "excerpt": "愛情喜劇《浪漫殺手》由《東京復仇者》、《女主角失格》名導英勉執導，集結上白石萌歌、「浪花男子」成員高橋恭平、「INI」成員木村柾哉、「FANTASTICS」成員中島颯太共演。作品改編自同名漫畫，由漫畫家百世渡創作的原作於 2018 年在「LINE MANGA Indies」公開，並在「第一屆 LINE 漫畫大獎....",
+   "image": "",
+   "pubDate": "2026-12-22T07:23:50.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 40
+  },
+  {
+   "title": "Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092",
+   "excerpt": "Akihiko Kondo donated 5,000,039 yen (about US$31,000) to Sapporo",
+   "image": "",
+   "pubDate": "2026-12-22T04:59:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "水谷豊と及川光博のスタイリッシュな姿 『相棒 season25』杉下右京×神戸尊の新ビジュアル",
+   "link": "https://realsound.jp/movie/2026/12/post-2623797.html",
+   "excerpt": "2027年1月1日21時よりテレビ朝日系で放送される『相棒 season25』元日スペシャル『終わりなき旅』の放送に先駆けて、新たなメインビジュアルが公開された。 『相棒』は、2000年に『土曜ワイド劇場』の1作とし",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-aibou-01.jpeg",
+   "pubDate": "2026-12-22T03:53:26.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『アンメット』続編、第1話の場面写真公開 “ミヤビ”杉咲花が脳外科医として現場復帰",
+   "link": "https://realsound.jp/movie/2026/12/post-2623636.html",
+   "excerpt": "2027年1月4日に放送がスタートする杉咲花主演のカンテレ・フジテレビ系月10ドラマ『アンメット ある脳外科医の日記』第1話の場面写真が公開された。 本作は、講談社『モーニング』で連載された同名漫画（原作：子鹿ゆずる",
+   "image": "",
+   "pubDate": "2026-12-22T03:30:32.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "朝ドラ『ブラッサム』石橋静河と錦戸亮に生まれた“特別な呼吸” 珠と銀児の関係の危うさ",
+   "link": "https://realsound.jp/movie/2026/12/post-2623714.html",
+   "excerpt": "12月22日に放送された連続テレビ小説『ブラッサム』（NHK総合）第62話では、夏井銀児（錦戸亮）が心中事件を回想した。 一度は断られたものの、夏井邸をふたたび訪れた珠（石橋静河）。用意した取材料に相当する「10円分",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-blussomricap-02.jpeg",
+   "pubDate": "2026-12-22T03:00:49.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "映画『ハッピーリスト』永瀬廉の姿を捉えた新場面写真公開 繊細な演技を阿部寛が絶賛",
+   "link": "https://realsound.jp/movie/2026/12/post-2623248.html",
+   "excerpt": "2027年2月5日に全国公開される阿部寛主演映画『ハッピーリスト』の新場面写真が公開された。 本作は、精神科病院での長い入院生活から40年ぶりに社会へ出た“人生の新人”・59歳の江川太郎（阿部寛）と、夢も目標も持てず",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261221-happylist-01.jpg",
+   "pubDate": "2026-12-22T03:00:44.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
@@ -222,58 +309,6 @@
    "zhExcerpt": "两部漫画都计划于二月恢复"
   },
   {
-   "title": "朝ドラ『ブラッサム』第63話、夏井（錦戸亮）が途方に暮れる",
-   "link": "https://realsound.jp/movie/2026/12/post-2623421.html",
-   "excerpt": "NHK連続テレビ小説『ブラッサム』。12月23日放送の第63話では、夏井（錦戸亮）が途方に暮れる。 NHK連続テレビ小説第115作目となる本作は、明治、大正、昭和を駆け抜け自由を求め続けた作家・宇野千代をモデルとした",
-   "image": "",
-   "pubDate": "2026-12-21T23:15:06.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "夏井（锦户亮饰）在早间剧《Blossom》第 63 集中感到茫然",
-   "zhExcerpt": "NHK电视剧《花开》。在12月23日播出的第63集中，夏井（锦户亮饰）陷入了茫然。该作品是 NHK 连续剧第 115 部电视小说，以作家宇野千代为主题，讲述了明治、大正、昭和时期不断追求自由的故事。"
-  },
-  {
-   "title": "伊藤英明と染谷将太が凸凹バディになって“カチコミ”へ 『国境』本予告＆本ポスター公開",
-   "link": "https://realsound.jp/movie/2026/12/post-2622817.html",
-   "excerpt": "2027年2月26日に公開される伊藤英明と染谷将太のW主演映画『国境』の本予告と本ポスターが公開された。 本作は、『後妻業』などで知られる黒川博行による“疫病神”シリーズの一編『国境』を実写映画化するアクションコメデ",
-   "image": "",
-   "pubDate": "2026-12-21T23:00:51.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "伊藤英明和染谷翔太成为不平衡的哥们，一起去“胜小美”《无主之地》预告片和海报发布",
-   "zhExcerpt": "伊藤英明、染谷翔太主演的电影《境界》公开了将于2027年2月26日上映的电影《境界》预告片和海报。本作品是根据以《哥妻行》等作品而闻名的黑川博之的《农药神》系列的《边境》真人电影改编的动作喜剧。"
-  },
-  {
-   "title": "葉山侑樹＆樋之津琳太郎、山本龍人×小方蒼介W主演ドラマ『ノイジールームメイト』に出演",
-   "link": "https://realsound.jp/movie/2026/12/post-2622884.html",
-   "excerpt": "2027年1月24日よりABCテレビ（関西ローカル）で放送されるICExの山本龍人と小方蒼介のW主演ドラマ『ノイジールームメイト』の追加キャストとして、葉山侑樹と樋之津琳太郎の出演が発表された。 本作は、発行部数30",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261221-noisyroommate-01.jpg",
-   "pubDate": "2026-12-21T23:00:34.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "叶山由纪和日野津伦太郎出演山本龙人、绪方宗介主演的电视剧《吵闹的室友》",
-   "zhExcerpt": "叶山由纪和日野津伦太郎将作为追加演员出演由山本龙人和绪方壮介主演的 ICEx 电视剧《吵闹的室友》，该剧将于 2027 年 1 月 24 日起在 ABC TV（关西当地）播出。该作品发行量为 30"
-  },
-  {
-   "title": "松田優作が演じた伝説の殺し屋の謎 柄本佑×宇崎竜童『LAST DANCE 最後の遊戯』本予告",
-   "link": "https://realsound.jp/movie/2026/12/post-2622519.html",
-   "excerpt": "2027年2月19日より山形県先行公開、2027年2月26日より全国公開される柄本佑と宇崎竜童のW主演映画『LAST DANCE 最後の遊戯』の本予告と本ビジュアルが公開された。 松田優作というスターを生み出し、日本",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261221-lastdance-01-624x468.jpg",
-   "pubDate": "2026-12-21T23:00:03.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "松田优作饰演的传奇刺客之谜江本优×宇崎龙道《LAST DANCE Last Game》预告片",
-   "zhExcerpt": "江本优、宇崎龙道主演的电影《LAST DANCE》的预告片和视觉图已公开，该电影将于2027年2月19日起在山形县先行上映，2027年2月26日起在全国上映。诞生了一位名叫松田优作的明星，日本"
-  },
-  {
    "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
    "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
    "excerpt": "Horror manga debuted in November 2025",
@@ -300,68 +335,11 @@
    "zhExcerpt": "添加了<cite>偶像自由</cite>、<cite>苦与甜</cite>、<cite>SWORDGAI</cite>、<cite>SOUL ReVIVER</cite>"
   },
   {
-   "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
-   "excerpt": "Beta version of service launched on December 9",
-   "image": "",
-   "pubDate": "2026-12-21T21:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "角川与 Mantra 合作开发漫画人工智能翻译工具",
-   "zhExcerpt": "Beta 版服务于 12 月 9 日推出"
-  },
-  {
-   "title": "AI 正在改变游戏，我们在清华和开发者们聊了聊",
-   "link": "https://www.gcores.com/radios/223723",
-   "excerpt": "进入2026年，AI已深度融入人们的工作与生活。对游戏从业者而言，AI既推动了产业层面的变革与技术升级，也在工作方法层面颠覆了许多既有认知。 11月24日至25日，腾讯互娱“游鹅选鹅校园行”走进清华大学。在游鹅选鹅“游戏AI开放麦”现场，我们和清华学子一起，听腾讯互娱的技术负责人介绍了 AI 在游戏资产制作、游戏引擎和智能 NPC 开发中的具体应用，以及相关岗位对人才能力的要求。 活动期间，我们还与三位来自腾讯互娱的技术负责人进行了深入交流，他们是： 曾子骄，腾讯互娱Motus AI动画大模型团队负责人、算法专家 ",
-   "image": "https://image.gcores.com/66c5d355709fd2c7050e171a0d949576-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-21T15:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 40
-  },
-  {
-   "title": "倪暄領軍演出真人戀愛遊戲《最後一次心動》展開募資 與七位女主角相遇",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317229",
-   "excerpt": "翔翼文創今（21）日宣布，台灣原創真人互動戀愛遊戲《最後一次心動（Last Heartbeat）》今日起展開募資，遊戲預計 2027 年 9 月登上 Steam 平台。 《最後一次心動》是一款台灣原創真人互動戀愛遊戲，結合 AI 陪伴體驗，由女星倪暄領軍，攜手夏蕾、衣宸、李婷婷、怡琪、潘姿....",
-   "image": "",
-   "pubDate": "2026-12-21T10:26:00.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 40
-  },
-  {
-   "title": "【TiCA27】《末世孤雄 通往樂園的道路》《水族館不會跳舞》參展第 15 屆台北國際動漫節",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317228",
-   "excerpt": "Frontier Works 宣布，確定參展 2027 年 1 月 28 日（四）至 2 月 1 日（一）於台北舉辦的「第 15 屆台北國際動漫節（Taipei International Comics & Animation Festival）」，並將展出《末世孤雄 通往樂園的道路》與《水族館不會跳舞....",
-   "image": "",
-   "pubDate": "2026-12-21T10:16:12.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 40
-  },
-  {
    "title": "为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异 (评论: 论无能)",
    "link": "https://book.douban.com/review/17964180/",
    "excerpt": "天然作用子结构评论: 论无能 (https://book.douban.com/subject/37511275/) 评价: 力荐 {\"blocks\":[{\"key\":\"fh3lv\",\"text\":\"意大利差异是一群在术语和基本模型上差异极小的思想家。它的最简状态如下：世界上的任何个体都具有潜能，但与亚里士多德的经典模式不同，这一潜能不会随着个体的实现而耗尽。相反，这一潜能永远是饱满的，与其实现相分离的。在这个意义上，不能说“个体无非是它...",
    "image": "https://img3.doubanio.com/view/subject/m/public/s35693463.jpg",
    "pubDate": "2026-12-20T04:31:41.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
-   "title": "《野棕榈》译后记 (评论: 野棕榈)",
-   "link": "https://book.douban.com/review/17962496/",
-   "excerpt": "郑轶伦评论: 野棕榈 (https://book.douban.com/subject/39049745/) 评价: 力荐 {\"blocks\":[{\"key\":\"a5mml\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{\"...",
-   "image": "https://img9.doubanio.com/view/subject/m/public/s35714086.jpg",
-   "pubDate": "2026-12-19T04:45:04.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
@@ -485,6 +463,17 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "《野棕榈》译后记 (评论: 野棕榈)",
+   "link": "https://book.douban.com/review/17962496/",
+   "excerpt": "郑轶伦评论: 野棕榈 (https://book.douban.com/subject/39049745/) 评价: 力荐 {\"blocks\":[{\"key\":\"a5mml\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{\"...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35714086.jpg",
+   "pubDate": "2026-12-19T04:45:04.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
    "title": "提前一点的圣诞节祝福？(夏季赛全评 (评论: 四元馆夏季赛 vol.3)",
    "link": "https://book.douban.com/review/17962128/",
    "excerpt": "李子树上的瓜评论: 四元馆夏季赛 vol.3 (https://book.douban.com/subject/38924500/) 评价: {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\uff08\\u867d\\u7136\\u4f...",
@@ -494,6 +483,83 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
+  },
+  {
+   "title": "《維修物語》登上 iOS / Android 裝置 回到 2000 年代中期經營電子產品維修店",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317270",
+   "excerpt": "獨立遊戲發行商 tinyBuild 與開發商 Mandragora 宣布，沈浸式電子產品維修店模擬遊戲《維修物語》（ReStory: Chill Electronics Repairs）現已登陸 iOS 與 Android 裝置，售價為台幣 149 元。 由《我是....",
+   "image": "",
+   "pubDate": "2026-12-22T08:36:28.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《乌龙派出所～阿两的商店街物语～》公布最新情报，原作者秋本治老师亲自设计的原创角色登场",
+   "link": "https://www.gcores.com/articles/223841",
+   "excerpt": "集英社游戏宣布，在“JUMP FESTA 2027”的“JUMP STATION ONLINE”上，公开了《乌龙派出所》50周年纪念游戏作品《乌龙派出所～阿两的商店街物语～》的最新情报，其中包括由原作者秋本治老师亲自设计的原创角色将在游戏中登场等内容。 ■秋本治老师设计的原创角色“爱” 秋本治老师设计的原创角色“爱”，是受中川委托担任测试员的AI终端虚拟形象。作为阿两的新搭档，协助商店街建设！ ■ 自由建造原作中的经典设施！ 在《乌龙派出所～阿两的商店街物语～》中，玩家可以自由建造原作中熟悉的“龟之汤”“两津大明神",
+   "image": "https://image.gcores.com/b78f06332334ace1fffc8c2ea468a15a-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-22T07:47:42.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《魔法氣泡 特趣思 俄羅斯方塊》系列全球累積銷量突破 400 萬套 舉辦最高 50% OFF 特賣",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317261",
+   "excerpt": "SEGA 世雅宣布，動作益智遊戲《魔法氣泡 特趣思 俄羅斯方塊》系列全球累積銷量突破 400 萬套（※）。 此外，為紀念《魔法氣泡》系列迎來 35 週年，目前在 PlayStation Store、Nintendo eShop、Steam 販售中的《魔法氣泡 特趣思 俄羅斯方塊 2》及《魔法....",
+   "image": "",
+   "pubDate": "2026-12-22T07:05:39.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "「曼迪動漫狂歡祭」12/25 高雄夢時代登場《KERORO》《夏娜》《守護甜心》等多款周邊集結",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317259",
+   "excerpt": "「曼迪動漫狂歡祭」將於 12/25 起進駐高雄夢時代 8F，本次活動以《KERORO 軍曹》作為主視覺，集結《家庭教師》《守護甜心》《時光代理人》《灼眼的夏娜》等多部人氣動漫，現場將帶來豐富多元的周邊商品，讓不同世代、不同喜好的粉絲都能找到心儀收藏。活動首周更推出限定滿額好禮，消費滿 500 元即可獲得 202....",
+   "image": "",
+   "pubDate": "2026-12-22T07:02:16.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《原神》公開新角色「萍末」資訊 自故事初期登場的「萍姥姥」將成為可遊玩角色",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317256",
+   "excerpt": "HoYoverse 於今日（2026 年 12 月 22 日）公開了開放世界 RPG《原神》（PC / PS5 / Xbox Series X|S / iOS / Android）的新角色「萍末」資訊。 萍末是受到塵之魔神「歸終」之死影響，選擇下山在凡間生活的仙人。神之眼為....",
+   "image": "",
+   "pubDate": "2026-12-22T06:49:36.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "2026TapTap聚光灯GameJam大奖名单公布",
+   "link": "https://www.gcores.com/articles/223835",
+   "excerpt": "2026年，独立游戏也许已应验了狄更斯笔下「这是最好的时代，也是最坏的时代」的箴言。 AI解放创造力的速度，比人们预想的还要快。过去一支配置齐全的团队，数月才能搭起来的骨架，现在可以由极小规模的创作者在短时间内完成。也让更多有梦想有才华，过去苦于现实阻碍的人，得以做出自己心目中的作品。 而与此同时，独立游戏面临的困难，在另一方面也愈发尖锐。前段时间，Valve宣布取消原定于2027年2月举办的Steam新品节，其中一部分原因便是游戏数量如今井喷式爆发，以至于曝光通道变得拥堵，让审核也变得愈发困难。 可以说，在「做游",
+   "image": "https://image.gcores.com/1874874fd3bf458cbf22110891f5e4a6-630-331.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-22T06:38:48.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《天使之恋 Online 国际版》半周年改版「时光梦境」登场",
+   "link": "https://www.gcores.com/articles/223828",
+   "excerpt": "宇峻奥汀旗下 MMORPG《天使之恋 Online 国际版》今（22）日迎来半周年，全新版本「时光梦境」火热登场，同时与台湾 IP《虎爷实习中》的联动合作也正式展开。守护神虎爷降临伊甸园大陆，邀请玩家协助完成「招财试炼」任务，兑换多款补给道具与联动表情符号。此外，随着全新版本开启，全新通行证与登入活动同步推出，圣诞系列活动也陆续登场，陪伴玩家欢度半周年与圣诞佳节。 时光梦境篇章正式登场 扑克城堡新副本同步开启 半周年改版「时光梦境」今日正式上线，玩家将穿梭在香甜的梦幻乐园，探索 8 张全新地图，为拯救被恶魔学园所控",
+   "image": "https://image.gcores.com/b7c07c5e0d8ca604de8655eb3a0d9dd8-1461-822.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-22T03:18:13.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
   },
   {
    "title": "双人联机卡牌游戏《友尽大冒险》免费更新「冬日闹翻天」即将上线",
@@ -573,17 +639,6 @@
    "taste": 0
   },
   {
-   "title": "地下城主的魔物书丨第四页：龙，可是帝王之征",
-   "link": "https://www.gcores.com/radios/221866",
-   "excerpt": "本期时间轴制作：Tcho_tcho 欢迎来到《地下城主的魔物书》！ 在这里我们将用最直白，不拐弯，不绕弯子的方法，介绍给你各种流行文化中的神奇怪物源起：他们的演变和趣事。 我们这些中华儿女，是什么时候自称为龙的传人的？在古代要说自己跟龙有关系，又要做好怎样的准备？本期节目，我们就来盘点人类对于魔物最古老也最神秘的幻想——龙。",
-   "image": "https://image.gcores.com/897abad1361056c9951dd6b2a477ea43-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-21T13:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "一次证伪的叙事 (评论: 被噤声的音乐)",
    "link": "https://book.douban.com/review/17959679/",
    "excerpt": "Charles Rosen评论: 被噤声的音乐 (https://book.douban.com/subject/37835737/) 评价: {\"blocks\":[{\"key\":\"1\",\"text\":\"在20世纪的苏联作曲家中，肖斯塔科维奇似乎是所有人知道最多的一位，我相信我好好翻找家里的书籍，还能找到最早读过的那本“肖斯塔科维奇回忆录”，那时的封面还没有印上“见证”这两个字。这本书历经数年不断传承下来的叙述是那样的精彩和迷人，以至于大家都曾一致普遍...",
@@ -593,28 +648,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "被嗆「遊戲是靠名氣才紅」？國外 YouTuber 匿名開發《Megabonk》狂賣 400 萬套打臉嗆聲者 預告未來加入多人模式",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317232",
-   "excerpt": "創下數百萬銷量的 3D Roguelike 動作生存遊戲《Megabonk》，開發者 Vedinad 透過影片揭曉自己的真實身份，原來是擁有約 379 萬訂閱者的知名遊戲開發 YouTuber「Dani」（DaniDev），他在個人 Youtube 頻道公開影片、證實自己正是《Megabonk》的創作者，並說明這....",
-   "image": "",
-   "pubDate": "2026-12-21T11:35:29.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "主机平台“世嘉冬季促销”现已隆重开幕",
-   "link": "https://www.gcores.com/articles/223813",
-   "excerpt": "世嘉现正于PlayStation Store及Nintendo eShop举办“SEGA 冬季促销”活动，部分PlayStation 5／PlayStation 4／Nintendo Switch 2／Nintendo Switch 游戏正以限时特惠价回馈玩家。促销将分别于2027年1月8日（PlayStation Store），及2027年1月5日（Nintendo eShop）结束。 部分游戏促销期间不同，详情请查看特设网站： 点我进入 世嘉作品中， 《索尼克赛车 交叉世界：赛季2 数字豪华版》及《索尼克赛车 ",
-   "image": "https://image.gcores.com/ff60c95d831c577afc8ee97fab01833a-630-354.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-21T11:16:29.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "Lost and found",
@@ -641,39 +674,6 @@
    "taste": 0,
    "zhTitle": "镜子里的人族",
    "zhExcerpt": "我们的小分身，自然与文化之间的界限人物，尼安德特人一直是“值得思考的人”——作者：Peter Sahlins 在 Aeon 上阅读"
-  },
-  {
-   "title": "調查報告指出《俠盜獵車手 6》發售不到一個月收入達 48.4 億美元 遊戲產業受 AI 影響今年各平台新作暴增",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317231",
-   "excerpt": "數據調查機構 Sensor Tower 公開 2026 年度遊戲產業回顧報告「Gaming Reloaded 2026」指出，《俠盜獵車手 6》自 11 月 19 日在 PS5 與 Xbox Series S|X 平台上市以來，截至 12 月初已經預估賺進 48.4 億美元的買斷制遊戲收入，是今年第二大首發遊戲....",
-   "image": "",
-   "pubDate": "2026-12-21T10:40:37.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "MediaCreate 12 月 7 日～12 月 13 日一週銷售排行榜 新作《雷頓教授與蒸氣新世界》奪日榜冠亞軍",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317230",
-   "excerpt": "巴哈姆特 GNN 與日本遊戲業界分析公司 MediaCreate 合作，每週定期刊載由 MediaCreate 調查與統計的日本、台灣與韓國地區家用遊樂器主機遊戲軟體的一週銷售排行榜，供玩家參考。 《雷頓教授與蒸氣新世界》 2026 年 12 月 7 日～12 月 ....",
-   "image": "",
-   "pubDate": "2026-12-21T10:29:53.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "通知：全员无薪加班21天！肉鸽卡组构建游戏《神力有限公司》完整流程测试限时开启",
-   "link": "https://www.gcores.com/articles/223804",
-   "excerpt": "2026 年 12 月 21 日至 2027 年 1 月 10 日，由一寺游戏开发、机核发行的神明职场肉鸽卡牌游戏《神力有限公司》在 Steam 开启限时公开测试（Playtest）。你将从神界基层做起，体验一个完整的工作周期。试用期约 2 小时，工作量管够！ 在凡间的棋盘打着牌就把班上了 入职《神力有限公司》后，你会分到一块【棋盘】。棋盘上投映着整个凡间。作为见习神明，你要打出手中的卡牌，向凡人降下神谕，收获他们的信仰。 每个凡人下方的数字代表他的【执念】，左上角则是他能贡献的【信仰】。将执念降至 0，就能收获信",
-   "image": "https://image.gcores.com/d356431b79d6ce7d47102514459b5d72-1600-750.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-21T10:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "平原之上，烟火如常——关于纪录片《鲁西北》想要说的话 (评论: 鲁西北)",
@@ -821,17 +821,6 @@
    "taste": 16
   },
   {
-   "title": "一定、一定要活下去 (评论: Femicide: The Politics of Woman Killing)",
-   "link": "https://book.douban.com/review/17945959/",
-   "excerpt": "Wenjing评论: Femicide: The Politics of Woman Killing (https://book.douban.com/subject/26312292/) 评价: 力荐 {\"blocks\":[{\"key\":\"1kv4n\",\"text\":\"读完快一周了，很想写个长书评又没有时间，一直拖到现在。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityR...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s28283549.jpg",
-   "pubDate": "2026-12-09T07:47:38.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
    "title": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
    "link": "https://fullfrontal.moe/oshi-no-ko/",
    "excerpt": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
@@ -843,6 +832,17 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+  },
+  {
+   "title": "一定、一定要活下去 (评论: Femicide: The Politics of Woman Killing)",
+   "link": "https://book.douban.com/review/17945959/",
+   "excerpt": "Wenjing评论: Femicide: The Politics of Woman Killing (https://book.douban.com/subject/26312292/) 评价: 力荐 {\"blocks\":[{\"key\":\"1kv4n\",\"text\":\"读完快一周了，很想写个长书评又没有时间，一直拖到现在。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityR...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s28283549.jpg",
+   "pubDate": "2026-12-09T07:47:38.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "徐霞客是如何在管理严苛的明代纵横万里如入无人之境的？ (评论: 徐霞客游记)",
