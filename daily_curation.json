@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 25 期",
+      "date": "2026-12-23",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "自然应当是可见的精神，精神应当是不可见的自然。",
+        "by": "谢林 · 《自然哲学理念》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "首届洪堡研究教授班中的两位哲学家",
+          "origTitle": "Two Philosophers In Inaugural Class of Humboldt Research Professors",
+          "summary": "亚历山大·冯·洪堡基金会设立了一个新的研究奖项——洪堡研究教授职位，并宣布了首届 24 名教授的名单。洪堡研究[…]首届洪堡研究教授班中的两位哲学家一文首先出现在《Daily Nous》上。",
+          "url": "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "哲学写作中的人工智能生成与人工智能检测：更新",
+          "origTitle": "AI Generation vs. AI Detection in Philosophical Writing: an Update",
+          "summary": "周末我收到了两封相关电子邮件，均来自哲学教授。其中一位分享了他建议大学采用的策略来打击学生作弊，[...]哲学写作中的人工智能生成与人工智能检测：更新首先出现在 Daily Nous 上。",
+          "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "当重新审视还不够时：艾丽丝·默多克和注意力伦理",
+          "origTitle": "When Looking Again Is Not Enough: Iris Murdoch and the Ethics of Attention",
+          "summary": "“她很难相处。”这是一种普通的判断，有时也是公平的判断。但同样的话可能会阻止我们注意到一些重要的事情。也许她正在反对不合理的要求或抵制我们期望她接受的角色。一旦我们认定某人很难相处，他们所做的几乎所有事情都会变得困难。",
+          "url": "https://blog.apaonline.org/2026/12/22/when-looking-again-is-not-enough-iris-murdoch-and-the-ethics-of-attention/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "真人电影《塞尔达传说》发布预告片和海报，山姆尼尔等新演员阵容公布",
+          "origTitle": "実写映画『ゼルダの伝説』予告編＆ポスター公開 サム・ニールら新キャストも発表",
+          "summary": "将于4月29日在日本上映的真人电影《塞尔达传说》官方预告片和海报视觉图已公开。此外，还宣布了四名新演员。本作改编自1986年开始的动作冒险游戏系列《塞尔达传说》。",
+          "url": "https://realsound.jp/movie/2026/12/post-2625021.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "《凶猛女士尼娅·利斯顿》第二季KV公开 泉风香“我是少女爱情的化身”",
+          "origTitle": "『凶乱令嬢ニア・リストン』第2クールKV公開 和泉風花「お嬢様への愛の権化です」",
+          "summary": "TV动画《猛烈少女妮娅·利斯顿 弑神武士的无双六转生为病弱少女》的第二弹炫酷主视觉图公开。这是根据南野海风（HJ文库/Hobby Japan）的同名小说改编的电视动画。 “小说家",
+          "url": "https://realsound.jp/movie/2026/12/post-2624674.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "MUBI Notebook · 影像美学",
+          "lang": "en",
+          "zhTitle": "无边地狱",
+          "origTitle": "Hell without Limits",
+          "summary": "乌尔里希·塞德尔 – 关于生命、爱和死亡，Eye Filmmuseum，2026 年。摄影：Studio Hans Wilschut。在这种情况下，眼电影博物馆即将离任的展览馆长 Jaap Guldemond 向他的第 41 场也是最后一场展览发出了挑战。选择“乌尔里希·塞德尔——论生命、爱与死亡”（“On Life, Love and Death”）",
+          "url": "https://mubi.com/en/notebook/posts/hell-without-limits"
+        }
+      ]
+    },
+    {
       "issue": "第 24 期",
       "date": "2026-12-22",
       "editorNote": "本期画报聚焦具身主体与影像重构的裂隙。从阿甘本式的潜能留白到算法生成的拟真镜像，当机器与胶片不断折射异化之眼，唯有凝视历史与存在深处的阴影，方能勘破晚期资本主义的技术神话。",
