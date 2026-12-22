@@ -1,20 +1,33 @@
 {
- "generatedAt": "2026-12-22T17:32:51.948Z",
+ "generatedAt": "2026-12-22T23:01:49.915Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": "fail: HTTP 403",
-  "豆瓣影评": "fail: HTTP 403",
+  "豆瓣书评": 10,
+  "豆瓣影评": 6,
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
-  "Full Frontal": 0,
+  "Full Frontal": 5,
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
+  {
+   "title": "New Release: «Verifiche»: Heidegger and/in/on Translation (LV.1-2/2026)",
+   "link": "https://www.hegelpd.it/new-release-verifiche-heidegger-and-in-on-translation-lv-1-2-2026/",
+   "excerpt": "We are glad to announce the release of a new issue of «Verifiche» (LV.1-2/2026) Heidegger and/in/on Translation, edited by Luca …",
+   "image": "",
+   "pubDate": "2026-12-22T15:03:49.000Z",
+   "source": "HegelPd 黑格尔研究",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 105,
+   "zhTitle": "",
+   "zhExcerpt": "我们很高兴地宣布推出新一期的《Verifiche》（LV.1-2/2026）Heidegger and/in/on Translation，由 Luca 编辑……"
+  },
   {
    "title": "Two Philosophers In Inaugural Class of Humboldt Research Professors",
    "link": "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/",
@@ -55,17 +68,17 @@
    "zhExcerpt": "我们很高兴地宣布 Gregory Moss（香港中文大学）将发表题为……的演讲"
   },
   {
-   "title": "Lectures: Stefania Achella (Ljubljana, 15-16-17 December, 2026)",
-   "link": "https://www.hegelpd.it/lectures-stefania-achella-ljubljana-15-16-17-december-2026/",
-   "excerpt": "We are pleased to announce that Stefania Achella (University of Chieti-Pescara) will give three lectures entitled The Concept of Hegemony …",
-   "image": "",
-   "pubDate": "2026-12-15T07:36:26.000Z",
-   "source": "HegelPd 黑格尔研究",
+   "title": "Alvin Plantinga (1932-2026)",
+   "link": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
+   "excerpt": "Alvin Carl Plantinga, professor emeritus of philosophy at the University of Notre Dame and one of the most influential philosophers of religion of his time, […] The post Alvin Plantinga (1932-2026) appeared first on Daily Nous .",
+   "image": "https://dailynous.com/wp-content/uploads/2026/12/plantinga-alvin.jpg",
+   "pubDate": "2026-12-22T17:36:29.000Z",
+   "source": "Daily Nous 哲学界",
    "cat": "intl",
    "lang": "en",
-   "taste": 105,
-   "zhTitle": "讲座：Stefania Achella（卢布尔雅那，2026 年 12 月 15-16-17 日）",
-   "zhExcerpt": "我们很高兴地宣布 Stefania Achella（基耶蒂-佩斯卡拉大学）将举办三场题为“霸权概念”的讲座……"
+   "taste": 65,
+   "zhTitle": "阿尔文·普兰丁格 (1932-2026)",
+   "zhExcerpt": "阿尔文·卡尔·普兰丁格 (Alvin Carl Plantinga) 是圣母大学哲学名誉教授，也是当时最有影响力的宗教哲学家之一，[…] 阿尔文·普兰丁格 (Alvin Carl Plantinga)（1932-2026）的帖子首先出现在 Daily Nous 上。"
   },
   {
    "title": "AI Generation vs. AI Detection in Philosophical Writing: an Update",
@@ -133,19 +146,6 @@
    "zhExcerpt": "您可能喜欢的链接...迷你堆帖子通常会在链接堆（来自网络的项目集合）中累积多个新项目时出现[...] 迷你堆帖子首先出现在 Daily Nous 上。"
   },
   {
-   "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
-   "link": "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
-   "excerpt": "The journal, Philosophers’ Imprint, has made public on its website a set of ethical guidelines for authors and reviewers that, among other things, includes rules […] The post Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers appeared fi",
-   "image": "https://dailynous.com/wp-content/uploads/2026/01/blueprint-keyboard.jpg",
-   "pubDate": "2026-12-18T14:36:16.000Z",
-   "source": "Daily Nous 哲学界",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "哲学家印记为作者和审稿人采用道德准则",
-   "zhExcerpt": "该期刊《哲学家印记》在其网站上公开了一套针对作者和审稿人的道德准则，其中包括规则 […] 发表在《哲学家印记》的文章采用了针对作者和审稿人的道德准则"
-  },
-  {
    "title": "【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版） (评论: History of Political Philosophy)",
    "link": "https://book.douban.com/review/17962522/",
    "excerpt": "遽暗洲際评论: History of Political Philosophy (https://book.douban.com/subject/1419405/) 评价: 力荐 {\"blocks\":[{\"key\":\"903g3\",\"text\":\"速报：施特劳斯与克罗波西编著的《政治哲学史》（第三版）已经由Gemini Hydrogen翻译完成，封面制作利用Codex 6.3 Astra。做有一版正统封面，一版变体...",
@@ -170,147 +170,147 @@
    "zhExcerpt": "我们很高兴地通知您《自然与自由》一书的发行。寻找关系..."
   },
   {
-   "title": "A Livid Lady's Guide to Getting Even Anime Series Review",
-   "link": "https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962",
-   "excerpt": "Elizabeth's revenge goes far beyond what was done to her, and she doesn't seem to realize this.",
+   "title": "外国人労働者の搾取の実態を通訳者の視点から描く 『声なき者の通訳者』日本版予告公開",
+   "link": "https://realsound.jp/movie/2026/12/post-2623927.html",
+   "excerpt": "2027年2月5に公開される映画『声なき者の通訳者』の日本版予告が公開された。 本作は、世界各国の映画祭で30以上の賞を受賞した短編映画『Rebel』（2019年）で国際的な評価を受けたピエール＝フィリップ・シュヴィ",
    "image": "",
-   "pubDate": "2026-12-22T17:00:00.000Z",
+   "pubDate": "2026-12-22T23:00:32.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "日版《无声者的翻译》发布预告片，从翻译的角度描绘了外劳被剥削的现实。",
+   "zhExcerpt": "2027年2月5日に公开される映画『声なき者の通訳者』の日本版予告が公开された。 本片由皮埃尔-菲利普·雪佛兰执导，他因短片《叛逆》（2019）而获得国际赞誉，该片在世界各地的电影节上荣获 30 多个奖项。"
+  },
+  {
+   "title": "小林薫主演ドラマ『深夜食堂』シーズン7、2027年放送決定 「海外からも好評で嬉しい」",
+   "link": "https://realsound.jp/movie/2026/12/post-2624133.html",
+   "excerpt": "小林薫主演ドラマ『深夜食堂』のシーズン7（MBS・TBS）が、2027年に放送されることが決定した。 全世界シリーズ累計発行部数900万部突破、日本を代表する国民的「食」コミックとして知られる安倍夜郎の同名コミック",
+   "image": "",
+   "pubDate": "2026-12-22T23:00:06.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "なにわ男子 大橋和也、ジュニア時代の悔しさを明かす 主演映画と重なった自身の経験",
+   "link": "https://realsound.jp/movie/2026/12/post-2623851.html",
+   "excerpt": "現在公開中の映画『人生を変えたコント』で主演を務めるなにわ男子の大橋和也。お笑いコンビ・霜降り明星のせいやによる半自伝的小説を映画化した本作で、いじめに遭いながらも“お笑い”を心の支えに前を向く主人公・イシカワを演じて",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-oohashi-09-624x468.jpeg",
+   "pubDate": "2026-12-22T22:30:16.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "坂東龍汰がオタク、南沙良が推しの地下アイドル役に 『OTAKU』2027年2月26日公開へ",
+   "link": "https://realsound.jp/movie/2026/12/post-2623875.html",
+   "excerpt": "坂東龍汰が主演を務め、南沙良が共演する映画『OTAKU』、2027年2月26日に公開されることが決定。あわせて特報映像とティザービジュアルが公開された。 本作は、地下アイドルに夢中になるオタクのリアルな姿を描く、異色",
+   "image": "",
+   "pubDate": "2026-12-22T22:00:14.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
+   "excerpt": "Both manga write new manga for Kodansha, PARCO's new joint magazine <cite>On the Corner</cite>",
+   "image": "",
+   "pubDate": "2026-12-22T21:30:00.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "铁青女士的复仇指南动漫系列评论",
-   "zhExcerpt": "伊丽莎白的报复远远超出了对她所做的事情，而她似乎没有意识到这一点。"
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
-   "title": "Psyren ‒ Episode 9",
-   "link": "https://www.animenewsnetwork.com/review/psyren/episode-9/.245115",
-   "excerpt": "A scene that looks so awkward in motion that it feels more comical than tragic is a wild statement to make about one that involves a band of orphans getting brutalized.",
+   "title": "Live-Action My Noisy Roommate Series Reveals 2 More Cast Members",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-my-noisy-roommate-series-reveals-2-more-cast-members/.245108",
+   "excerpt": "Yūki Hayama, Rintaraō Hinotsu join cast",
    "image": "",
-   "pubDate": "2026-12-22T15:30:00.000Z",
+   "pubDate": "2026-12-22T21:00:00.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "Psyren – 第 9 集",
-   "zhExcerpt": "一个在动作中看起来如此尴尬的场景，感觉更像是滑稽而不是悲剧，这是对一群孤儿遭受残酷对待的疯狂陈述。"
+   "zhTitle": "真人版《我吵闹的室友》系列公布了另外 2 名演员",
+   "zhExcerpt": "叶山由纪、日野津伦太郎加盟"
   },
   {
-   "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
-   "excerpt": "Studio Lico, Studio N's animated film <i>Your Letter</i> wins President's Award in animation category",
+   "title": "朝ドラ『べっぴんさん』から10年 『ブラッサム』谷村美月の“瞳”に宿るミステリアスな魅力",
+   "link": "https://realsound.jp/movie/2026/12/post-2624710.html",
+   "excerpt": "朝ドラ『ブラッサム』で銀児（錦戸亮）の妻・早苗を演じる谷村美月の演技力を絶賛。夫への淡白な一言で夫婦の歴史を想像させる表現力や、過去作にも共通する「たくましさと脆さ」、ミステリアスな瞳の魅力を解説する。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261223-blossom-column-01.jpeg",
+   "pubDate": "2026-12-22T20:30:20.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "神木隆之介×中井貴一、約13年ぶりの共演でW主演に SPドラマ『ミライの子』2027年春放送",
+   "link": "https://realsound.jp/movie/2026/12/post-2624026.html",
+   "excerpt": "神木隆之介と中井貴一がW主演を務めるテレビ朝日ドラマプレミアム『ミライの子～時を駆ける約束～』が、2027年春に放送されることが決定した。 本作は、自動車産業の礎を築いた2人の男と、その仲間たちとの絆を描く人間ドラマ",
    "image": "",
-   "pubDate": "2026-12-22T15:15:00.000Z",
+   "pubDate": "2026-12-22T20:00:29.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": "由神木龙之介、中井喜一主演的朝日电视台高级电视剧《未来之子～时时刻刻的约定～》决定于2027年春季播出。 本作は、自動車産業の礎を築いた2人の男と、その仲間たちとの絆を描く人間ドラマ"
+  },
+  {
+   "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
+   "excerpt": "<cite>Kowloon Jyōsai: Tatsuki Dai Ittō</cite> debuts on December 23",
+   "image": "",
+   "pubDate": "2026-12-22T20:00:00.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "《纳米机器》网络漫画荣获 2026 年韩国内容奖漫画类别主席奖",
-   "zhExcerpt": "Studio Lico、Studio N动画电影《你的信》荣获动画类总统奖"
+   "zhTitle": "冈崎麻里推出新九龙城寨衍生漫画",
+   "zhExcerpt": "<cite>九龙城祭：Tatsuki Dai Ittō</cite> 12月23日首映"
   },
   {
-   "title": "This Week in Anime - Ghosts of TWIA Past Stave One",
-   "link": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-22/.245088",
-   "excerpt": "Three spectres appear one ghastly night before the current columnists of This Week in Anime. (With apologies to Charles Dickens.)",
+   "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
+   "excerpt": "Hulu to also release English dub on February 27",
    "image": "",
-   "pubDate": "2026-12-22T15:00:00.000Z",
+   "pubDate": "2026-12-22T19:30:00.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "本周动画 - TWIA 的幽灵过去五线谱一",
-   "zhExcerpt": "在一个可怕的夜晚，三个幽灵出现在《本周动漫》现任专栏作家的面前。 （向查尔斯·狄更斯致歉。）"
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
-   "title": "Live-Action Zelda Film Reveals 1st Trailer, More Cast",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-zelda-film-reveals-1st-trailer-more-cast/.245130",
-   "excerpt": "Simon Helberg as Beedle, Sam Neill as Beedle, Uli Latukefu as Ganondorf, Dichen Lachman as Impa",
+   "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
+   "excerpt": "Nagase voices new character Spica",
    "image": "",
-   "pubDate": "2026-12-22T14:58:03.000Z",
+   "pubDate": "2026-12-22T19:00:00.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "真人版《塞尔达传说》电影发布第一部预告片，更多演员阵容",
-   "zhExcerpt": "西蒙·赫尔伯格 (Simon Helberg) 饰 Beedle、萨姆·尼尔 (Sam Neill) 饰 Beedle、乌利·拉图克夫 (Uli Latukefu) 饰 Ganondorf、迪钦·拉赫曼 (Dichen Lachman) 饰 Impa"
-  },
-  {
-   "title": "実写映画『ゼルダの伝説』予告編＆ポスター公開 サム・ニールら新キャストも発表",
-   "link": "https://realsound.jp/movie/2026/12/post-2625021.html",
-   "excerpt": "4月29日に日本公開される実写映画『ゼルダの伝説』のオフィシャルトレーラーとポスタービジュアルが公開。あわせて新キャスト4名が発表された。 本作は、1986年から続くアクションアドベンチャーゲームシリーズ『ゼルダの伝",
-   "image": "",
-   "pubDate": "2026-12-22T14:49:41.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "真人电影《塞尔达传说》发布预告片和海报，山姆尼尔等新演员阵容公布",
-   "zhExcerpt": "将于4月29日在日本上映的真人电影《塞尔达传说》官方预告片和海报视觉图已公开。此外，还宣布了四名新演员。本作改编自1986年开始的动作冒险游戏系列《塞尔达传说》。"
-  },
-  {
-   "title": "『凶乱令嬢ニア・リストン』第2クールKV公開 和泉風花「お嬢様への愛の権化です」",
-   "link": "https://realsound.jp/movie/2026/12/post-2624674.html",
-   "excerpt": "TVアニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録』の第2クールキービジュアルが公開された。 本作は、南野海風による同名小説（HJ文庫／ホビージャパン）を原作とするTVアニメ。「小説家",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-kyoran-02-374x468.jpeg",
-   "pubDate": "2026-12-22T12:55:21.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "《凶猛女士尼娅·利斯顿》第二季KV公开 泉风香“我是少女爱情的化身”",
-   "zhExcerpt": "TV动画《猛烈少女妮娅·利斯顿 弑神武士的无双六转生为病弱少女》的第二弹炫酷主视觉图公开。这是根据南野海风（HJ文库/Hobby Japan）的同名小说改编的电视动画。 “小说家"
-  },
-  {
-   "title": "田幸和歌子の「2026年 年間ベストドラマTOP10」 “小さな声”に光を当てたドラマたち",
-   "link": "https://realsound.jp/movie/2026/12/post-2622958.html",
-   "excerpt": "リアルサウンド映画部のレギュラー執筆陣が、年末まで日替わりで発表する2026年の年間ベスト企画。映画、国内ドラマ、海外ドラマ、アニメの4つのカテゴリーに分け、国内ドラマの場合は、放送・配信で発表された作品から、執筆者が",
-   "image": "",
-   "pubDate": "2026-12-22T10:30:22.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "多雪和歌子“2026年度十大最佳电视剧” 闪耀“小声音”的电视剧",
-   "zhExcerpt": "2026 年最佳项目将由真声电影俱乐部的固定编剧每天公布，直至年底。分为电影、国产剧、外国剧、动漫四类，国产剧则从已播映的作品中选拔作家。"
-  },
-  {
-   "title": "川島海荷、愛犬と過ごす姿がかわいすぎ ケーブルニット×メガネ姿の自然体なオフショット",
-   "link": "https://realsound.jp/movie/2026/12/post-2624670.html",
-   "excerpt": "俳優・タレントの川島海荷が自身のInstagramを更新し、愛犬と過ごした休日のオフショットを投稿した。 透明なフレームの丸メガネにグレーのケーブルニットを合わせた川島が、白いふわふわの毛並みの愛犬ナッツを抱き、窓際",
-   "image": "",
-   "pubDate": "2026-12-22T10:00:59.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "川岛 Umika 和她的狗一起度过的时光非常可爱。绞花针织面料和眼镜的自然偏色。",
-   "zhExcerpt": "演员/艺人川岛 Umika 更新了他的 Instagram，并发布了一张他与心爱的狗一起度假的照片。川岛戴着透明镜框和灰色绞花针织物的圆形眼镜，坐在窗边，抱着她的宠物狗坚果，它有蓬松的白色皮毛。"
-  },
-  {
-   "title": "小芝風花が明かす『焼肉の女 綾門寺赤奈』“焼肉シーン”の裏話 福士蒼汰と意気投合も",
-   "link": "https://realsound.jp/movie/2026/12/post-2624464.html",
-   "excerpt": "2027年1月12日よりTBS系で放送がスタートする火曜ドラマ『焼肉の女 綾門寺赤奈』より、主演・綾門寺赤奈役を務める小芝風花のインタビューコメントが公開された。 本作は、『マイルノビッチ』などで知られる佐藤ざくりに",
-   "image": "",
-   "pubDate": "2026-12-22T10:00:05.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "小柴风香揭露《烤肉之女绫文字赤名》中“烤肉场景”背后的故事，并与福士苍太一拍即合",
-   "zhExcerpt": "将于 2027 年 1 月 12 日起在 TBS 开播的周二连续剧《烤肉之女 绫文字赤名》中饰演主角绫文字赤名的小柴风花的采访评论已公开。本作品由因《Mairunovich》等作品而闻名的佐藤扎库里创作。"
-  },
-  {
-   "title": "『映画ちいかわ』入場者特典第13弾～第17弾一挙発表 フィナーレはチャームミニフィギュア",
-   "link": "https://realsound.jp/movie/2026/12/post-2624713.html",
-   "excerpt": "『映画ちいかわ 人魚の島のひみつ』の入場者特典第13弾〜第17弾の内容が発表された。 本作は、イラストレーター・ナガノがX（旧Twitter）で発表している人気漫画『ちいかわ』初の映画化作品。シリーズ屈指の長編エピソ",
-   "image": "",
-   "pubDate": "2026-12-22T09:50:48.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "《电影千川》13日至17日的观众福利一次性公布。最后的结局是一个迷人的迷你人物",
-   "zhExcerpt": "《剧场版千井川：人鱼岛的秘密》第13日～第17日特别入场优待内容已公开。本作品是插画家长野在X（原Twitter）上发表的人气漫画《千井川》的首部电影改编。该系列中最长的剧集之一"
+   "zhTitle": "Aikatsu Stars 10 周年纪念电影由长濑安娜 (Anna Nagase) 主演",
+   "zhExcerpt": "长濑为新角色斯皮卡配音"
   },
   {
    "title": "《星塔旅人》圣诞活动“雪夜对决·梦幻舞台的嫌疑人X”限时开启",
@@ -322,6 +322,17 @@
    "cat": "criticism",
    "lang": "zh",
    "taste": 40
+  },
+  {
+   "title": "《春天存留》，一种人生存留 (评论: 春天存留)",
+   "link": "https://book.douban.com/review/17967243/",
+   "excerpt": "月仔评论: 春天存留 (https://book.douban.com/subject/38521386/) 评价: 力荐 {\"blocks\":[{\"key\":\"aecuk\",\"text\":\"六年前的那个冬天，我们正式开始了远郊生活。我、丈夫、六岁的大女儿，以及两岁的小女儿。丈夫不顾我的劝阻买下来的房子是一座巨型“孤岛”上的阴暗巢穴。在山野荒地里开辟出来的这座巨型“孤岛”，汇聚了密集、高耸的住宅楼，一所又一所的高职类学校，似乎永远不会完...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35612256.jpg",
+   "pubDate": "2026-12-22T07:09:12.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异 (评论: 论无能)",
@@ -597,6 +608,17 @@
    "taste": 0
   },
   {
+   "title": "向前看，别回头 (评论: 人生海海)",
+   "link": "https://movie.douban.com/review/17967318/",
+   "excerpt": "木卫二评论: 人生海海 (https://movie.douban.com/subject/37227392/) 评价: 推荐 {\"blocks\":[{\"key\":\"3urdv\",\"text\":\"如同电影里一幕，在台湾被质疑血统不正的马来西亚华人导演廖克发，从纪录片领域，闯入剧情片创作，交出了一部混合着王童风格与陈玉...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930456002.jpg",
+   "pubDate": "2026-12-22T07:52:33.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "《乌龙派出所～阿两的商店街物语～》公布最新情报，原作者秋本治老师亲自设计的原创角色登场",
    "link": "https://www.gcores.com/articles/223841",
    "excerpt": "集英社游戏宣布，在“JUMP FESTA 2027”的“JUMP STATION ONLINE”上，公开了《乌龙派出所》50周年纪念游戏作品《乌龙派出所～阿两的商店街物语～》的最新情报，其中包括由原作者秋本治老师亲自设计的原创角色将在游戏中登场等内容。 ■秋本治老师设计的原创角色“爱” 秋本治老师设计的原创角色“爱”，是受中川委托担任测试员的AI终端虚拟形象。作为阿两的新搭档，协助商店街建设！ ■ 自由建造原作中的经典设施！ 在《乌龙派出所～阿两的商店街物语～》中，玩家可以自由建造原作中熟悉的“龟之汤”“两津大明神",
@@ -637,6 +659,17 @@
    "pubDate": "2026-12-22T03:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "复联五口碑崩盘应当成为漫威最惨痛的教训 (评论: 复仇者联盟5)",
+   "link": "https://movie.douban.com/review/17966810/",
+   "excerpt": "景栩评论: 复仇者联盟5 (https://movie.douban.com/subject/36011202/) 评价: 较差 {\"entityMap\": {\"0\": {\"type\": \"SUBJECT\", \"data\": {\"caption\": \"\", \"url\": \"...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936595686.jpg",
+   "pubDate": "2026-12-21T20:52:23.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -698,28 +731,6 @@
    "taste": 0,
    "zhTitle": "镜子里的人族",
    "zhExcerpt": "我们的小分身，自然与文化之间的界限人物，尼安德特人一直是“值得思考的人”——作者：Peter Sahlins 在 Aeon 上阅读"
-  },
-  {
-   "title": "平原之上，烟火如常——关于纪录片《鲁西北》想要说的话 (评论: 鲁西北)",
-   "link": "https://movie.douban.com/review/17965863/",
-   "excerpt": "John·Chang评论: 鲁西北 (https://movie.douban.com/subject/36315213/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2927249874.jpg",
-   "pubDate": "2026-12-21T06:00:41.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "漫谈迈克·李与他一生的创作，或：像一枚烧手的铁球逼人松手的世界 (评论: 温柔以待)",
-   "link": "https://movie.douban.com/review/17965794/",
-   "excerpt": "Simple Blood评论: 温柔以待 (https://movie.douban.com/subject/37077011/) 评价: {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937251914.jpg",
-   "pubDate": "2026-12-21T04:52:03.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "影响了无数游戏的《双峰》，终于要出官方游戏了",
@@ -832,17 +843,6 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
-  },
-  {
-   "title": "一定、一定要活下去 (评论: Femicide: The Politics of Woman Killing)",
-   "link": "https://book.douban.com/review/17945959/",
-   "excerpt": "Wenjing评论: Femicide: The Politics of Woman Killing (https://book.douban.com/subject/26312292/) 评价: 力荐 {\"blocks\":[{\"key\":\"1kv4n\",\"text\":\"读完快一周了，很想写个长书评又没有时间，一直拖到现在。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityR...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s28283549.jpg",
-   "pubDate": "2026-12-09T07:47:38.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
   },
   {
    "title": "徐霞客是如何在管理严苛的明代纵横万里如入无人之境的？ (评论: 徐霞客游记)",
