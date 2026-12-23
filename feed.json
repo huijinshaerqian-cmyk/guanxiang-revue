@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:42:25.925Z",
+ "generatedAt": "2026-12-23T19:57:25.377Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -79,6 +79,19 @@
    "zhExcerpt": "我们很高兴地宣布 Gregory Moss（香港中文大学）将发表题为……的演讲"
   },
   {
+   "title": "The Methods of Ethics: The Poem",
+   "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
+   "excerpt": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […] The post The Methods of Ethics: The Poem appeared first on Daily Nous .",
+   "image": "https://dailynous.com/wp-content/uploads/2026/12/Sidgwick-Henry-smiling.jpg",
+   "pubDate": "2026-12-23T17:41:21.000Z",
+   "source": "Daily Nous 哲学界",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 65,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
    "title": "The Well-Rounded Grad Student (guest post)",
    "link": "https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/",
    "excerpt": "“Grad school is a real part of your life, not just a holding pen while you wait for real life to start.” As the end […] The post The Well-Rounded Grad Student (guest post) appeared first on Daily Nous .",
@@ -131,19 +144,6 @@
    "zhExcerpt": "Jason Stanley（多伦多）接受 Clifford Sosis（卡罗莱纳州沿海地区）在《成为一名哲学家的感觉如何？》中的采访，讨论他的生活，他的教育，他的[...] 斯坦利关于今日哲学的帖子首先出现在 Daily Nous 上。"
   },
   {
-   "title": "Online Philosophy Resources Weekly Update",
-   "link": "https://dailynous.com/2026/12/21/online-philosophy-resources-weekly-update-453/",
-   "excerpt": "New and revised entries at online philosophy resources, new reviews of philosophy books, new podcast episodes, recently published open access philosophy books, and more… . […] The post Online Philosophy Resources Weekly Update appeared first on Daily Nous .",
-   "image": "https://dailynous.com/wp-content/uploads/2026/09/weekly-update-logo-2023.png",
-   "pubDate": "2026-12-21T10:30:00.000Z",
-   "source": "Daily Nous 哲学界",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "在线哲学资源每周更新",
-   "zhExcerpt": "在线哲学资源的新条目和修订条目、哲学书籍的新评论、新的播客剧集、最近出版的开放获取哲学书籍等等……。 […] 在线哲学资源每周更新一文首先出现在 Daily Nous 上。"
-  },
-  {
    "title": "Animation Study: Yasunori Miyazawa, When The Body Moves First",
    "link": "https://blog.sakugabooru.com/2026/12/20/animation-study-yasunori-miyazawa-when-the-body-moves-first/",
    "excerpt": "Today we present another study by animator and critic yohan: a look into the seemingly erratic yet always deliberate work of Yasunori Miyazawa, whose abstractions of body and form provide excitement in the moment and click into place satisfyingly in retrospect",
@@ -166,6 +166,82 @@
    "cat": "book",
    "lang": "zh",
    "taste": 61
+  },
+  {
+   "title": "HIDIVE to Stream Historie Anime",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
+   "excerpt": "Anime debuts on January 8",
+   "image": "",
+   "pubDate": "2026-12-23T19:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
+   "excerpt": "Series casts Makoto Yasumura for January 7 anime",
+   "image": "",
+   "pubDate": "2026-12-23T18:29:51.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Reincarnated as a Sword Anime Gets 3rd Season",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
+   "excerpt": "Announcement commercial, visual unveiled",
+   "image": "",
+   "pubDate": "2026-12-23T17:51:19.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
+   "excerpt": "Announcement trailer streamed",
+   "image": "",
+   "pubDate": "2026-12-23T17:18:36.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Father, I Don't Want This Marriage Volumes 5-8 K-Comic Review",
+   "link": "https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-5-8/.244339",
+   "excerpt": "While I hesitate to roll out the superlatives for <i>Father, I Don’t Want This Marriage</i>’s major twist, which arrives in these final volumes, I do think it’s a particularly good one.",
+   "image": "",
+   "pubDate": "2026-12-23T16:59:25.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "波兰的游戏人，是全世界最会交朋友的",
+   "link": "https://www.yystv.cn/p/14801",
+   "excerpt": "“我觉得许多波兰人都有个心愿，就是波兰能和中国贴到一起，成为邻国。” 这是今年夏天，我参加由波兰驻华大使馆文化处、波兰独立游戏基金会等机构组织的交流团时，华沙当地的导游在大巴上和我们说的话。 当地的高人气中文导游带我们逛了华沙老城，还去了居里夫人故居 这段话里既有着波兰人有时略显夸张的幽默感、涉及波苏历史背景的地域梗，以及作为一名中文导游的客套话。但其中也包含最纯粹的字面意思——就是波兰人很愿意和中国人做朋友。 我对这一点毫不怀疑。 我们在当地拜访了CDPR、11 bit studios这样中国玩家已经非常熟悉的国",
+   "image": "https://alioss.yystv.cn/doc/14801/8440d916b818ea3f04f9c349ff9ae40f.jpg_mw680water",
+   "pubDate": "2026-12-23T16:00:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 40
   },
   {
    "title": "New Release: Giorgio Erle, “Natura e libertà. Alla ricerca di una relazione etica nella “Naturphilosophie” di Hegel” (Bibliopolis 2026)",
@@ -207,19 +283,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-   "excerpt": "Staff also apologizes for being unclear on how earlier film is compilation of TV version",
-   "image": "",
-   "pubDate": "2026-12-23T10:05:17.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "鈴木愛理、“ミニスカゴルフウェア”でナイスショット！ 「わいわい楽しかったです」",
    "link": "https://realsound.jp/movie/2026/12/post-2625973.html",
    "excerpt": "歌手・俳優の鈴木愛理が12月22日に自身のInstagramを更新。オフショットを投稿した。 鈴木はABEMAにて放送されている『STAR CHIP GOLF season3』に出演した際の近影を投稿。ゴルフウェアに",
@@ -246,19 +309,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-   "excerpt": "ONE N' ONLY perform the new opening song \"Light the Dark,\" CROWN HEAD perform new ending song \"Hanarenaide\"",
-   "image": "",
-   "pubDate": "2026-12-23T09:36:41.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "松岡茉優、着物＆ティアラの“激カワ”オフショット 「まさに茉優姫」「かわいすぎ」",
    "link": "https://realsound.jp/movie/2026/12/post-2625965.html",
    "excerpt": "俳優の松岡茉優公式Instagramアカウントが、12月22日に松岡のオフショットを投稿した。 投稿された写真では、松岡が12月17日から放映されているかっぱ寿司のCM「姫と執事の、やっぱ旬だね！-カニ-」篇の衣装を",
@@ -267,19 +317,6 @@
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
-   "excerpt": "Kitani performs \"Yakan Hikō\" for film opening on February 19",
-   "image": "",
-   "pubDate": "2026-12-23T09:23:23.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
    "taste": 40,
    "zhTitle": "",
    "zhExcerpt": ""
@@ -298,30 +335,15 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Dress Up Diana in Nissin Cup Noodles in New Pragmata Collaboration",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126",
-   "excerpt": "Relive your favorite moments wearing Cup Noodles outfits in Regular or Seafood",
-   "image": "",
-   "pubDate": "2026-12-23T04:59:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
-   "excerpt": "Manga about shut-in man who entered politics for revenge launched in 2025",
-   "image": "",
-   "pubDate": "2026-12-23T04:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "title": "绫辻行人，生日快乐！ (评论: 咚咚吊桥，坠落)",
+   "link": "https://book.douban.com/review/17968383/",
+   "excerpt": "新星出版社评论: 咚咚吊桥，坠落 (https://book.douban.com/subject/38176014/) 评价: 力荐 {\"blocks\":[{\"key\":\"335s6\",\"text\":\"周一和我们设计师说：“周三是绫辻行人老师的生日，想求做一张生日贺图！”当然，我的感叹号在设计师身上，变成了一个沉重的“唉”。昨天问他进度的时候，他显...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35659678.jpg",
+   "pubDate": "2026-12-23T05:22:46.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "《春天存留》，一种人生存留 (评论: 春天存留)",
@@ -452,6 +474,17 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "从拉黑读者到刷好评——中华书局的各种蜜汁操作（兼谈三全本《三国志》之始末） (评论: 三国志)",
+   "link": "https://book.douban.com/review/17965368/",
+   "excerpt": "momo评论: 三国志 (https://book.douban.com/subject/38651754/) 评价: 很差 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35668758.jpg",
+   "pubDate": "2026-12-20T17:06:37.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
    "title": "为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异 (评论: 论无能)",
    "link": "https://book.douban.com/review/17964180/",
    "excerpt": "天然作用子结构评论: 论无能 (https://book.douban.com/subject/37511275/) 评价: 力荐 {\"blocks\":[{\"key\":\"fh3lv\",\"text\":\"意大利差异是一群在术语和基本模型上差异极小的思想家。它的最简状态如下：世界上的任何个体都具有潜能，但与亚里士多德的经典模式不同，这一潜能不会随着个体的实现而耗尽。相反，这一潜能永远是饱满的，与其实现相分离的。在这个意义上，不能说“个体无非是它...",
@@ -461,6 +494,39 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
+  },
+  {
+   "title": "寻找王妙一",
+   "link": "https://www.yystv.cn/p/14800",
+   "excerpt": "“做一个游戏没什么了不起的，明年开始还不是要做个新的。” 九年前，独立游戏制作人王妙一在纪录片《独行——中国独立游戏大电影》里撂下了这样一句话。这句话像是在自嘲，因为她所指的游戏，是自己制作的《WILL：美好世界》，当时最知名的国产独游之一。 单看名字或许稍显陌生，但封面上的“小女孩和狗”大概能唤起很多人的记忆 2015年，还在开发阶段的《美好世界》就已经获得了行业和媒体关注，成为了第一款进入Fami通金殿堂的国产游戏，并在第二届PlayStation开发者大赛上拿到了冠军。 据当年的报道记录，比赛开幕后不久，B站",
+   "image": "https://alioss.yystv.cn/doc/14800/93dab8a5c539189a47d4ac5535056383.png_mw680water",
+   "pubDate": "2026-12-23T16:00:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "繼承《妖怪手錶》概念的《幽幽靈公寓》跨媒體發表會延期至 2027 年舉行",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317381",
+   "excerpt": "LEVEL5 今（23）日宣布，原定於 2026 年內舉辦的《幽幽靈公寓（HOLY HORROR MANSION）》跨媒體發表會將延期至 2027 年舉辦，詳細資訊將於準備就緒後另行公布。 《幽幽靈公寓》是 LEVEL5 於 2024 年首度發表、承襲《妖怪手錶....",
+   "image": "",
+   "pubDate": "2026-12-23T15:57:41.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "初代《閃電十一人》重製版《閃電十一人 RE》宣布延期 新發售時程未定",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317380",
+   "excerpt": "LEVEL5 今（23）日宣布，原定於 2026 年內推出的足球角色扮演遊戲《閃電十一人 RE》將延期發售，新的發售時程尚未確定。 官方表示，為了以更能讓玩家滿意的內容推出本作，目前正針對包含遊戲規格變更在內的各項調整進行研討。 《閃電十一....",
+   "image": "",
+   "pubDate": "2026-12-23T15:54:10.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
   },
   {
    "title": "游戏帝国S3 Vol.2丨虚拟世界（中）",
@@ -512,28 +578,6 @@
    "excerpt": "日本媒體雜誌報導指出，《白色相簿 2》將推出畫面強化版，並預定於 2027 年 3 月 25 日登上 Steam 與 Nintendo Swith 平台。 最早於 1998 年推出首部作品的愛情冒險遊戲《白色相簿》以其獨特的劇情和迷人的角色而獲得人氣，並在 200....",
    "image": "",
    "pubDate": "2026-12-23T11:25:59.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "懷舊街機動作遊戲《TAITO MILESTONES 5》公開中文實體版預售資訊",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317376",
-   "excerpt": "亞克系統亞洲（ARC SYSTEM WORKS ASIA）宣布，TAITO CORPORATION 的 Nintendo Switch 綜合遊戲《TAITO MILESTONES 5》中文實體盒裝版目前已於各遊戲店家的實體及網路商店開放預售，並公開預購特典的詳細資訊。 ....",
-   "image": "",
-   "pubDate": "2026-12-23T11:24:11.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "遠渡香港與日本！ 第 15 屆 ACG 文化與技術國際學術研討會巴哈姆特論文獎圓滿落幕",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317375",
-   "excerpt": "第 15 屆「ACG 文化與技術國際學術研討會暨巴哈姆特論文獎（ACGCT 2026）」於 2026 年 12 月先後在香港（12 月 5～6 日）與日本近畿大學（12 月 12～15日）舉行，現已圓滿落幕。 本屆以「結構轉型期的 ACG、VTuber 與亞洲內容產業」為主題，來自 9 個國....",
-   "image": "",
-   "pubDate": "2026-12-23T11:21:32.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
    "lang": "zh",
@@ -788,28 +832,6 @@
    "taste": 16
   },
   {
-   "title": "一起玩，一起造！首届星图游戏嘉年华在上海圆满收官",
-   "link": "https://www.yystv.cn/p/14793",
-   "excerpt": "12月20日，2026星图游戏嘉年华在上海西岸国际会展中心圆满收官。本届嘉年华由中国音像与数字出版协会游戏出版工作委员会指导，北京君如云科技有限公司、上海游研文化传播有限公司主办，特邀合作方IndieFun支持。 展会自12月18日开幕，为期三天，汇聚300余款游戏作品，涵盖国产动作游戏、中小团队原创游戏、原创桌游及高校创作等多个领域，通过展区体验、主舞台节目、Coser互动与主线任务等形式，搭建起游戏企业、创作团队与广大玩家交流互动的线下平台，集中展现国内游戏产业的创新活力与文化价值。 主舞台：制作人分享与赛事并",
-   "image": "https://alioss.yystv.cn/doc/14793/7cf44bdff85f14e6d0600daf2464f106.jpeg_mw680water",
-   "pubDate": "2026-12-20T10:40:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "98%好评的“知识类银河城”，专治玩家思维惯性",
-   "link": "https://www.yystv.cn/p/14791",
-   "excerpt": "近年来，随着《动物井》 《 Öoo 》 等游戏的出现，知识类银河城 （Metroid brain ia） 成为一种新兴的独立游戏类型，并得到核心玩家群体的关注和好评。 相较于类银（Mentroidvania），这种游戏明显更强调“brain”，游戏的关键则从学习某一种能力转向掌握某一种知识。（没有说类银不需要大脑的意思） 此处的知识更倾向于对游戏机制的理解，而围绕知识产生的“知识锁”成为此类游戏的核心特征。 在传统的类银游戏中，游戏进程大多靠能力锁推进：当玩家在某处发现自己无法前行，第一反应往往是是自己缺少了某项能",
-   "image": "https://alioss.yystv.cn/doc/14791/678cfaf76e23f96213ffacc2c0464732.jpg_mw680water",
-   "pubDate": "2026-12-20T10:10:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "今年读过最好的唐史著作，《暗涌》如何揭开唐代政治的秘密？ (评论: 暗涌)",
    "link": "https://book.douban.com/review/17953622/",
    "excerpt": "努力学习的某喵评论: 暗涌 (https://book.douban.com/subject/39011887/) 评价: 力荐 {\"blocks\":[{\"key\":\"5ka9a\",\"text\":\"（转自本人公众号推文，包含书中案例的推荐参见各平台视频）\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyle...",
@@ -832,28 +854,6 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
-  },
-  {
-   "title": "李颖迪x袁长庚：最想“断亲”的一代，放不下千疮百孔的家 (评论: 空地)",
-   "link": "https://book.douban.com/review/17947027/",
-   "excerpt": "新经典评论: 空地 (https://book.douban.com/subject/38613720/) 评价: 力荐 {\"blocks\":[{\"key\":\"afju7\",\"text\":\"代际间的同情和理解是一种双向的责任吗？\",\"type\":\"blockquote\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35635029.jpg",
-   "pubDate": "2026-12-10T03:17:46.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
-   "title": "徐霞客是如何在管理严苛的明代纵横万里如入无人之境的？ (评论: 徐霞客游记)",
-   "link": "https://book.douban.com/review/17942585/",
-   "excerpt": "Fal Conde评论: 徐霞客游记 (https://book.douban.com/subject/26417288/) 评价: {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u660e\\u671d\\u7684\\u5f...",
-   "image": "https://img9.doubanio.com/view/subject/m/public/s28101845.jpg",
-   "pubDate": "2026-12-07T02:30:18.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
   }
  ]
 }

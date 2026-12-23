@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 26 期",
+      "date": "2026-12-24",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "没有一样文化文献不同时也是野蛮的文献。",
+        "by": "瓦尔特·本雅明 · 《历史哲学论纲》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "The Methods of Ethics: The Poem",
+          "origTitle": "The Methods of Ethics: The Poem",
+          "summary": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […] The post The Methods of Ethics: The Poem appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "The Well-Rounded Grad Student (guest post)",
+          "origTitle": "The Well-Rounded Grad Student (guest post)",
+          "summary": "“Grad school is a real part of your life, not just a holding pen while you wait for real life to start.” As the end […] The post The Well-Rounded Grad Student (guest post) appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Aeon Philosophy",
+          "lang": "en",
+          "zhTitle": "Penny, here",
+          "origTitle": "Penny, here",
+          "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+          "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "【動画】『アベンジャーズ／ドゥームズデイ』はなぜ賛否？ 宮下兼史鷹×杉山すぴ豊が語る",
+          "origTitle": "【動画】『アベンジャーズ／ドゥームズデイ』はなぜ賛否？ 宮下兼史鷹×杉山すぴ豊が語る",
+          "summary": "動画連載『宮下兼史鷹のムービーコマンダー』。第19回となる今回は、アメコミ映画ライターの杉山すぴ豊をゲストに迎え、『アベンジャーズ／ドゥームズデイ』を深堀り！ 賛否が分かれる本作を熱弁トーク。",
+          "url": "https://realsound.jp/movie/2026/12/post-2625679.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "Mrs. GREEN APPLE 若井滉斗、『忍者ハットリくん』でドラマ初主演 テレ朝深夜帯で来春放送",
+          "origTitle": "Mrs. GREEN APPLE 若井滉斗、『忍者ハットリくん』でドラマ初主演 テレ朝深夜帯で来春放送",
+          "summary": "Mrs. GREEN APPLEの若井滉斗が主演を務める連続ドラマ『忍者ハットリくん』が、2027年春にテレビ朝日（関東ローカル）の深夜帯で放送されることが決定した。 本作は、藤子不二雄Ⓐが1964年に連載を開始した",
+          "url": "https://realsound.jp/movie/2026/12/post-2626265.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "Oscar Shortlist Interviews: Director Niki Lindroth Von Bahr’s Favorite Shot From ‘The End’ (EXCLUSIVE)",
+          "origTitle": "Oscar Shortlist Interviews: Director Niki Lindroth Von Bahr’s Favorite Shot From ‘The End’ (EXCLUSIVE)",
+          "summary": "The stop-motion wiz discusses the personal experiences, philosophical questions, and understated character performances behind an airport interrogation scene.",
+          "url": "https://www.cartoonbrew.com/awards/niki-lindroth-von-bahr-favorite-shot-the-end-270951.html"
+        }
+      ]
+    },
+    {
       "issue": "第 25 期",
       "date": "2026-12-23",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
