@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 27 期",
+      "date": "2026-12-25",
+      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
+      "quote": {
+        "text": "在虚假的生活里，不存在正确的生活。",
+        "by": "阿多诺 · 《最低限度的道德》"
+      },
+      "items": [
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "HegelPd · 帕多瓦黑格尔研究中心",
+          "lang": "en",
+          "zhTitle": "New Release: «Verifiche»: Heidegger and/in/on Translation (LV.1-2/2026)",
+          "origTitle": "New Release: «Verifiche»: Heidegger and/in/on Translation (LV.1-2/2026)",
+          "summary": "We are glad to announce the release of a new issue of «Verifiche» (LV.1-2/2026) Heidegger and/in/on Translation, edited by Luca …",
+          "url": "https://www.hegelpd.it/new-release-verifiche-heidegger-and-in-on-translation-lv-1-2-2026/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Mini-Heap",
+          "origTitle": "Mini-Heap",
+          "summary": "New links… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from around the web that may […] The post Mini-Heap appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/24/mini-heap-744/"
+        },
+        {
+          "tag": "哲学 · 思想与书评",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "Alvin Plantinga (1932-2026)",
+          "origTitle": "Alvin Plantinga (1932-2026)",
+          "summary": "Alvin Carl Plantinga, professor emeritus of philosophy at the University of Notre Dame and one of the most influential philosophers of religion of his time, […] The post Alvin Plantinga (1932-2026) appeared first on Daily Nous .",
+          "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "芳根京子×本田響矢『めおと日和』最終話、クリスマスイブにふさわしい多幸感と切ない余韻",
+          "origTitle": "芳根京子×本田響矢『めおと日和』最終話、クリスマスイブにふさわしい多幸感と切ない余韻",
+          "summary": "『波うららかに、めおと日和』（フジテレビ系）続編の最終話は、クリスマスイブの夜にふさわしい多幸感と、それでいて切ない余韻を残す一編となった。 かつて画家の町田（泉澤祐希）から、大切な人にはちゃんと想いを言葉にして伝え",
+          "url": "https://realsound.jp/movie/2026/12/post-2627473.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "ASIAN KUNG-FU GENERATION、『この世は戦う価値がある』で初のGP帯ドラマ主題歌担当",
+          "origTitle": "ASIAN KUNG-FU GENERATION、『この世は戦う価値がある』で初のGP帯ドラマ主題歌担当",
+          "summary": "2027年1月7日からフジテレビ系にて放送される桜田ひより主演ドラマ『この世は戦う価値がある』の主題歌が、ASIAN KUNG-FU GENERATIONの新曲「わたしを守らないで / Don't Fix Me」に決定",
+          "url": "https://realsound.jp/movie/2026/12/post-2627780.html"
+        },
+        {
+          "tag": "动画批评 · 影像美学",
+          "source": "MUBI Notebook · 影像美学",
+          "lang": "en",
+          "zhTitle": "Filmmaker Survey | Brad Bird",
+          "origTitle": "Filmmaker Survey | Brad Bird",
+          "summary": "Ray Gunn (Brad Bird, 2026). Ray Gunn (2026) is the first directorial effort in nearly a decade of one of the leading lights of American animated film, Brad Bird. An essential contributor to the first nine seasons of The Simpsons (1989–), Bird made his feature debut with The Iron Giant in 1999, an iconic example of a bo",
+          "url": "https://mubi.com/en/notebook/posts/filmmaker-survey-brad-bird"
+        }
+      ]
+    },
+    {
       "issue": "第 26 期",
       "date": "2026-12-24",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
