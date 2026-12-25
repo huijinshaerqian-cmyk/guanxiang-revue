@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T13:40:40.264Z",
+ "generatedAt": "2026-12-25T19:49:00.318Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": 10,
-  "豆瓣影评": 6,
+  "豆瓣书评": "fail: HTTP 403",
+  "豆瓣影评": "fail: HTTP 403",
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -159,6 +159,71 @@
    "zhExcerpt": "周末我收到了两封相关电子邮件，均来自哲学教授。其中一位分享了他建议大学采用的策略来打击学生作弊，[…]哲学写作中的人工智能生成与人工智能检测：更新出现在"
   },
   {
+   "title": "Merry Christmas 2026 From Around the Anime World, Part V",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-v/.245228",
+   "excerpt": "Featuring Makoto Shinkai, <i>Precure, Cosmic Princess Kaguya!, Starship Troopers, Goodbye, Lara,</i> Mappa, <i>Chibi Maruko-chan, I Made Friends with the Second Prettiest Girl in My Class, Chainsmoker Cat, Now That We Draw, Expelled from Paradise</i>, & more!",
+   "image": "",
+   "pubDate": "2026-12-25T19:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "动漫世界各地的 2026 年圣诞快乐，第五部分",
+   "zhExcerpt": "收录有新海诚、《光之美少女》、《宇宙公主辉夜姬！》、《星河战队》、《再见，劳拉》、《Mappa》、《樱桃小丸子》、《我和班上第二漂亮的女孩交上了朋友》、《烟鬼猫》、《现在我们画画》、《逐出天堂》等等！"
+  },
+  {
+   "title": "Merry Christmas 2026 From Around the Anime World, Part IV",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
+   "excerpt": "Featuring <i>Re:ZERO, Dr. Stone, RuriDragon,</i> Hatsune Miku, <i>Rascal Does Not Dream of Bunny Girl Senpai,</i> Kizuna Ai, <i>Chibi Maruko-chan, Saiki K.,</i> Kagami Yoshimizu, <i>Is the order a rabbit?, The Angel Next Door Spoils Me Rotten,</i> & more!",
+   "image": "",
+   "pubDate": "2026-12-25T18:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "动漫世界的 2026 年圣诞快乐，第四部分",
+   "zhExcerpt": "收录有<i>Re:ZERO、Dr. Stone、RuriDragon、</i>初音未来、<i>青春猪头少年不会梦到兔女郎学姐、</i>伤无爱、<i>樱桃小丸子、齐木 K.、</i>吉水加贺美、<i>请问是兔子吗？、邻家天使把我宠坏了</i>等！"
+  },
+  {
+   "title": "Merry Christmas 2026 From Around the Anime World, Part III",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225",
+   "excerpt": "Featuring <i>Oshi no Ko, Detective Conan, Rent-A-Girlfriend, Doraemon,</i> Yuki Kaji, Yuki Midorikawa, BABYMETAL, <i>Alya Sometimes Hides Her Feelings in Russian, Even the Student Council Has Its Holes!, Toilet-Bound Hanako-kun)</i> & more!",
+   "image": "",
+   "pubDate": "2026-12-25T17:15:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "动漫世界的 2026 年圣诞快乐，第三部分",
+   "zhExcerpt": "收录有《押之子》、《名侦探柯南》、《出租女友》、《哆啦A梦》、</i>梶裕希、绿川佑希、《BABYMETAL》、《艾莉亚有时会用俄语隐藏自己的感情、连学生会也有洞！》、《上厕所的花子君》等！"
+  },
+  {
+   "title": "Shiranui Anime Movie Review",
+   "link": "https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218",
+   "excerpt": "<i>Shiranui</i> absolutely doesn’t shrink from the ugly, painful emotions around abusive families, and this makes it a particularly difficult watch at times.",
+   "image": "",
+   "pubDate": "2026-12-25T17:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "不知火动漫电影评论",
+   "zhExcerpt": "<i>不知火</i>绝对不会回避虐待家庭周围的丑陋、痛苦的情绪，这使得它有时变得特别困难。"
+  },
+  {
+   "title": "Merry Christmas 2026 From Around the Anime World, Part II",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224",
+   "excerpt": "Featuring <i>Frieren, My Hero Academia, Pokémon, The Exiled Heavy Knight Knows How to Game the System, Mofusand, Blue Archive, Gundam X</i>, Takeshi Okano, Shinya Owada, Odekake Kozame, Ami Shibata, & more!",
+   "image": "",
+   "pubDate": "2026-12-25T16:45:29.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "动漫世界的 2026 年圣诞快乐，第二部分",
+   "zhExcerpt": "收录有《Frieren》、《我的英雄学院》、《精灵宝可梦》、《流放的重装骑士知道如何玩弄系统》、《Mofusand》、《蓝色档案》、《高达 X》</i>、冈野武、小和田慎也、小出挂小泽、柴田亚美等！"
+  },
+  {
    "title": "Animation Study: Yasunori Miyazawa, When The Body Moves First",
    "link": "https://blog.sakugabooru.com/2026/12/20/animation-study-yasunori-miyazawa-when-the-body-moves-first/",
    "excerpt": "Today we present another study by animator and critic yohan: a look into the seemingly erratic yet always deliberate work of Yasunori Miyazawa, whose abstractions of body and form provide excitement in the moment and click into place satisfyingly in retrospect",
@@ -222,71 +287,6 @@
    "taste": 40,
    "zhTitle": "《末日》一开场就大卖，电影筹备的多少、差评的多少与票房无关吗？",
    "zhExcerpt": "《复仇者联盟：末日》首映就位居第一，打破了周五外国电影首日票房收入。第2位的《VIVANT》以累计票房超过130亿日元的成绩，上升至日本真人电影史上第3位，两部电影都颠覆了“准备不足、差评不利”的普遍观念。"
-  },
-  {
-   "title": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
-   "excerpt": "The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...",
-   "image": "",
-   "pubDate": "2026-12-25T06:50:11.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "Booty Royale：不战而屈人之兵！动画视频预览主题曲",
-   "zhExcerpt": "电视动画《高远锐的战利品：不战而屈人之兵》的官方网站《羽暮偶像地狱篇》漫画开始播出……"
-  },
-  {
-   "title": "Merry Christmas 2026 From Around the Anime World, Part I",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
-   "excerpt": "Featuring <i>Medalist, Bleach, Mashle, Isshiki-san Wants to Know Love, Solo Leveling, Persona, Street Fighter, Heidi,</i> Sega, & more!",
-   "image": "",
-   "pubDate": "2026-12-25T05:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "动漫世界的 2026 年圣诞快乐，第一部分",
-   "zhExcerpt": "收录了<i>Medalist、Bleach、Mashle、Isshiki-san Wants to Know Love、Solo Leveling、Persona、Street Fighter、Heidi、</i> Sega 等游戏！"
-  },
-  {
-   "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-   "excerpt": "Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime",
-   "image": "",
-   "pubDate": "2026-12-25T03:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "答应我成为焦点动漫流第 1 部宣传视频",
-   "zhExcerpt": "三河春菜、木村泰希、菅野麻衣、安西由香里主演工作室 Team TillDawn 动画"
-  },
-  {
-   "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
-   "excerpt": "Ichinose plays protagonist Hina Arukado",
-   "image": "",
-   "pubDate": "2026-12-25T01:07:47.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "《宅男吸血鬼之爱之咬》动画演员为一之濑佳奈",
-   "zhExcerpt": "一之濑饰演主角鲁门雏菜"
-  },
-  {
-   "title": "A Lullaby from Hell Manga Review",
-   "link": "https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926",
-   "excerpt": "When people warn you that this book is gory and gross, they aren’t kidding.",
-   "image": "",
-   "pubDate": "2026-12-24T17:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "地狱摇篮曲漫画评论",
-   "zhExcerpt": "当人们警告你这本书血腥恶心时，他们不是在开玩笑。"
   },
   {
    "title": "【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版） (评论: History of Political Philosophy)",
@@ -461,6 +461,39 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
+  },
+  {
+   "title": "《傳說對決》AIC 2026 GCS 最後希望 ANK 賽前訪談 分享團隊磨合轉變與迎戰強敵備戰狀態",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317488",
+   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事於泰國曼谷 IMPACT Arena 進行。GCS 賽區夏季賽冠軍 ANK Gaming（ANK）是 GCS 唯一挺進四強的隊伍，瑞士輪以 7:0 零失局晉級，淘汰賽再先後擊敗 Tenacity（TEN）與 BOOM Esports（B....",
+   "image": "",
+   "pubDate": "2026-12-25T16:50:16.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《傳說對決》AIC 2026 主播、賽評解析四強看點與戰局預測 期待 ANK 穩住節奏迎戰強敵",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317487",
+   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事將於泰國曼谷 IMPACT Arena 進行。GCS 賽區夏季賽冠軍 ANK 是 GCS 唯一挺進四強的隊伍，將於 12 月 26 日在勝部決賽（BO7）迎戰越南 AOG 賽區代表 FPT Polytechnic（FPL），勝者將晉....",
+   "image": "",
+   "pubDate": "2026-12-25T16:17:30.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "歡慶佳節！2026 年家用主機遊戲廠商耶誕賀圖大搜羅",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317486",
+   "excerpt": "一年一度的耶誕節又再度來臨！隨著 2026 年即將步入尾聲，世界各地的遊戲廠商也紛紛透過官方網站及社群平台公開精心繪製的耶誕賀圖，讓玩家們熟悉的遊戲角色換上充滿節慶氣息的裝扮，向一路支持的玩家們獻上祝福。 今年巴哈姆特 GNN 編輯部也循例為大家搜羅了各家遊戲廠商及開發團隊所公開的耶誕賀....",
+   "image": "",
+   "pubDate": "2026-12-25T15:57:29.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
   },
   {
    "title": "【電玩瘋】837 集 2027 年 37 款期待遊戲整理《FFVII 啟示》《惡靈古堡：維若妮卡》等遊戲",
@@ -674,17 +707,6 @@
    "zhExcerpt": "莉莉进入青少年时期，她和她的弟弟菩提思考他们在科罗拉多州高沙漠之外不断变化的纽带和生活 - 由 Aeon 在 Aeon 上观看视频"
   },
   {
-   "title": "《瑪奇英雄傳：反抗命運》總監獨家專訪 分享回歸純粹操作技術、伊菲研發中與時裝尺度等遊戲開發想法",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317482",
-   "excerpt": "由 NEXON 旗下團隊開發的動作 RPG 新作《瑪奇英雄傳：反抗命運》（Vindictus: Defying Fate，以下簡稱 VDF）即將於台灣時間明年 1 月 7 日展開全球公測，消息一出引起眾多玩家關注，巴哈姆特 GNN 特別獨家專訪到本作的首席總監吳東錫，他在訪談中直言團隊大膽捨棄了原作極快的動作節....",
-   "image": "",
-   "pubDate": "2026-12-24T11:00:01.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "What is a non-foolish risk?",
    "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
    "excerpt": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
@@ -696,28 +718,6 @@
    "taste": 0,
    "zhTitle": "什么是非愚蠢风险？",
    "zhExcerpt": "每个人都会权衡风险，无论是微不足道的风险还是改变生活的风险。这是一种更好的方法来理解什么是风险 - 作者：Duncan Pritchard 在 Aeon 上阅读"
-  },
-  {
-   "title": "線上人數減少引發玩家擔憂！XLGAMES 執行長承諾《上古世紀 編年史》將持續營運與開發",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317481",
-   "excerpt": "針對近期《上古世紀 編年史》玩家人數下滑及開發團隊內部組織變動引發的社群疑慮，開發商 XLGAMES 執行長 Martin Kwanho Choi 今日發表給玩家的公開信，明確承諾《上古世紀 編年史》將會持續營運並繼續推進開發作業。 由 XLGames 開發的動....",
-   "image": "",
-   "pubDate": "2026-12-24T10:51:20.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "隨手畫線就能作曲！派對遊戲《塗鴉作曲家》預定明年 1 月初上市",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317479",
-   "excerpt": "由日本的個人遊戲開發者 MONO（MONOGAME GAMES）開發的作曲派對遊戲《塗鴉作曲家（Rakugaki Composer）》將於 2027 年 1 月 8 日在 Steam 平台推出。 支援 2～8 人同樂的《塗鴉作曲家》是一款「隨手畫線就能作曲」的線上派對遊戲，線條的高低就是音....",
-   "image": "",
-   "pubDate": "2026-12-24T10:41:32.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异 (评论: 论无能)",

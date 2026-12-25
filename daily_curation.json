@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 28 期",
+      "date": "2026-12-26",
+      "editorNote": "岁末将至，技术幻象与媒介异化加速重塑感知边界。本期从具身认识论与意识湍流出发，关照动画生产一线的创作主体抗争，在算法与工业规训的夹缝中，重新确立肉身直观与批判精神的坐标。",
+      "quote": {
+        "text": "艺术乃是感性显现为真理的最高器官，它并非现实的拙劣摹仿，而是精神冲破惰性世界的自我确证。",
+        "by": "谢林《先验唯心论体系》"
+      },
+      "items": [
+        {
+          "tag": "风险认识论",
+          "source": "Aeon Philosophy",
+          "lang": "en",
+          "zhTitle": "超越概率计算：何谓照亮生命繁荣的“明智之险”？",
+          "origTitle": "What is a non-foolish risk?",
+          "summary": "哲学家邓肯·普里查德反思现代量化主义对“风险”概念的庸俗化窄化。文章指出，风险绝非单纯的数学几率评估，而涉及主体对模态可能性与价值归属的规范性权衡。借由区分盲目投机与促进生命完满的“非愚妄冒险”，普里查德构建出一种强调德性认识论的新框架，为不确定时代的生存决断注入实践智慧。",
+          "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
+        },
+        {
+          "tag": "意识哲学",
+          "source": "Aeon Philosophy",
+          "lang": "en",
+          "zhTitle": "湍流的心灵制图学：全脑模型与意识动力学重构",
+          "origTitle": "Mapping our dynamic minds",
+          "summary": "克林格尔巴赫与德科将神经科学前沿的全脑动态建模引入心灵哲学视域。论文打破了传统模块化还原论的静态偏见，将人类的情感与思维体验锚定在非线性热力学与“湍流”般的神经信息流之中。这种动态制图不仅重构了主体意识的物理拓扑学，更向德国观念论中精神作为“自我生成与流动的活体”这一命题提供了跨学科回响。",
+          "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
+        },
+        {
+          "tag": "身体现象学",
+          "source": "Psyche · 哲学与心灵",
+          "lang": "en",
+          "zhTitle": "滑手之眼：身体意向性、环境可供性与都市空间的再造",
+          "origTitle": "What does it take to see the world with a skater’s eye?",
+          "summary": "本文以街头滑板实践为透镜，深入阐发梅洛-庞蒂现象学与吉布森生态心理学的结合。当滑板者凝视广场台阶与钢铁扶手时，物体退去原有的市政功能定义，被解构并重组为身体动觉的“可供性”网络。身体与风险的激进纠缠打破了资本主义理性规划的驯化空间，揭示出具身知觉重写生活世界意义的激进潜能。",
+          "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye"
+        },
+        {
+          "tag": "年度动画批评",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "2026日本动画年终断代：在原作至上主义之外寻回“色彩与原创”",
+          "origTitle": "タニグチリウイチの「2026年 年間ベストアニメTOP10」 オリジナリティが光る1年",
+          "summary": "资深批评家谷口隆一系统盘点2026年日本动画生态。在大型IP漫改与高度工业化模板垄断市场的当下，本年度榜首《花绿青拂晓之日》等作品突显了纯粹视听语言的叛逆反扑。评论尖锐指涉了原画色彩表现力对单调叙事的拯救，呼吁产业从对既有文本的病态依附中抽身，重新唤醒独立原创动画的形构力与先锋锐气。",
+          "url": "https://realsound.jp/movie/2026/12/post-2627172.html"
+        },
+        {
+          "tag": "动画生产论",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "“若以此为足，我便不再画动画”：德野雄二的决绝与生成式AI危机",
+          "origTitle": "‘Jujutsu Kaisen,’ ‘One Piece’ Director Yuji Tokuno Says He’ll Stop Making Anime If Fans Keep Making AI Adaptations",
+          "summary": "执导《咒术回战》《海贼王》等作的德野雄二就社交平台蔓延的AI漫改风潮发出断然抗议，引发业界对作画灵魂的本体论论争。德野的抗辩直击技术拜物教的要害：动画不仅是运动图像的平滑插值，更是原画师肉身耗费与情感投射的不可替代性痕迹。当受众满足于剥离肉身痛苦的算法拟像，手绘劳动的尊严遭遇空前剥夺。",
+          "url": "https://www.cartoonbrew.com/artificial-intelligence/director-yuji-tokuno-slams-genai-manga-adaptations-270905.html"
+        },
+        {
+          "tag": "少女漫画批评",
+          "source": "Anime Feminist · 动画文化批评",
+          "lang": "en",
+          "zhTitle": "怪诞肉身与女性创伤：犬木加奈子的少女恐怖美学考古",
+          "origTitle": "The Queen of Shojo Horror: Kanako Inuki",
+          "summary": "相比伊藤润二与楳图一雄的显赫声名，犬木加奈子在少女恐怖漫画谱系中的激进性常遭低估。本文从女性主义批评切入，重访犬木笔下畸变躯体、校园霸凌与精神异化的互构关系。其画风中令人战栗的怪诞与冷彻幽默，并非贩卖生理惊悚，而是将规训社会压加于少女肉身的隐秘创伤，转化为颠覆父权秩序的异形狂欢。",
+          "url": "https://www.animefeminist.com/the-queen-of-shojo-horror-kanako-inuki/"
+        }
+      ]
+    },
+    {
       "issue": "第 27 期",
       "date": "2026-12-25",
       "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
