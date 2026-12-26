@@ -2,6 +2,71 @@
   "maxIssues": 30,
   "issues": [
     {
+      "issue": "第 29 期",
+      "date": "2026-12-27",
+      "editorNote": "岁末年终，我们在技术加速与媒介断裂处驻足。本期《观象》聚焦古典哲学的当下转译、身体主权的门槛经验，并透视高达神话与手绘动画在算法时代的顽强抵抗。",
+      "quote": {
+        "text": "艺术是哲学唯一真实与永恒的工具，也是它的顶峰；艺术向哲学打开了那个至圣之所。",
+        "by": "谢林，《先验唯心论体系》"
+      },
+      "items": [
+        {
+          "tag": "学院与公共哲学",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "象牙塔外的辩驳：贾森·斯坦利论当代哲学的公共危机",
+          "origTitle": "Stanley on Philosophy Today",
+          "summary": "耶鲁哲学家贾森·斯坦利在访谈中回顾其治学生涯，反思当代哲学如何从纯粹的形式语义学转向意识形态与法西斯话语批判。文章尖锐剖析了分析哲学建制内的技术化自闭倾向，倡导哲学重返公共广场，在民主体制面临倒退的动荡时代，重新确立其作为抵抗虚无与政治欺瞒的批判性武器。",
+          "url": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/"
+        },
+        {
+          "tag": "生命政治与身体",
+          "source": "Aeon Philosophy",
+          "lang": "en",
+          "zhTitle": "门槛上的见证者：导乐工作中的主权与医疗暴力",
+          "origTitle": "Doulas at the threshold",
+          "summary": "分娩是一场将母体主权与技术安全置于对立面的现代战役。作为导乐的作者从边缘视角揭示，当代产科体制将诞生转化为高度规训的风险管控程序，从而抹杀了女性的身体知觉。导乐并非医者亦非助产士，而是伫立在生命门槛处的见证者，以沉静的陪伴抵抗医疗垄断，重塑生育的肉身尊严。",
+          "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
+        },
+        {
+          "tag": "政治哲学与机器",
+          "source": "豆瓣最受欢迎书评",
+          "lang": "zh",
+          "zhTitle": "隐微写作与大模型：评施特劳斯《政治哲学史》的人工智能全译",
+          "origTitle": "【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版） (评论: History of Political Philosophy)",
+          "summary": "施特劳斯与克罗波西的经典巨著《政治哲学史》迎来AI全译实验，引发了学术界对古典解释学与机器智能的深度反思。在微言大义与隐微写作的幽暗褶皱中，算法究竟是在普及古典哲人对现代性危机的诊断，还是在扁平化语义中消解了苏格拉底式的深邃追问？这场翻译事件本身构成了当代的哲学寓言。",
+          "url": "https://book.douban.com/review/17962522/"
+        },
+        {
+          "tag": "萝卜动画与媒介谱系",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "战火重构的虚构纪年：从《RG XARX-ZERO》看高达神话的跨媒介繁殖",
+          "origTitle": "『機動戦士ガンダムRG XARX-ZERO』2027年4月よりフジテレビ系で放送 中村悠一ら出演へ",
+          "summary": "定档2027年春季的《机动战士高达RG XARX-ZERO》标志着高达系列再次将动作游戏原本逆向移植至黄金档动画空间。这一企划不仅展示了日升动画在机设美学与硬派叙事上的推陈出新，更体现了UC宇宙宏大历史架构在跨媒介平台上的无限衍射，折射出御宅族对虚构年代记永恒重构的拟像渴望。",
+          "url": "https://realsound.jp/movie/2026/12/post-2629189.html"
+        },
+        {
+          "tag": "媒介考古与动画幽灵",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "废料箱中的幽灵还魂：约翰·法夫罗与《奥斯瓦尔德》的混合现实实验",
+          "origTitle": "“ディズニーの原点”が実写と2Dアニメで融合 ジョン・ファヴロー監督『オズワルド』予告編",
+          "summary": "作为米老鼠诞生前夜的失落原核，“幸运兔奥斯瓦尔德”在新剧集中以胶片手绘与真人实拍融合的形式复活。导演法夫罗借由数字技术搭建了一座跨越百年的媒介考古剧场，让被现代版权制度放逐的古典橡皮管动画亡灵，在高度逼真的物质现实中复苏，完成了一场关于动画本体论与工业记忆的深情招魂。",
+          "url": "https://realsound.jp/movie/2026/12/post-2629709.html"
+        },
+        {
+          "tag": "动画工业与手绘抵抗",
+          "source": "Cartoon Brew · 全球动画评论",
+          "lang": "en",
+          "zhTitle": "抵抗生成式黑箱：2026年终动画观察与手工艺的终局防线",
+          "origTitle": "Our 2026 Favorites; Anime’s AI Pushback; Christmas Cartoon Curiosities",
+          "summary": "在生成式人工智能激进重塑视听工业的2026年，《Cartoon Brew》年终专题记录了动画人向纯手绘与实体定格的决绝回溯。无论是独立动画节上斩获殊荣的肉身质感短片，还是日本一线作画监督对算法侵害的集体抗议，都在昭示：动画的灵魂并非无菌的数据拼接，而是错误与灵韵交织的生命痕迹。",
+          "url": "https://www.cartoonbrew.com/newsletter/our-2026-favorites-animes-ai-pushback-christmas-cartoon-curiosities-270939.html"
+        }
+      ]
+    },
+    {
       "issue": "第 28 期",
       "date": "2026-12-26",
       "editorNote": "岁末将至，技术幻象与媒介异化加速重塑感知边界。本期从具身认识论与意识湍流出发，关照动画生产一线的创作主体抗争，在算法与工业规训的夹缝中，重新确立肉身直观与批判精神的坐标。",
