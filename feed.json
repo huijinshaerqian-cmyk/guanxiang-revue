@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:38:56.118Z",
+ "generatedAt": "2026-12-27T05:39:18.007Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -146,6 +146,32 @@
    "zhExcerpt": "周末我收到了两封相关电子邮件，均来自哲学教授。其中一位分享了他建议大学采用的策略来打击学生作弊，[…]哲学写作中的人工智能生成与人工智能检测：更新出现在"
   },
   {
+   "title": "杉咲花×若葉竜也が『アンメット』続編にかける思い 「みんなとだったら乗り越えられる」",
+   "link": "https://realsound.jp/movie/2026/12/post-2629783.html",
+   "excerpt": "ドラマ『アンメット』続編で再タッグを組む杉咲花と若葉竜也の対談。過酷な現場を「天国」「地獄」と対照的に振り返り、視聴者の声に突き動かされた続編への意気込みや、新キャスト・土屋太鳳への思いを語る。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261227-unmet-02-624x468.jpeg",
+   "pubDate": "2026-12-27T03:00:06.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "長内那由多の「2026年 年間ベスト海外ドラマTOP10」 ポストピークTVの底を脱した1年",
+   "link": "https://realsound.jp/movie/2026/12/post-2629342.html",
+   "excerpt": "リアルサウンド映画部のレギュラー執筆陣が、年末まで日替わりで発表する2026年の年間ベスト企画。映画、国内ドラマ、海外ドラマ、アニメの4つのカテゴリーに分け、国内ドラマの場合は、放送・配信で発表された作品から、執筆者が",
+   "image": "",
+   "pubDate": "2026-12-27T02:30:28.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
    "title": "片岡凜が『国民クイズ』で開いた新境地 山田孝之からかけられた忘れられない言葉とは",
    "link": "https://realsound.jp/movie/2026/12/post-2629343.html",
    "excerpt": "Netflixシリーズ『国民クイズ』に出演した片岡凜のインタビュー。新境地の役作りや主演・山田孝之からかけられた温かい言葉、SNSとの向き合い方、2026年の振り返りと実写ヒロインへの抱負を語る。",
@@ -169,7 +195,7 @@
    "lang": "ja",
    "taste": 40,
    "zhTitle": "",
-   "zhExcerpt": "公开了李相日导演对将于2027年1月2日至3日在日本电视台连续两晚播出的电影《国家宝藏》的采访评论。本片根据吉田修一的同名小说改编，讲述了歌舞伎世界的光与影，以及两个为艺术奉献一生的男人的生活。"
+   "zhExcerpt": ""
   },
   {
    "title": "山田裕貴、松山ケンイチ、池松壮亮、小林虎之介らの熱演 2026年に輝いた男性俳優たち",
@@ -198,19 +224,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "倉本聰さん最後の物語 本木雅弘主演×吉岡秀隆共演『神様からの遺言』2027年春放送決定",
-   "link": "https://realsound.jp/movie/2026/12/post-2629461.html",
-   "excerpt": "脚本家・倉本聰さんが最後に執筆したテレビ朝日系ドラマプレミアム『神様からの遺言』が、2027年春に2夜連続で放送されることが決定。本木雅弘が主演を務め、吉岡秀隆が共演する。 『やすらぎの郷』（2017年／テレビ朝日）",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261227-kamisama-01.jpeg",
-   "pubDate": "2026-12-26T20:00:38.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "Merry Christmas 2026 From Around the Anime World, Part IX",
    "link": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
    "excerpt": "Featuring <i>Dragon Ball, Naruto, Digimon, Danmachi, Mega Man</i>, Yui Ogura, <i>MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves,</i> Hikaru Iida, & more!",
@@ -221,7 +234,7 @@
    "lang": "en",
    "taste": 40,
    "zhTitle": "",
-   "zhExcerpt": "包括《龙珠》、《火影忍者》、《数码宝贝》、《弹町》、《洛克人》</i>、小仓唯、《MARRIAGETOXIN》、《精灵老师的厕所在哪里？》、《饿狼传说：狼之城》、</i>饭田光等等！"
+   "zhExcerpt": ""
   },
   {
    "title": "Horror Manga Creator Hideshi Hino Dies at 80",
@@ -263,19 +276,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "『機動戦士ガンダムRG XARX-ZERO』2027年4月よりフジテレビ系で放送 中村悠一ら出演へ",
-   "link": "https://realsound.jp/movie/2026/12/post-2629189.html",
-   "excerpt": "テレビアニメ『機動戦士ガンダムRG XARX-ZERO（アレックスゼロ）』が、2027年4月よりフジテレビ系全国ネットで放送されることが決定した。 本作は、アクションゲーム『GUNDAM ROGUE ORBIT（ガン",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261225-gundam-09-312x468.jpeg",
-   "pubDate": "2026-12-26T13:30:48.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "《逃离塔科夫》第二赛季“UNTAR”之手上线，《逃离塔科夫：竞技场》0.7.0跨年版本同步更新",
    "link": "https://www.gcores.com/articles/224044",
    "excerpt": "Battlestate Games发布《逃离塔科夫》大型更新，开启第二赛季“UNTAR”之手，同时推出《逃离塔科夫：竞技场》0.7.0跨年版本更新。《逃离塔科夫》带来全新地图“尽头”及Boss“Povodyr”、新武器FAMAS及G3，以及GPS定位、弹匣相关动作动画和物品栏操作选项拓展等一系列全新游戏机制和体验优化。《竞技场》则新增登机口和52层两张全新地图，并带来基于RenderStack技术的光照优化、中心区战术地图以及七个武器的全新武器任务和涂装。 《逃离塔科夫》第二赛季 在第二赛季中，玩家将会看到，如果U",
@@ -298,17 +298,6 @@
    "taste": 60,
    "zhTitle": "动画研究：宫泽康典，当身体先动时",
    "zhExcerpt": "今天，我们介绍动画师兼评论家 yohan 的另一项研究：审视宫泽康典看似飘忽不定却始终深思熟虑的作品，他对身体和形式的抽象在当下令人兴奋，并在回顾时令人满意地契合到位。"
-  },
-  {
-   "title": "对画·《记忆管理局》导演&制片丨幸好，还有人愿意花6年时间做7集这样的动画！",
-   "link": "https://www.gcores.com/radios/224035",
-   "excerpt": "我跟书宇加上微信有一年多了。好不容易盼到开播，我跑去跟人家说恭喜。至于录节目这事儿，咱再等等，等七集全上了再聊。 结果一等就等了好久，等到这部作品的两位导演和制片人坐在我面前。 聊到最后，书宇说，他今年28岁了，坐在这儿，感觉14岁就在昨天，而在这个越来越快，越来越不确定的时代里，这场对话却意外的让一切都慢了下来。《记忆管理局》或许是这群年轻人第一部商业作品，但我却希望与他们从更早爱上动漫的那一刻聊起，聊相识，聊梦想，聊困境，聊死亡观。 或许在2026年末，这期节目是最适合为你呈现的故事吧！ 【时间轴】 � 两个爱",
-   "image": "https://image.gcores.com/fef20b8d-7f21-4e8f-837f-0beb493bcf3b-1280-1280.jpeg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-25T07:39:04.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 40
   },
   {
    "title": "【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版） (评论: History of Political Philosophy)",
@@ -496,6 +485,50 @@
    "taste": 16
   },
   {
+   "title": "《傳說對決》AIC 2026 FPL 與 TEN 決戰爭奪總決賽門票、GCS 隊伍 ANK 將於晚間迎戰勝隊",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317493",
+   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）將於泰國曼谷 IMPACT Arena 迎來最終決戰。昨日勝部決賽，GCS 最後希望 ANK Gaming（ANK）以 4：3 驚險擊敗 FPT Polytechnic（FPL），率先晉級總決賽；敗部對決則由 Tenac....",
+   "image": "",
+   "pubDate": "2026-12-27T03:33:43.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《碧蓝航线》2026港区冬日快闪圆满收官 线上精彩活动喜迎新年！",
+   "link": "https://www.gcores.com/articles/224049",
+   "excerpt": "今日（12月27日)，《碧蓝航线》2026港区冬日快闪广州站正式迎来最后一天活动日。从12月18日至20日的上海站，再到12月25日至27日的广州站，这场迎接新年的《碧蓝航线》线下盛会，既让指挥官在现实中与喜爱的角色相遇，更与线上年末版本的精彩内容遥相呼应，共同构筑了一场冬日里的暖心狂欢。 羊城收官，广州站快闪延续冬日温情 作为2026冬日快闪的收官站，《碧蓝航线》冬日快闪广州站自本周五起在地王广场（较场西路店）B3层中庭举办。活动采用自由参观的模式，无需预约即可入场，吸引了大量本地及周边的指挥官前来打卡。 临近元",
+   "image": "https://image.gcores.com/b220cabd46a290ee5bbcd8e7d1314b6c-700-391.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-27T02:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "【《UNBEATABLE》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
+   "link": "https://www.gcores.com/articles/223780",
+   "excerpt": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址： 【12月27日】 <《UNBEATABLE》> 【12月26日】 <《死亡循环》> 【12月25日】 <《星之海：日落版》> 【12月24日】 <《Fortune Seller》> 【12月23日】 <《抓抓地牢》免费领> 【12月22日】 <《我在地府打麻将》免费领> 【",
+   "image": "https://image.gcores.com/fe7bf6f8e49d331df2a68b34cd792a37-1600-900.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-27T00:45:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "未来，迷茫，选择，和自我 (评论: 蜂蜜与四叶草)",
+   "link": "https://movie.douban.com/review/17973831/",
+   "excerpt": "Sincerely评论: 蜂蜜与四叶草 (https://movie.douban.com/subject/1770547/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \" \\u5e76\\u4e0d\\u662f...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2509581855.jpg",
+   "pubDate": "2026-12-27T00:16:42.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "《傳說對決》AIC 2026 四強賽上演泰國 RPL 賽區內戰、TEN 4：1 逆轉 BRU 明日敗部決賽迎戰 FPL",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=317492",
    "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事於泰國曼谷 IMPACT Arena 進行。今日第二場敗部對決由泰國 RPL 賽區內戰，RPL 冬季賽冠軍 Buriram United Esports（BRU）迎戰 Tenacity（TEN），勝者將晉級敗部決賽，敗者則確定以第四名作收....",
@@ -507,9 +540,9 @@
    "taste": 0
   },
   {
-   "title": "稳中向好，核周报 12.26",
+   "title": "最后一期，核周报 12.26",
    "link": "https://www.gcores.com/radios/223718",
-   "excerpt": "本期时间轴制作：西楼 本周要闻：《2026 年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。",
+   "excerpt": "本期时间轴制作：西楼 本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。",
    "image": "https://image.gcores.com/34fa26a2b193c08b6608cc7c3f632eac-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
    "pubDate": "2026-12-26T15:00:00.000Z",
    "source": "机核 GCORES",
@@ -525,6 +558,17 @@
    "pubDate": "2026-12-26T12:00:01.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《沙丘3》IMAX：救世主的宿命終章，沙漠中的暴君輓歌 (评论: 沙丘3)",
+   "link": "https://movie.douban.com/review/17973005/",
+   "excerpt": "Puff评论: 沙丘3 (https://movie.douban.com/subject/36787273/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937021716.jpg",
+   "pubDate": "2026-12-26T10:40:20.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -573,17 +617,6 @@
    "taste": 0
   },
   {
-   "title": "【《死亡循环》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-   "link": "https://www.gcores.com/articles/223780",
-   "excerpt": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址： 【12月26日】 <《死亡循环》> 【12月25日】 <《星之海：日落版》> 【12月24日】 <《Fortune Seller》> 【12月23日】 <《抓抓地牢》免费领> 【12月22日】 <《我在地府打麻将》免费领> 【12月21日】 <《守墓人》免费领> 【12月2",
-   "image": "https://image.gcores.com/fe7bf6f8e49d331df2a68b34cd792a37-1600-900.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-26T00:45:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "HBO版《哈利·波特》能成为现象级作品吗？我翻了六个国家的评论区，发现了一件更有意思的事 (评论: 哈利·波特与魔法石)",
    "link": "https://movie.douban.com/review/17972276/",
    "excerpt": "Walküre评论: 哈利·波特与魔法石 (https://movie.douban.com/subject/36343738/) 评价: 还行 {\"blocks\":[{\"key\":\"17rju\",\"text\":\"圣诞节，花了两个多小时，把HBO版《哈利·波特》的前两集看完了。\",\"type\":\"unstyled\",\"dep...",
@@ -595,24 +628,13 @@
    "taste": 0
   },
   {
-   "title": "如今的tv已经退化到失去塑料CGI就失去所有想象力了吗？ (评论: 哈利·波特与魔法石)",
-   "link": "https://movie.douban.com/review/17972174/",
-   "excerpt": "marcL评论: 哈利·波特与魔法石 (https://movie.douban.com/subject/36343738/) 评价: 较差 {\"entityMap\": {\"0\": {\"type\": \"SUBJECT\", \"data\": {\"caption\": \"\", \"url\": \"...",
+   "title": "鹅厂氵君太恶心了 (评论: 哈利·波特与魔法石)",
+   "link": "https://movie.douban.com/review/17972275/",
+   "excerpt": "平凡摆烂评论: 哈利·波特与魔法石 (https://movie.douban.com/subject/36343738/) 评价: 很差 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\\u6211\\u8fd9\\...",
    "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938305183.jpg",
-   "pubDate": "2026-12-25T17:13:10.000Z",
+   "pubDate": "2026-12-25T23:33:39.000Z",
    "source": "豆瓣影评",
    "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《傳說對決》AIC 2026 GCS 最後希望 ANK 賽前訪談 分享團隊磨合轉變與迎戰強敵備戰狀態",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317488",
-   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事於泰國曼谷 IMPACT Arena 進行。GCS 賽區夏季賽冠軍 ANK Gaming（ANK）是 GCS 唯一挺進四強的隊伍，瑞士輪以 7:0 零失局晉級，淘汰賽再先後擊敗 Tenacity（TEN）與 BOOM Esports（B....",
-   "image": "",
-   "pubDate": "2026-12-25T16:50:16.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
    "lang": "zh",
    "taste": 0
   },
@@ -672,17 +694,6 @@
    "taste": 0
   },
   {
-   "title": "历史事实与政治想象——韩国电影《暗杀者们》的史实考证 (评论: 暗杀者们)",
-   "link": "https://movie.douban.com/review/17970894/",
-   "excerpt": "琛评论: 暗杀者们 (https://movie.douban.com/subject/36733255/) 评价: 很差 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935065014.jpg",
-   "pubDate": "2026-12-24T19:09:07.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "从拉黑读者到刷好评——中华书局的各种蜜汁操作（兼谈三全本《三国志》之始末） (评论: 三国志)",
    "link": "https://book.douban.com/review/17965368/",
    "excerpt": "momo评论: 三国志 (https://book.douban.com/subject/38651754/) 评价: 很差 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
@@ -723,17 +734,6 @@
    "pubDate": "2026-12-24T16:00:00.000Z",
    "source": "游研社",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "首部女频无限流！！这不得无限溺爱啊 (评论: 明日乐园)",
-   "link": "https://movie.douban.com/review/17970651/",
-   "excerpt": "akalin评论: 明日乐园 (https://movie.douban.com/subject/36449422/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938529886.jpg",
-   "pubDate": "2026-12-24T14:53:43.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
