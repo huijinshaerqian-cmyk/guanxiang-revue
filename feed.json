@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:39:18.007Z",
+ "generatedAt": "2026-12-27T13:09:23.543Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
   {
@@ -146,6 +146,58 @@
    "zhExcerpt": "周末我收到了两封相关电子邮件，均来自哲学教授。其中一位分享了他建议大学采用的策略来打击学生作弊，[…]哲学写作中的人工智能生成与人工智能检测：更新出现在"
   },
   {
+   "title": "平岩紙×山口馬木也×田中麗奈、芦田愛菜主演ドラマ『南田南弁護士は天才肌』クランクアップ",
+   "link": "https://realsound.jp/movie/2026/12/post-2630015.html",
+   "excerpt": "12月28日に最終話を迎える芦田愛菜主演ドラマ『南田南弁護士は天才肌』（カンテレ・フジテレビ系）に出演している平岩紙、山口馬木也、田中麗奈がクランクアップを迎え、コメントが寄せられた。 本作は、自閉スペクトラム症の新",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261227-minamidaminami-02.jpeg",
+   "pubDate": "2026-12-27T10:00:58.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "平井和神×山口真希也×田中丽奈、芦田真菜主演的电视剧《南田南律师拥有天才皮肤》正在火热进行中",
+   "zhExcerpt": "芦田真奈主演的电视剧《南田南律师是天才哈达》（Kantere/富士电视台）将于 12 月 28 日完结，平岩神谷、山口真希也、田中丽奈出演，该剧的热度很高，好评不断。这项工作是关于一种新型的自闭症谱系障碍。"
+  },
+  {
+   "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
+   "excerpt": "Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime",
+   "image": "",
+   "pubDate": "2026-12-27T09:01:37.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "Millennium Family Anime 的第一个宣传视频公布了更多员工，将于 2027 年 4 月首次亮相",
+   "zhExcerpt": "安田陆也、小西克之、林恩等动漫明星"
+  },
+  {
+   "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
+   "excerpt": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday",
+   "image": "",
+   "pubDate": "2026-12-27T08:50:02.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "Blue Box 动漫迎来第三季，确认 2 名新演员",
+   "zhExcerpt": "小林佑介和小原可美周日在第二季大结局中表演"
+  },
+  {
+   "title": "荻野洋一の「2026年 年間ベスト映画TOP10」 映画とはケアである",
+   "link": "https://realsound.jp/movie/2026/12/post-2629796.html",
+   "excerpt": "リアルサウンド映画部のレギュラー執筆陣が、年末まで日替わりで発表する2026年の年間ベスト企画。映画、国内ドラマ、海外ドラマ、アニメの4つのカテゴリーに分け、映画の場合は、2026年に日本で公開・配信された作品から、執筆者が独自の観点で10作品をセレクトする。第8回の選者は、映画評論家の荻野洋一。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261227-ogino-best-02.jpeg",
+   "pubDate": "2026-12-27T08:30:16.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "荻野阳一的“2026年度十大最佳电影”电影是关怀",
+   "zhExcerpt": "2026 年最佳项目将由真声电影俱乐部的固定编剧每天公布，直至年底。分为电影、国产剧、外国剧、动漫四个类别，其中以电影为例，作者将从2026年在日本发行发行的作品中选出10部自己视角的作品。第8位获奖者是影评人荻野洋一。"
+  },
+  {
    "title": "杉咲花×若葉竜也が『アンメット』続編にかける思い 「みんなとだったら乗り越えられる」",
    "link": "https://realsound.jp/movie/2026/12/post-2629783.html",
    "excerpt": "ドラマ『アンメット』続編で再タッグを組む杉咲花と若葉竜也の対談。過酷な現場を「天国」「地獄」と対照的に振り返り、視聴者の声に突き動かされた続編への意気込みや、新キャスト・土屋太鳳への思いを語る。",
@@ -155,8 +207,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "杉咲花和若叶达也对《Unmet》续集的想法：“我们可以和大家一起克服这个问题。”",
+   "zhExcerpt": "杉咲花和若叶龙也再次合作拍摄电视剧《Unmet》续集的对话。他回顾了与“天堂”和“地狱”对比的严酷场景，并谈到了他对续集的热情，这是由观众的声音驱动的，以及他对新演员土屋太的想法。"
   },
   {
    "title": "長内那由多の「2026年 年間ベスト海外ドラマTOP10」 ポストピークTVの底を脱した1年",
@@ -168,8 +220,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "大内那由太“2026年度十大最佳外剧”后巅峰电视触底一年后",
+   "zhExcerpt": "2026 年最佳项目将由真声电影俱乐部的固定编剧每天公布，直至年底。分为电影、国产剧、外国剧、动漫四类，国产剧则从已播映的作品中选拔作家。"
   },
   {
    "title": "片岡凜が『国民クイズ』で開いた新境地 山田孝之からかけられた忘れられない言葉とは",
@@ -181,34 +233,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『国宝』李相日監督が語る吉沢亮のキャスティング理由 未公開シーン追加のTV放送にも言及",
-   "link": "https://realsound.jp/movie/2026/12/post-2629155.html",
-   "excerpt": "2027年1月2日・3日の2夜連続で日本テレビ系にて放送される映画『国宝』について、李相日監督のインタビューコメントが公開された。 吉田修一の同名小説を原作に、歌舞伎界の光と影、芸の道に人生を捧げた2人の男の生き様を",
-   "image": "",
-   "pubDate": "2026-12-26T21:00:06.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "山田裕貴、松山ケンイチ、池松壮亮、小林虎之介らの熱演 2026年に輝いた男性俳優たち",
-   "link": "https://realsound.jp/movie/2026/12/post-2629809.html",
-   "excerpt": "ときは年末。この一年を振り返る時期だ。エンタメカルチャー好きの方ならば、自分にとっての“年間ベスト”を考えたりしている頃ではないだろうか。今年も多くの映画やドラマにのめり込み、ほんの少しだけ日常を忘れたり、社会について",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261226-danseibest-04-624x468.jpeg",
-   "pubDate": "2026-12-26T20:30:01.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "片冈凛以“国民测验”开辟新天地 山田贵之对她说过哪些难忘的话？",
+   "zhExcerpt": "采访出演 Netflix 连续剧《国民测验》的片冈凛。她讲述了自己的新角色、主演山田隆之对她的好话、她如何处理 SNS、她对 2026 年的感想以及她成为真人女主角的愿望。"
   },
   {
    "title": "Merry Christmas 2026 From Around the Anime World, Part X",
@@ -220,8 +246,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "动漫世界的 2026 年圣诞快乐，第十部分",
+   "zhExcerpt": "收录有《魔女帽工作室》、《DAN DA DAN》、《Pragmata》、《Kingdom》、《勇者斗恶龙》</i>、藤卷忠俊、中田让二、心爱的无能继母、快乐加奈子的杀手生活、小玉和朋友们：内之小玉 Shirimasen ka？ 等！"
   },
   {
    "title": "Merry Christmas 2026 From Around the Anime World, Part IX",
@@ -233,8 +259,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "动漫世界的 2026 年圣诞快乐，第九部分",
+   "zhExcerpt": "包括《龙珠》、《火影忍者》、《数码宝贝》、《弹町》、《洛克人》</i>、小仓唯、《MARRIAGETOXIN》、《精灵老师的厕所在哪里？》、《饿狼传说：狼之城》、</i>饭田光等等！"
   },
   {
    "title": "Horror Manga Creator Hideshi Hino Dies at 80",
@@ -246,34 +272,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
-   "link": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
-   "excerpt": "Nia Liston has achieved everything she can in the country of Altoire. She must leave her home to find greater challenges, so she decides to take on an entire country.",
-   "image": "",
-   "pubDate": "2026-12-26T17:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Merry Christmas 2026 From Around the Anime World, Part VIII",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
-   "excerpt": "Featuring <i>My Hero Academia, Fairy Tail, Beastars, Natsume's Book of Friends, Blue Exorcist, Votoms: Die Graue Hexe, Chibi Godzilla Raids Again</i>, <i>Bayonetta</i>,Visual Arts/Key, NHK, & more!",
-   "image": "",
-   "pubDate": "2026-12-26T17:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "恐怖漫画创作者日野秀志去世，享年 80 岁",
+   "zhExcerpt": "《地狱全景》、《红蛇》、《猪之镇》漫画作者被诊断患有胰腺癌"
   },
   {
    "title": "《逃离塔科夫》第二赛季“UNTAR”之手上线，《逃离塔科夫：竞技场》0.7.0跨年版本同步更新",
@@ -474,6 +474,94 @@
    "taste": 16
   },
   {
+   "title": "《傳說對決》AIC 2026 總決賽登場 現場進行 Valor Awards 頒獎典禮表彰選手、戰隊、主播賽評與創作者",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317498",
+   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）總決賽前，官方於泰國曼谷 IMPACT Arena 舉行 Valor Awards 頒獎典禮，表彰《傳說對決》十年來的選手、戰隊、主播賽評與創作者，並穿插 TH Orchestra、4EVE、ATLAS、UPRIZE，以及 A1J、WONDERF....",
+   "image": "",
+   "pubDate": "2026-12-27T11:59:44.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《勝利女神：妮姬》全新妮姬「桃樂絲：女神」亮相 預告全新的聯動任務即將到來",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317497",
+   "excerpt": "由 Level Infinite 與 SHIFT UP 聯手開發的美少女槍戰動作遊戲《勝利女神：妮姬》（PC／iOS／Android）宣布，現已於【妮姬年末 SP 生放送】公開全新 SSR 妮姬「桃樂絲：女神」等最新情報，同步預告將展開全新聯動。 【妮姬年末 SP 生放送】 ....",
+   "image": "",
+   "pubDate": "2026-12-27T11:30:15.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《科隆在场》先导预告：大环境变了，好游戏该怎么做？",
+   "link": "https://www.gcores.com/videos/224067",
+   "excerpt": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？ 2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队的真实对话。 从独树一帜的美术表达、玩法深度与门槛的权衡，到长线运营与社区陪伴，在喧嚣的展台之外，他们各自给出了怎样的答案？ 机核出品行业纪录片《科隆在场》正片",
+   "image": "https://image.gcores.com/be589adb0318e3733c00dac3d1ed20d4-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-27T10:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《SD 鋼彈 G 世代 永恆》釋出 UR「命運鋼彈 (EX)」「異端鋼彈紅色機改 (EX)」等機體再登場預告",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317496",
+   "excerpt": "Bandai Namco Entertainment Inc. 旗下 App Store、Google Play 專用智慧型手機遊戲《SD 鋼彈 G 世代 永恆》宣布，現已釋出 12/31 (JST) 單位 UR「命運鋼彈 (EX)」／UR「真‧飛鳥」、UR「異端鋼彈紅色機改 (EX)」／UR「羅‧裘爾」、UR「....",
+   "image": "",
+   "pubDate": "2026-12-27T08:47:54.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《傳說對決》AIC 2026 敗部決賽 TEN 4：3 擊敗 FPL、晚間冠軍賽將迎戰 GCS 隊伍 ANK",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317495",
+   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）於泰國曼谷 IMPACT Arena 進行敗部決賽，由 FPT Polytechnic（FPL）迎戰 Tenacity（TEN），勝者將晉級總決賽，敗者則以第三名作收。 這....",
+   "image": "",
+   "pubDate": "2026-12-27T08:13:12.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "斯特凡·德洛姆评《人皮客栈》 (评论: 人皮客栈)",
+   "link": "https://movie.douban.com/review/17974245/",
+   "excerpt": "Dcaaaaaaa评论: 人皮客栈 (https://movie.douban.com/subject/1456197/) 评价: 推荐 {\"blocks\":[{\"key\":\"frj7c\",\"text\":\"《电影手册》第 610 期（2006 年 3 月）｜Cahier critique / Notes sur les autres films，第 40 页\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRan...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p456628694.jpg",
+   "pubDate": "2026-12-27T07:19:54.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "细数复联五之罪 (评论: 复仇者联盟5)",
+   "link": "https://movie.douban.com/review/17974203/",
+   "excerpt": "JOKER评论: 复仇者联盟5 (https://movie.douban.com/subject/36011202/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936595686.jpg",
+   "pubDate": "2026-12-27T06:53:46.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《勝利女神：妮姬》PC 版啟動器出現部分功能使用網域異常情形 官方已展開資安檢查",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317494",
+   "excerpt": "由 Level Infinite 與 SHIFT UP 聯手開發的美少女槍戰動作遊戲《勝利女神：妮姬》（PC／iOS／Android）今（27）日針對 PC 版啟動器部分功能所使用的網域發布公告，表示經確認，其中一個網域目前不在官方管理範圍內，團隊已展開進一步資安檢查，並採取措施阻止 PC 版啟動器連線至該網域....",
+   "image": "",
+   "pubDate": "2026-12-27T06:09:17.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "绫辻行人，生日快乐！ (评论: 咚咚吊桥，坠落)",
    "link": "https://book.douban.com/review/17968383/",
    "excerpt": "新星出版社评论: 咚咚吊桥，坠落 (https://book.douban.com/subject/38176014/) 评价: 力荐 {\"blocks\":[{\"key\":\"335s6\",\"text\":\"周一和我们设计师说：“周三是绫辻行人老师的生日，想求做一张生日贺图！”当然，我的感叹号在设计师身上，变成了一个沉重的“唉”。昨天问他进度的时候，他显...",
@@ -483,17 +571,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "《傳說對決》AIC 2026 FPL 與 TEN 決戰爭奪總決賽門票、GCS 隊伍 ANK 將於晚間迎戰勝隊",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317493",
-   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）將於泰國曼谷 IMPACT Arena 迎來最終決戰。昨日勝部決賽，GCS 最後希望 ANK Gaming（ANK）以 4：3 驚險擊敗 FPT Polytechnic（FPL），率先晉級總決賽；敗部對決則由 Tenac....",
-   "image": "",
-   "pubDate": "2026-12-27T03:33:43.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "《碧蓝航线》2026港区冬日快闪圆满收官 线上精彩活动喜迎新年！",
@@ -529,57 +606,13 @@
    "taste": 0
   },
   {
-   "title": "《傳說對決》AIC 2026 四強賽上演泰國 RPL 賽區內戰、TEN 4：1 逆轉 BRU 明日敗部決賽迎戰 FPL",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317492",
-   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事於泰國曼谷 IMPACT Arena 進行。今日第二場敗部對決由泰國 RPL 賽區內戰，RPL 冬季賽冠軍 Buriram United Esports（BRU）迎戰 Tenacity（TEN），勝者將晉級敗部決賽，敗者則確定以第四名作收....",
-   "image": "",
-   "pubDate": "2026-12-26T15:05:09.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "最后一期，核周报 12.26",
    "link": "https://www.gcores.com/radios/223718",
    "excerpt": "本期时间轴制作：西楼 本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。",
-   "image": "https://image.gcores.com/34fa26a2b193c08b6608cc7c3f632eac-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "image": "https://image.gcores.com/051d080832980c2744d7883c68ef999e-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
    "pubDate": "2026-12-26T15:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "【電玩瘋】手機週報《怪物必須死》、《雨過天晴少女》與《異人之下》等遊戲",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317491",
-   "excerpt": "巴哈姆特電玩瘋本週介紹共 10 款手機遊戲，包含 1-5 人遊玩的回合制桌遊《龍焰魔法鎮》登上手機平台、像素風格的類倖存者遊戲《晶靈小隊 Shard Squad》、敘事冒險遊戲《Ghost on the Shore mobile》、無厘頭的物理動作遊戲《喵喵雪崩！》、推出《弓箭傳說》和《噠噠特攻》等遊戲的 HA....",
-   "image": "",
-   "pubDate": "2026-12-26T12:00:01.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《沙丘3》IMAX：救世主的宿命終章，沙漠中的暴君輓歌 (评论: 沙丘3)",
-   "link": "https://movie.douban.com/review/17973005/",
-   "excerpt": "Puff评论: 沙丘3 (https://movie.douban.com/subject/36787273/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937021716.jpg",
-   "pubDate": "2026-12-26T10:40:20.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《傳說對決》AIC 2026 四強賽 GCS 最後希望 ANK 4：3 力退 FPL 成功晉級總決賽",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317490",
-   "excerpt": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事於泰國曼谷 IMPACT Arena 進行。GCS 賽區夏季賽冠軍 ANK Gaming（ANK）是 GCS 唯一挺進四強的隊伍，而他們在今日於勝部決賽（BO7）迎戰越南 AOG 賽區代表 FPT Polytechnic（FPL）；同日，泰....",
-   "image": "",
-   "pubDate": "2026-12-26T10:09:16.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
    "lang": "zh",
    "taste": 0
   },
@@ -593,17 +626,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "《傳說對決》公開 2027 年賽事規劃 將舉辦全新賽事並參加東南亞運動會、邀請《王者榮耀》國際版戰隊同台競技",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317489",
-   "excerpt": "今日於 AIC 國際錦標賽（AoV International Championship，AIC）總決賽曼谷開幕日，揭曉《傳說對決》2027 電競藍圖。此次公告，接續在長達一年、由社群共同參與的十週年慶祝活動之後發布，為《Garena 傳說對決》電競揭開全新篇章。 官方表示，《Garena....",
-   "image": "",
-   "pubDate": "2026-12-26T05:17:36.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "为什么没人做这些神作的重制版？【视频播客 音频版】",
@@ -639,6 +661,17 @@
    "taste": 0
   },
   {
+   "title": "世界观展开出大问题，不要假设观众看过小说电影 (评论: 哈利·波特与魔法石)",
+   "link": "https://movie.douban.com/review/17972250/",
+   "excerpt": "Symmet评论: 哈利·波特与魔法石 (https://movie.douban.com/subject/36343738/) 评价: 还行 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u71ac\\u591c\\u770b\\u4...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938305183.jpg",
+   "pubDate": "2026-12-25T20:06:00.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "仙剑4这下真的要卖爆了……",
    "link": "https://www.gcores.com/videos/224019",
    "excerpt": "我们前几天去参加了仙剑奇侠传4寻仙之旅线下展会，见到了许许多多的系列热情粉丝……",
@@ -661,33 +694,11 @@
    "taste": 0
   },
   {
-   "title": "完美！！！ (评论: 哈利·波特与魔法石)",
-   "link": "https://movie.douban.com/review/17971695/",
-   "excerpt": "4⃣ 7⃣评论: 哈利·波特与魔法石 (https://movie.douban.com/subject/36343738/) 评价: 力荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u8e72\\u5230\\u4e24\\u7...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938305183.jpg",
-   "pubDate": "2026-12-25T11:26:23.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "任天堂成为AI图像识别技术公司PUX多数股东",
    "link": "https://www.gcores.com/articles/223984",
    "excerpt": "任天堂近日宣布，拟将擅长 AI 图像识别技术的软件开发公司 PUX 纳入合并报表，并与 Morpho 签订股份转让协议。 若各项条件得到满足，任天堂计划于2027年4月1日以2.1亿日元收购 Morpho 持有的全部374股 PUX 股份。交易完成后，任天堂的持股比例将从49.22%升至70%，松下控股持有剩余30%的股份。任天堂表示，希望借此巩固集团的软件开发基础，进一步加强技术研发能力。 PUX 于2012年通过松下的内部创业计划成立，主要开发能检测和识别人脸、人体及各类物体的 AI 图像识别技术。据松下201",
    "image": "https://image.gcores.com/ccd37c6adee556ab5ba4e2fa8e19877d-1280-720.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
    "pubDate": "2026-12-25T10:22:47.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "在QQ群里搬波澜壮阔的屎，在现实里茫然无措地快乐，录音笔VOL.855",
-   "link": "https://www.gcores.com/radios/223970",
-   "excerpt": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
-   "image": "https://image.gcores.com/20a24d327b33439168b360323a222d59-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-25T09:42:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
    "lang": "zh",
@@ -764,17 +775,6 @@
    "zhExcerpt": "每个人都会权衡风险，无论是微不足道的风险还是改变生活的风险。这是一种更好的方法来理解什么是风险 - 作者：Duncan Pritchard 在 Aeon 上阅读"
   },
   {
-   "title": "“我们信任影像”（In Image We Trust）：霍尔·哈特利对话让‑吕克·戈达尔 (评论: 戈达尔/戈达尔：十二月的自画像)",
-   "link": "https://movie.douban.com/review/17970052/",
-   "excerpt": "Dcaaaaaaa评论: 戈达尔/戈达尔：十二月的自画像 (https://movie.douban.com/subject/1401589/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"LINK\", \"data\": {\"url\": \"https://cinemagoda...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2171340293.jpg",
-   "pubDate": "2026-12-24T08:17:43.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异 (评论: 论无能)",
    "link": "https://book.douban.com/review/17964180/",
    "excerpt": "天然作用子结构评论: 论无能 (https://book.douban.com/subject/37511275/) 评价: 力荐 {\"blocks\":[{\"key\":\"fh3lv\",\"text\":\"意大利差异是一群在术语和基本模型上差异极小的思想家。它的最简状态如下：世界上的任何个体都具有潜能，但与亚里士多德的经典模式不同，这一潜能不会随着个体的实现而耗尽。相反，这一潜能永远是饱满的，与其实现相分离的。在这个意义上，不能说“个体无非是它...",
@@ -832,17 +832,6 @@
    "taste": 16
   },
   {
-   "title": "今年读过最好的唐史著作，《暗涌》如何揭开唐代政治的秘密？ (评论: 暗涌)",
-   "link": "https://book.douban.com/review/17953622/",
-   "excerpt": "努力学习的某喵评论: 暗涌 (https://book.douban.com/subject/39011887/) 评价: 力荐 {\"blocks\":[{\"key\":\"5ka9a\",\"text\":\"（转自本人公众号推文，包含书中案例的推荐参见各平台视频）\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyle...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35726003.jpg",
-   "pubDate": "2026-12-14T09:29:21.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
    "title": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
    "link": "https://fullfrontal.moe/oshi-no-ko/",
    "excerpt": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
@@ -854,6 +843,17 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+  },
+  {
+   "title": "今年读过最好的唐史著作，《暗涌》如何揭开唐代政治的秘密？ (评论: 暗涌)",
+   "link": "https://book.douban.com/review/17953622/",
+   "excerpt": "努力学习的某喵评论: 暗涌 (https://book.douban.com/subject/39011887/) 评价: 力荐 {\"blocks\":[{\"key\":\"5ka9a\",\"text\":\"（转自本人公众号推文，包含书中案例的推荐参见各平台视频）\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyle...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35726003.jpg",
+   "pubDate": "2026-12-14T09:29:21.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   }
  ]
 }
