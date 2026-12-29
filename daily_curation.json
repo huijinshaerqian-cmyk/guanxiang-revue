@@ -3,6 +3,71 @@
   "issues": [
     {
       "issue": "第 31 期",
+      "date": "2026-12-30",
+      "editorNote": "年终将至，我们在形而上学与表象视界之间驻足。本期穿梭于现象学的他者危机、侦探叙事的罪责哲学，与东亚影像、类型奇观的镜像裂痕，勾勒当代精神图景。",
+      "quote": {
+        "text": "精神向外投射其自身，而在影像的否定性中，意识才真正认领了自身的主体性。",
+        "by": "黑格尔《精神现象学》"
+      },
+      "items": [
+        {
+          "tag": "现象学解构",
+          "source": "豆瓣最受欢迎书评",
+          "lang": "zh",
+          "zhTitle": "险象环生的胡塞尔：德里达《从同者到他者》中的交互主体性危机",
+          "origTitle": "德里达：险象环生的胡塞尔《第五沉思》（译） (评论: Du même à l'autre)",
+          "summary": "德里达在1963年对胡塞尔《第五沉思》的研读，精准击中了先验现象学中最脆弱的命题：自我如何通过“结对”与“同感”通达他者。当笛卡尔式的唯我论试图包容外在性时，德里达揭示了其中不可还原的延异与裂隙，为后结构主义对主体的解构埋下了深沉的伏笔。",
+          "url": "https://book.douban.com/review/17976970/"
+        },
+        {
+          "tag": "罪责法哲学",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "麦格雷探案中的罪与罚：一种法理学与同情伦理的折射",
+          "origTitle": "Crime and Punishment in Maigret",
+          "summary": "借由比利时作家西默农笔下的麦格雷探长，本文展开了一场关于罪责认定、司法惩戒与道德原谅的哲学沉思。麦格雷并非纯粹的逻辑演绎机器，而是凝视人性灰度、制度缝隙与社会创伤的观测者，展现出康德式义务论与黑格尔式法哲学在日常生活惩戒实践中的深层冲突。",
+          "url": "https://blog.apaonline.org/2026/12/24/crime-and-punishment-in-maigret/"
+        },
+        {
+          "tag": "认识论批判",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "公共空间中的“认识论混蛋”：智识特权与他者遮蔽",
+          "origTitle": "Reflections on “Epistemic Assholes”",
+          "summary": "文章从长途通勤中的偶遇切入，生动剖析了当代知识互动中的“认识论傲慢”现象。当个体自命为真理的天然垄断者时，交往理性便退化为主观唯我论的暴力输出。作者借助知识论与道德哲学的交汇视角，反思如何重构具备智识谦逊与倾听维度的真诚公共交往。",
+          "url": "https://blog.apaonline.org/2026/12/29/reflections-on-epistemic-assholes/"
+        },
+        {
+          "tag": "动画世界建构",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "架空纪元的遁入与栖居：流媒体时代奇幻动画的逃逸美学",
+          "origTitle": "正月休みはファンタジー世界へ！ エンタメライターが選ぶPrime Videoで観たいアニメ4選",
+          "summary": "以年末流媒体甄选的奇幻动画为切口，文章探讨了当代观众如何通过二次元异世界构建心理避难所。评析跳脱出简单的宅文化消费叙事，深入考察画格分镜中的环境沉浸感与日常细节描摹，追问奇幻造梦术如何在祛魅的世界中重构神话经验与集体情感慰藉。",
+          "url": "https://realsound.jp/movie/2026/12/post-2631470.html"
+        },
+        {
+          "tag": "影像批评前沿",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "女性新锐作者与视线重塑：児玉美月的2026年度电影观察",
+          "origTitle": "児玉美月の「2026年 年間ベスト映画TOP10」 今後に期待したい女性新人監督が台頭",
+          "summary": "日本影评人児玉美月通过梳理2026年独立影像与跨媒介作品，着重剖析了女性青年导演在镜头语言上的激进革新。文章探讨了身体经验、亲密关系与空间权力的微观重构，展现新一代电影作者如何打破男性凝视的叙事惯性，在光影胶片中开辟全新感觉结构的可能。",
+          "url": "https://realsound.jp/movie/2026/12/post-2631035.html"
+        },
+        {
+          "tag": "超英谱系反思",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "平庸恶德与遗产迷思：《末日浩劫》的叙事症候与神话解构",
+          "origTitle": "『アベンジャーズ／ドゥームズデイ』賛否両論の理由とは ルッソ兄弟の真の狙いを読み解く",
+          "summary": "针对商业巨制《复仇者联盟：毁灭日》引发的两极评价，本文展开了意识形态与类型批评。作者指出该片对旧有经典遗产的过度索取暴露出超级英雄神话的穷途，而反派杜姆的“怨恨”与责任推诿则精准映射了晚期资本主义现实中的政治犬儒，构成了绝妙的时代切片。",
+          "url": "https://realsound.jp/movie/2026/12/post-2630454.html"
+        }
+      ]
+    },
+    {
+      "issue": "第 31 期",
       "date": "2026-12-29",
       "editorNote": "岁末年终，我们在历史哲学的末法预言与制度疲敝中打捞理性审思；又在动画图层的秩序断裂与影像连映中，重新凝视虚构主体对感性经验的狂暴重塑。",
       "quote": {
@@ -1883,61 +1948,6 @@
           "origTitle": "One Last Thing About Sekiro: No Defeat [Aichi Nagoya International Animation Film Festival 2025]",
           "summary": "帖子《只狼的最后一件事：不败》[爱知名古屋国际动画电影节 2025] 首先出现在 fullfrontal.moe 上。",
           "url": "https://fullfrontal.moe/sekiro/"
-        }
-      ]
-    },
-    {
-      "issue": "第 02 期",
-      "date": "2026-11-30",
-      "editorNote": "本期《观象》聚焦于德国观念论的文本脉络与当代欧陆哲学的回响，同时深入日本动画的最前沿作画现场与大师访谈，在思辨与视听的张力中探寻影像的本质。",
-      "items": [
-        {
-          "tag": "德国观念论 · 经典文献",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "zhTitle": "德国属地哲学评论集（1668-1799）第三卷",
-          "origTitle": "New release: L. A. Macor (ed.), &#8220;Philosophical Reviews in German Territories (1668-1799) (Vol.III)&#8221; (Firenze University Press, 2026)",
-          "summary": "本书精选并结集了近代早期至18世纪末德国哲学腹地的珍贵文献与批判书评。它不仅全景式地展现了康德前批判时期及德国启蒙运动的复杂思想光谱，更为我们重新理解现代主体性确立前夜的哲学论争提供了不可替代的文本基石。",
-          "url": "https://www.hegelpd.it/new-release-l-a-macor-ed-philosophical-reviews-in-german-territories-1668-1799-volume-iii-firenze-university-press-2026/"
-        },
-        {
-          "tag": "费希特研究 · 时代诊断",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "zhTitle": "Workshop: &#8220;Was ist eine zeitgemäße Auseinandersetzung mit Fichtes „Grundzügen des gegenwärtigen Zeitalters“?&#8221; (Jena, 26-27 November)",
-          "origTitle": "Workshop: &#8220;Was ist eine zeitgemäße Auseinandersetzung mit Fichtes „Grundzügen des gegenwärtigen Zeitalters“?&#8221; (Jena, 26-27 November)",
-          "summary": "当我们在今天重新审视费希特的《当代时代的根本特征》时，意味着什么？本文深入探讨了费希特对自身时代的激进诊断，并试图在当代政治与文化危机的语境下，唤醒其关于绝对自由与道德唤召的哲学批判潜能。",
-          "url": "https://www.hegelpd.it/workshop-was-ist-eine-zeitgemase-auseinandersetzung-mit-fichtes-grundzugen-des-gegenwartigen-zeitalters-jena-26-27-november/"
-        },
-        {
-          "tag": "动画美学 · 剧场版批评",
-          "source": "Sakuga Blog · 日本动画作画批评",
-          "zhTitle": "Shingo Natsume&#8217;s Ghost And Madoka Magica: Walpurgisnacht Rising Shake Up The Status Quo For High-Profile Theatrical Anime",
-          "origTitle": "Shingo Natsume&#8217;s Ghost And Madoka Magica: Walpurgisnacht Rising Shake Up The Status Quo For High-Profile Theatrical Anime",
-          "summary": "夏目真悟的新作与《魔法少女小圆：魔女之夜回旋曲》正彻底打破当代商业动画剧场版的保守惯例。文章深度剖析了这些高瞩目作品如何拒绝沦为单纯的粉丝向敷衍改编，而是通过先锋的动画语言开辟出全新的叙事空间与美学可能。",
-          "url": "https://blog.sakugabooru.com/2026/10/31/ghost-madoka-walpurgisnacht-rising/"
-        },
-        {
-          "tag": "御宅文化 · 监督深度访谈",
-          "source": "Sakuga Blog · 日本动画作画批评",
-          "zhTitle": "Shiboyugi: Playing Death Games To Put Food On The Table And Souta Ueno&#8217;s Deranged World",
-          "origTitle": "Shiboyugi: Playing Death Games To Put Food On The Table And Souta Ueno&#8217;s Deranged World",
-          "summary": "作为当今商业动画界最激进的新星之一，上野壮大在其作品《死地游戏》中将法国印象主义与现代先锋电影的异质美学熔于一炉。本文剖析了其如何通过颠覆性的视听实验，精准映射出当代边缘少女在极端机制下的破碎心理与精神狂态。",
-          "url": "https://blog.sakugabooru.com/2026/04/10/shiboyugi-souta-ueno/"
-        },
-        {
-          "tag": "作画批评 · 影像本体",
-          "source": "Sakuga Blog · 日本动画作画批评",
-          "zhTitle": "Chainsaw Man: Reze Arc &#8211; The Movie Of The Moment",
-          "origTitle": "Chainsaw Man: Reze Arc &#8211; The Movie Of The Moment",
-          "summary": "备受瞩目的《电锯人 蕾塞篇》剧场版绝非仅仅是一场感官狂欢。文章犀利指出，该片将当前高端商业动画的制作方法论推向了荒诞极致的巅峰，堪称捕捉这个时代焦虑症候与影像制造逻辑的最佳切片。",
-          "url": "https://blog.sakugabooru.com/2026/01/06/chainsaw-man-reze-the-movie-of-the-moment/"
-        },
-        {
-          "tag": "大师访谈 · 动画哲学",
-          "source": "Full Frontal · 动画深度访谈",
-          "zhTitle": "Ideon is the Ego’s death &#8211; Yoshiyuki Tomino Interview [Niigata International Animation Film Festival 2024]",
-          "origTitle": "Ideon is the Ego’s death &#8211; Yoshiyuki Tomino Interview [Niigata International Animation Film Festival 2024]",
-          "summary": "在新潟国际动画电影节的深度对谈中，富野由悠季抛出了“《传说巨神伊迪安》即自我（Ego）的死亡”这一震撼论断。本文记录了这位巨匠对战争、虚无与人类终极宿命的冷峻洞察，直面现代动画叙事中罕有的哲学悲剧厚度。",
-          "url": "https://fullfrontal.moe/yoshiyuki-tomino/"
         }
       ]
     }
