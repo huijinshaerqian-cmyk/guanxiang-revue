@@ -3,6 +3,71 @@
   "issues": [
     {
       "issue": "第 31 期",
+      "date": "2026-12-31",
+      "editorNote": "辞旧迎新之际，理性与幻象的张力尤甚。本期《观象》驻足于自我消解的影像深渊与技术黄昏的临界线，试图在破损的现实与激进的形式探索之间，重构批判的灵光。",
+      "quote": {
+        "text": "精神从来不是处于静止状态，它永远处于前进运动中……正是在这种渐进的瓦解中，新的世界才得以萌生。",
+        "by": "黑格尔，《精神现象学》序言"
+      },
+      "items": [
+        {
+          "tag": "政治哲学",
+          "source": "APA Blog · 美国哲学学会",
+          "lang": "en",
+          "zhTitle": "多重危机时代，我们所忍受的究竟是否算作“民主”？",
+          "origTitle": "Is This Democracy?",
+          "summary": "在深陷代议制疲劳与极化困境的当下，我们所投下的选票究竟是真正的政治主体意志，还是对制度惰性的无可奈何？本文从当代多重危机切入，剖析民主从‘激进解放承诺’向‘最小恶防御机制’蜕变的异化过程，重新追问民主之于人类共同体自我立法的本源意义。",
+          "url": "https://blog.apaonline.org/2026/12/30/is-this-democracy/"
+        },
+        {
+          "tag": "技术哲学",
+          "source": "Noema Magazine",
+          "lang": "en",
+          "zhTitle": "失控倒计时：2027年与人工知性的终局博弈",
+          "origTitle": "2027 Is Our Last Chance To Control AI",
+          "summary": "随着通用人工智能逼近自主演化的临界点，技术不再仅仅是工具理性的延伸，而正在反噬人类的主体地位。本文以敏锐的历史紧迫感敲响警钟，指出制度建构与伦理对齐已退无可退；若不能在即将来临的节点确立根本规制，人类文明或将被迫让渡理性判断的终极特权。",
+          "url": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai"
+        },
+        {
+          "tag": "生存美学",
+          "source": "豆瓣最受欢迎书评",
+          "lang": "zh",
+          "zhTitle": "孤岛筑巢与空间规训：《春天存留》中的存在主义回响",
+          "origTitle": "《春天存留》，一种人生存留 (评论: 春天存留)",
+          "summary": "远离都市核心的荒芜远郊与密集高楼，不仅是现代商品房的物理形态，更构成了囚禁女性与家庭生命的几何牢笼。评论借由对《春天存留》的精微细读，剖析了‘筑巢’背后的空间异化与情感损耗，展现出个体如何在生活断裂处捕获精神微光，以书写抵御严苛的现实严冬。",
+          "url": "https://book.douban.com/review/17967243/"
+        },
+        {
+          "tag": "影像哲学",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "自我之死与终极虚无：富野由悠季回望《传说巨神伊迪安》",
+          "origTitle": "Ideon is the Ego’s death – Yoshiyuki Tomino Interview [Niigata International Animation Film Festival 2024]",
+          "summary": "在新潟国际动画电影节的深度对谈中，富野由悠季再次直面那场席卷宇宙的毁灭惨剧。《伊迪安》不仅仅是机甲动画叙事的激进断裂，更是对现代主体性膨胀的终极清算——纯洁伊甸意识的觉醒伴随着小我意识的彻底湮灭，显影出富野在冷战阴影下对人类宿命的绝望思辨。",
+          "url": "https://fullfrontal.moe/yoshiyuki-tomino/"
+        },
+        {
+          "tag": "动画作画批评",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "打破忠实改编的锁链：夏目真悟与《魔圆》剧场版的形式革命",
+          "origTitle": "Shingo Natsume’s Ghost And Madoka Magica: Walpurgisnacht Rising Shake Up The Status Quo For High-Profile Theatrical Anime",
+          "summary": "在当代剧场版动画日益沦为安全的原作图解与商业复刻的僵局下，夏目真悟的新作与《魔法少女小圆：瓦尔普吉斯之天回》以极具自觉的作画意志悍然破局。文章细数了创作者如何重拾纯粹的动态视听语法，打破商业叙事规约，以激进的形变重构动画作为独立艺术的本体自尊。",
+          "url": "https://blog.sakugabooru.com/2026/10/31/ghost-madoka-walpurgisnacht-rising/"
+        },
+        {
+          "tag": "前卫动画批评",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "畸变边缘与印象主义视像：上野壮大《死亡游戏》的病理构图",
+          "origTitle": "Shiboyugi: Playing Death Games To Put Food On The Table And Souta Ueno’s Deranged World",
+          "summary": "作为当下日本商业动画界最具挑衅意味的青年奇才，上野壮大将法国印象派光影与现代先锋影像嫁接于剥削性的死亡游戏题材。导读聚焦其如何通过极度失谐的镜头运动与解构式肢体作画，将边缘少女的内在创伤转化为具有侵略性的视觉病理学，彻底革新了当下动画的表意边界。",
+          "url": "https://blog.sakugabooru.com/2026/04/10/shiboyugi-souta-ueno/"
+        }
+      ]
+    },
+    {
+      "issue": "第 31 期",
       "date": "2026-12-30",
       "editorNote": "年终将至，我们在形而上学与表象视界之间驻足。本期穿梭于现象学的他者危机、侦探叙事的罪责哲学，与东亚影像、类型奇观的镜像裂痕，勾勒当代精神图景。",
       "quote": {
@@ -1883,71 +1948,6 @@
           "origTitle": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
           "summary": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
           "url": "https://fullfrontal.moe/oshi-no-ko/"
-        }
-      ]
-    },
-    {
-      "issue": "第 03 期",
-      "date": "2026-12-01",
-      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
-      "quote": {
-        "text": "自然应当是可见的精神，精神应当是不可见的自然。",
-        "by": "谢林 · 《自然哲学理念》"
-      },
-      "items": [
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "APA Blog · 美国哲学学会",
-          "lang": "en",
-          "zhTitle": "最近出版的书籍聚焦：莱布尼茨的哲学论文 1677-1686",
-          "origTitle": "Recently Published Book Spotlight: Leibniz’s Philosophical Papers 1677-1686",
-          "summary": "劳埃德·斯特里克兰 (Lloyd Strickland) 是莱布尼茨哲学论文项目的项目总监和编辑。他曾任曼彻斯特城市大学哲学和思想史教授，研究莱布尼茨和早期现代哲学超过二十五年。他是十五本书的作者或编辑，",
-          "url": "https://blog.apaonline.org/2026/11/27/recently-published-book-spotlight-leibnizs-philosophical-papers-1677-1686/"
-        },
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "lang": "en",
-          "zhTitle": "ECPR 研讨会：“同意的限度：重新评估其作为政治合法性标准的作用”（6 月 1-4 日，的里雅斯特）",
-          "origTitle": "ECPR Workshop: “The Limits of Consent: Reassessing its Role as a Standard of Political Legitimacy” (1-4 June, Trieste)",
-          "summary": "我们很高兴地通知研讨会“同意的限制：重新评估其作为……标准的作用”",
-          "url": "https://www.hegelpd.it/ecpr-workshop-the-limits-of-consent-reassessing-its-role-as-a-standard-of-political-legitimacy-1-4-june-trieste/"
-        },
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "lang": "en",
-          "zhTitle": "国际研讨会：F.H. Bradley 的观点（帕多瓦，2026 年 12 月 9 日至 10 日）",
-          "origTitle": "International workshop: Perspectives on F.H. Bradley (Padova, 9-10 december 2026)",
-          "summary": "我们很高兴地宣布 F. H. Bradley 展望会议将于 2026 年 12 月 9 日至 10 日举行……",
-          "url": "https://www.hegelpd.it/international-workshop-perspectives-on-f-h-bradley-padova-9-10-december-2026/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Sakuga Blog · 日本动画作画批评",
-          "lang": "en",
-          "zhTitle": "贾杜加尔：蒙古女巫制作笔记 #07-12 – 星光灿烂的结局（暂时）",
-          "origTitle": "Jaadugar: A Witch In Mongolia Production Notes #07-12 – A Star-filled Ending (For Now)",
-          "summary": "贾杜加尔并没有只是一瘸一拐地到达球门线，让扣人心弦的叙事和仔细的文化研究来支撑它，而是反击了生产枯竭。为此，他们聚集了最豪华的主创阵容来解决最后的弧线，使其结局（目前）令人回味和充实。",
-          "url": "https://blog.sakugabooru.com/2026/09/20/jaadugar-a-witch-in-mongolia-production-notes-07-12-a-star-filled-ending-for-now/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Sakuga Blog · 日本动画作画批评",
-          "lang": "en",
-          "zhTitle": "Jaadugar：蒙古女巫制作笔记 #01-06 – 历史准确的动画与引人注目的技巧的结合",
-          "origTitle": "Jaadugar: A Witch In Mongolia Production Notes #01-06 – Historically Accurate Animation Meets Compelling Artifice",
-          "summary": "《贾杜加尔：蒙古女巫》是电视动画中在历史和文化准确性方面独一无二的努力，但也足够聪明，引入了尖锐的、富有想象力的欺骗，使故事更加引人入胜。让我们来深入了解一下如此独特的作品吧！您第一次听说《贾杜加尔：蒙古女巫》的原因很可能是：",
-          "url": "https://blog.sakugabooru.com/2026/08/07/jaadugar-production-notes-01-06/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Full Frontal · 动画深度访谈",
-          "lang": "en",
-          "zhTitle": "关于《只狼》的最后一件事：不败 [爱知名古屋国际动画电影节 2025]",
-          "origTitle": "One Last Thing About Sekiro: No Defeat [Aichi Nagoya International Animation Film Festival 2025]",
-          "summary": "帖子《只狼的最后一件事：不败》[爱知名古屋国际动画电影节 2025] 首先出现在 fullfrontal.moe 上。",
-          "url": "https://fullfrontal.moe/sekiro/"
         }
       ]
     }
