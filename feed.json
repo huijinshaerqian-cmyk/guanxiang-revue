@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:22:13.723Z",
+ "generatedAt": "2026-12-31T17:52:28.971Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
   {
@@ -64,6 +64,19 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Kai Ikarashi & Studio TRIGGER Flip the Script: Cyberpunk Edgerunners 2 Production Notes",
+   "link": "https://blog.sakugabooru.com/2026/12/31/cyberpunk-edgerunners-2-production-notes/",
+   "excerpt": "Rather than following Cyberpunk: Edgerunners‘ streamlined, easily approachable template, Kai Ikarashi and the team at TRIGGER put together a radically different sequel. Rawer, more stylistically diverse, and sharp in every sense of the word. It’s likely not th",
+   "image": "https://blog.sakugabooru.com/wp-content/uploads/2026/12/always-been-dot-meme-scaled.jpg",
+   "pubDate": "2026-12-31T16:29:06.000Z",
+   "source": "Sakuga Blog",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 60,
    "zhTitle": "",
    "zhExcerpt": ""
   },
@@ -181,15 +194,93 @@
    "taste": 45
   },
   {
-   "title": "《緋染天空》舉辦迎春 2027 特別活動 新 SS &lt;靈魂共振&gt; 桐生美也/小笠原緋雨登場",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317755",
-   "excerpt": "Wright Flyer Studios &times; Key 聯手呈現的戲劇性 RPG《緋染天空 Heaven Burns Red》將於 2026 年 12 月 31 日 (四) 23:00 起，舉辦「緋染天空迎春 2027 特別活動」，於活動期間內登入的玩家，將獲得壓歲錢 3000 個石英；還有最多 100....",
+   "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
+   "link": "https://www.animenewsnetwork.com/review/chimney-town/frozen-in-time/anime-film/.244288",
+   "excerpt": "I’m not ashamed to say I spent the last twenty minutes of this supposed children’s movie sobbing my heart out.",
    "image": "",
-   "pubDate": "2026-12-31T09:20:56.000Z",
+   "pubDate": "2026-12-31T17:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362",
+   "excerpt": "Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki",
+   "image": "",
+   "pubDate": "2026-12-31T16:56:36.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
+   "excerpt": "Teaser visual, returning staff revealed",
+   "image": "",
+   "pubDate": "2026-12-31T15:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Fate/Extra Record Game Unveils Opening Sequence, Theme Song",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359",
+   "excerpt": "1st of 3 <i>Fate/EXTRA Record: Kishinami Hakuno wa Wakarsetai</i> anime shorts also streamed",
+   "image": "",
+   "pubDate": "2026-12-31T14:45:36.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
+   "excerpt": "\"Yoimonogatari: Mayoi Snail\" unveils teaser trailer",
+   "image": "",
+   "pubDate": "2026-12-31T13:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "手繪互動繪本《阿卡西》登陸 Steam 平台 把故事裡的字拖出來就會變成真的",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317771",
+   "excerpt": "獨立工作室 Yayapipi Studio 自製的手繪互動繪本《阿卡西（Akashic）》於今（31）日登上 Steam 平台，把故事裡的藍色字拖出來，就變成真的動物和道具。 《阿卡西》是一款由 AI 驅動的互動式繪本遊戲，融合了 Roguelite 元素與角色....",
+   "image": "",
+   "pubDate": "2026-12-31T11:09:07.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
    "lang": "zh",
    "taste": 40
+  },
+  {
+   "title": "リアルサウンド映画部編集スタッフが選ぶ、「2026年 年間ベスト映画TOP10」",
+   "link": "https://realsound.jp/movie/2026/12/post-2632655.html",
+   "excerpt": "リアルサウンド映画部の年末恒例企画、年間ベスト（映画・国内ドラマ・海外ドラマ・アニメ）が出揃った。全18人の選者の個性が光る中、編集部でもベスト映画を選出。2026年に公開・配信された作品の中から、リアルサウンド映画部",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261231-rank-hensyubu-02.jpeg",
+   "pubDate": "2026-12-31T10:30:25.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "宇野維正の「2026年 年間ベスト映画TOP10」 見せかけの分断から逃れるために",
@@ -242,30 +333,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Yaiba: Samurai Legend Makes International Space Station Debut",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350",
-   "excerpt": "Series creator Gosho Aoyama sends congratulatory message… from space",
-   "image": "",
-   "pubDate": "2026-12-31T02:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "《超级变色龙》2026年度销量超2200万，开发者正在开发新对战游戏",
-   "link": "https://www.gcores.com/articles/224206",
-   "excerpt": "游戏开发者 LEMORION 近日宣布，《超级变色龙》2026年度销量超越2200万份。LEMORION 确认，2027年本作将登陆更多平台，还计划举办多场活动。此外，他正在开发一款新的对战游戏，期待能早日向大家展示新作。 《超级变色龙》是一款于2026年6月10日发售的在线对战游戏。负责躲藏的玩家要在自己纯白的身体上作画，想办法融入周围的景色。靠着玩家间的口口相传，本作发售两个月后销量就达到了2000万份。 在 Steam 年度榜单中，《超级变色龙》共入围5个类别，其中在新品和最热玩游戏两个类别均跻身铂金档。游戏",
-   "image": "https://image.gcores.com/544711ef1f810ffd4afc85264bbafefc-2000-1159.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T01:15:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 40
-  },
-  {
    "title": "芦田愛菜が“国民的俳優”ぶりを見せつけた2026年 『南田南』で実力は決定的に",
    "link": "https://realsound.jp/movie/2026/12/post-2632832.html",
    "excerpt": "韓国ドラマをリメイクした『南田南弁護士は天才肌』で主演の芦田愛菜は、繊細かつダイナミックな圧巻の演技で国民的俳優としての実力を示した。",
@@ -276,32 +343,6 @@
    "lang": "ja",
    "taste": 40,
    "zhTitle": "芦田爱奈在2026年《南田南》中展现了“国民演员”的实力",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "North American Anime, Manga Releases, December 27-January 2",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-   "excerpt": "<cite>A Couple Drifting in the Wind, Ichi the Killer</cite> manga ship",
-   "image": "",
-   "pubDate": "2026-12-30T22:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-   "excerpt": "Gomachi Yamada's manga adaptation debuts on January 19",
-   "image": "",
-   "pubDate": "2026-12-30T21:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
    "zhExcerpt": ""
   },
   {
@@ -316,45 +357,6 @@
    "taste": 40,
    "zhTitle": "",
    "zhExcerpt": ""
-  },
-  {
-   "title": "OMORI Manga Switches to Bimonthly Serialization",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
-   "excerpt": "Manga launched in June 2024 with monthly serialization",
-   "image": "",
-   "pubDate": "2026-12-30T19:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "March on Earth's Mikase Hayashi Launches New Manga in January",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
-   "excerpt": "<cite>Ao wa Megutte Haru ni Naru</cite> centers on amnesiac girl sent back in time to high school",
-   "image": "",
-   "pubDate": "2026-12-30T18:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『薬屋のひとりごと』、2027年正月映画の3強に食い込む？",
-   "link": "https://realsound.jp/movie/2026/12/post-2632855.html",
-   "excerpt": "『VIVANT』が『アベンジャーズ』を抑え首位奪還。2026年の国内総興収は2500億円前後と歴代最高水準の見込みで、50億円超えが相次ぐ洋画の復調が目立つ一方、中ヒット作の増加が今後の課題と指摘する。",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261230-rank-03-625x468.jpeg",
-   "pubDate": "2026-12-30T11:30:28.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "《药剂师独白》会成为2027年贺岁片三强之一吗？",
-   "zhExcerpt": "从2026年最后一个周末的上座率排名来看，上映第四周的《VIVANT》周末三天共吸引了55.97万人次观影，票房收入8.83亿日元，轻松击败上周排名第一的《复仇者联盟：末日》，几乎是双倍成绩。"
   },
   {
    "title": "Animation Study: Yasunori Miyazawa, When The Body Moves First",
@@ -442,19 +444,6 @@
    "zhExcerpt": "随着备受瞩目的动漫电影继续趋向于忠实改编，夏目慎吾的《人鬼情未了》和《小圆的沃尔普吉斯之夜崛起》明确指出，要向观众展示通过动画讲述故事的独特新方式。剧场景观"
   },
   {
-   "title": "Jaadugar: A Witch In Mongolia Production Notes #07-12 – A Star-filled Ending (For Now)",
-   "link": "https://blog.sakugabooru.com/2026/09/20/jaadugar-a-witch-in-mongolia-production-notes-07-12-a-star-filled-ending-for-now/",
-   "excerpt": "Rather than merely limping to the goal line, allowing its gripping narrative and careful cultural research to carry it, Jaadugar fought back against production exhaustion. To do so, they gathered their most luxurious lineup of lead creators to tackle this fina",
-   "image": "https://blog.sakugabooru.com/wp-content/uploads/2026/09/i-ask-for-you-are-you-my-master-scaled.jpg",
-   "pubDate": "2026-09-20T13:30:21.000Z",
-   "source": "Sakuga Blog",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 60,
-   "zhTitle": "贾杜加尔：蒙古女巫制作笔记 #07-12 – 星光灿烂的结局（暂时）",
-   "zhExcerpt": "贾杜加尔并没有只是一瘸一拐地到达球门线，让扣人心弦的叙事和仔细的文化研究来支撑它，而是反击了生产枯竭。为此，他们聚集了最豪华的主创阵容来应对这一难题"
-  },
-  {
    "title": "One Last Thing About Sekiro: No Defeat [Aichi Nagoya International Animation Film Festival 2025]",
    "link": "https://fullfrontal.moe/sekiro/",
    "excerpt": "The post One Last Thing About Sekiro: No Defeat [Aichi Nagoya International Animation Film Festival 2025] appeared first on fullfrontal.moe .",
@@ -507,35 +496,101 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
-   "title": "《總統萬歲 7 豪華版》PS5 中文實體盒裝版收錄內容揭曉",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317754",
-   "excerpt": "H2 Interactive 宣布，由 Kalypso Media 出品的國家建設模擬遊戲《總統萬歲 7 豪華版（Tropico 7 Deluxe Edition）》PS5 中文實體盒裝版將於 2027 年 1 月 28 日正式發售，支援語言為繁體中文、簡體中文和英文，現已開放預購。 【以下....",
+   "title": "萝卜空手而来，西蒙独揽安利之王！｜《安利之王》第7期",
+   "link": "https://www.gcores.com/radios/224006",
+   "excerpt": "本期时间轴制作：天行 安无可利，新年快乐",
+   "image": "https://image.gcores.com/afad1d817b92a9fe93eb25c0574f0c7b-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-31T15:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "2026年，我们的年度游戏是它们",
+   "link": "https://www.yystv.cn/p/14833",
+   "excerpt": "各位读者朋友好，又到了一年的末尾。 熟悉我们的朋友应该还记得，每年年底，游研社编辑部都会做一次年度游戏分享，从2019年至今，这已经是第八年了。和往常一样，我们无意像主流游戏评奖那样给作品分出胜负，更多是借着几款大家念念不忘的游戏，分享这一年来关于游戏与行业的感悟。 回看2026年，游戏行业的风向变化得格外剧烈。这是既漫长又短暂的一年。漫长在于，你很难想象去年这个时候，大家还在用GPT-5；仅仅一年过去，AI的影响早已穿透了社会，即便是再古老笨重的行业，也没能避开这轮冲击，更别提相对更前沿的游戏业。 短暂的则是时间",
+   "image": "https://alioss.yystv.cn/doc/14833/9c13fbecc7390bbb08b44cb8cf6ffbf6.jpg_mw680water",
+   "pubDate": "2026-12-31T14:15:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "神的崩塌，荒凉沉重的清算 (评论: 沙丘3)",
+   "link": "https://movie.douban.com/review/17980569/",
+   "excerpt": "Protostell_评论: 沙丘3 (https://movie.douban.com/subject/36787273/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"SEPARATOR\", \"data\": {}, \"mutability\": null...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937021716.jpg",
+   "pubDate": "2026-12-31T11:40:16.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《落櫻散華抄 Re: Member》公開七位女主角戀愛玩法與全新「BOSS 積分挑戰」",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317770",
+   "excerpt": "神嵐遊戲今（31）日公開《落櫻散華抄 Re: Member》戀愛養成與卡牌戰鬥玩法「BOSS 積分挑戰」，每週更換對手，共設十種難度。 【以下內容為廠商提供資料原文】 「新年快樂！」四個字早就打好了，游標卻還停在訊息的最後一行。趁著跨年倒數，要不要再多問她一句「新學期....",
    "image": "",
-   "pubDate": "2026-12-31T09:17:51.000Z",
+   "pubDate": "2026-12-31T11:08:54.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
    "lang": "zh",
    "taste": 0
   },
   {
-   "title": "《三國群英傳：策定九州》全新逐鹿賽季「虎步中原」地圖釋出 袁紹、馬雲祿即將登場",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317753",
-   "excerpt": "由宇峻奧汀發行的跨平台三國策略遊戲《三國群英傳：策定九州》，今（31）日公開全新逐鹿賽季「虎步中原」沙盤地圖，劃分六州初始勢力搶進司隸「京畿」，並同步釋出傳說武將「袁紹」與「馬雲祿」情報解析。 此外，《幻想三國誌 II》聯動第二波慶典活動亦同步開跑，2026 年 12 月 31 日至 2....",
+   "title": "《FF XIV》繁中版玩家角色取名「偷摸她雞得死」遭停權怒告廠商求償 48 萬 判決結果出爐",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317768",
+   "excerpt": "一名購買《FINAL FANTASY XIV 繁體中文版》的玩家，因將角色取名為「偷摸她雞得死」，被宇峻奧汀認定名稱有性暗示並要求他更名，這名玩家拒絕後遭停權 3 天且在官網公告，氣得一狀告上法院，求償 48 萬元，並要求移除官網處分公告。新北地方法院 29 日宣判，法官審理認定遊戲廠商對遊戲環境與角色名稱有一....",
    "image": "",
-   "pubDate": "2026-12-31T09:14:40.000Z",
+   "pubDate": "2026-12-31T10:31:48.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
    "lang": "zh",
    "taste": 0
   },
   {
-   "title": "《少女前線 2︰追放》主題活動「金翅雀與橄欖枝」開啟 精英人形「希麗雅」登上艾莫號",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317752",
-   "excerpt": "由沛羽數位娛樂代理的後啟示錄小隊戰略 RPG《少女前線 2︰追放》，今（31）日開啟主題活動「金翅雀與橄欖枝」，精英人形「希麗雅」和精英武器「斯諾特拉」同步登場。 全新主題活動「金翅雀與橄欖枝」 「金翅雀與橄欖枝」主題活動開啟 活動時間：2026 年 12 月....",
+   "title": "《三國：謀定天下》攜手「錢都日式涮涮鍋」推出限定聯名鍋物 元旦限定福利活動於遊戲內登場",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317766",
+   "excerpt": "《三國：謀定天下》將於 2027 年 1 月 1 日（五）至 1 月 31 日（日）與知名火鍋品牌「錢都日式涮涮鍋」（以下簡稱錢都）展開為期一個月的聯動合作，在全台錢都門市同步推出聯名鍋物「主公大口食肉鍋」。 遊戲內同步上線「緣啟新歲」元旦限定福利活動，「天駟巡霄」馬年主題珍稀外觀也限時回....",
    "image": "",
-   "pubDate": "2026-12-31T09:02:59.000Z",
+   "pubDate": "2026-12-31T10:05:40.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "巴哈姆特 GNN 2026 年度十大動漫新聞回顧",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317764",
+   "excerpt": "轉眼間已經是 2026 年的尾聲，又到了要為一年總結的時刻。在即將畫下句點的 2026 年中，還記得有那些令你印象深刻的新聞嗎？巴哈姆特 GNN 編輯部今年也特別回頭檢視整年度所有的新聞報導，從中根據點閱數、話題性、影響力等指標，挑選出 PC / TV / 手機 / 動漫畫 4 大領域的年度十大新聞，與大家一起回....",
+   "image": "",
+   "pubDate": "2026-12-31T10:00:06.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "3GA颁奖典礼已盛大开启",
+   "link": "https://www.gcores.com/videos/224203",
+   "excerpt": "【前置叠甲 / 非正式组委会声明】 本活动由一群普通玩家自建、非盈利、纯用爱发电， 与机核官方无任何隶属或合作关系 ；文中涉及的社区文化、电台名言与“金机奖”等称呼，仅作同好之间的玩梗与致敬。 我们长期坚持“ 不权威、不专业、不客观 ”的三不原则，最终结果仅代表参与玩家的个人喜好，不具备任何行业参考价值。 网站与影片中涉及的素材版权均归原作者及厂商所有，仅作交流分享；如涉不妥，请联系我们立即修改或下架。 网页是业余选手现学现卖搓的，片子是草台班子下班使用AI硬肝的，如有Bug或粗糙之处，先给各位老哥滑跪磕一个。 一",
+   "image": "https://image.gcores.com/699423830b3a56db75e7b3f7d6f15416-633-250.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-31T10:00:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "2027年了是谁还在玩黑夜君临 再荐茶社47",
+   "link": "https://www.gcores.com/radios/224265",
+   "excerpt": "🐧👉《再荐茶社》更新通知QQ群：1055561149 感谢大家一直以来的赞赏、订阅和支持，欢迎朋友们在评论中和我们一起分享游戏体验！ BGM: 《monomoon 幻月迷踪》 OST Gentle Wind ----------------- 01:16 近期新闻雏选 TGA颁奖结果以及各种饼 27:37 monomoon幻月迷踪 38:02 银松镇 51:28 The Thief, the Witch, the Toad, and the Mushroom. 1:04:16 艾尔登法环 黑夜君临 - 基米包 ",
+   "image": "https://image.gcores.com/1a6c585c21a31b5f572cf9b143122ff5-661-662.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-31T09:23:46.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
    "lang": "zh",
    "taste": 0
   },
@@ -551,13 +606,13 @@
    "taste": 0
   },
   {
-   "title": "【TiCA27】尖端出版社公開 2027 台北國際動漫節首賣情報",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317750",
-   "excerpt": "「2027 台北國際動漫節」將於 2027 年 1 月 28 日至 2 月 1 日，在台北世貿一館登場。尖端出版以品牌主標「閱讀尖端 樂趣無限」迎接新一年，邀請《指尖相觸 戀戀不捨》作者森下 suu 來台，並由台灣金獎漫畫家柯宥希（顆粒）帶著作品與讀者見面。兩組創作者共將舉辦五場簽名會，會場亦集結多部新刊、限定....",
-   "image": "",
-   "pubDate": "2026-12-31T08:53:53.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
+   "title": "改编剧都该按照这个标准来 (评论: 我们生活在南京)",
+   "link": "https://movie.douban.com/review/17980267/",
+   "excerpt": "吃好喝好还不胖评论: 我们生活在南京 (https://movie.douban.com/subject/36403370/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u4f5c\\u4e3a\\u4e00\\u4e...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938725688.jpg",
+   "pubDate": "2026-12-31T08:43:58.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -606,44 +661,11 @@
    "taste": 0
   },
   {
-   "title": "《影之刃零》评测数居Steam年度“好评如潮”新作之首",
-   "link": "https://www.gcores.com/articles/224195",
-   "excerpt": "据日媒电 Fami 统计，过去一年在 Steam 发售的新作中，共有185款游戏获得好评如潮且评测数达到1000条。按评测总数排名，《影之刃零》以158545条评测位居榜首，《生化危机：安魂曲》和《How to Fish》分别以120258条和102253条评测位列第二、第三。 本次统计涵盖2025年12月1日至2026年11月30日期间发售的游戏，不包括仅限成人的作品。电 Fami 手动检索了 Steam 上的数据，筛选出评测数不少于1000条、好评率不低于95%的游戏。去年同期共有132款游戏符合条件，今年增加",
-   "image": "https://image.gcores.com/90dbd2077d7189a01e9edb492f428b89-1380-645.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T01:08:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "【《蟹蟹寻宝奇遇》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-   "link": "https://www.gcores.com/articles/223780",
-   "excerpt": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址： 【12月31日】 <《蟹蟹寻宝奇遇》 > 【12月30日】 <《岛屿生存者》> 【12月29日】 <《异形 隔离》> 【12月28日】 <《纪念碑谷3》> 【12月27日】 <《UNBEATABLE》> 【12月26日】 <《死亡循环》> 【12月25日】 <《星之海：日落",
-   "image": "https://image.gcores.com/fe7bf6f8e49d331df2a68b34cd792a37-1600-900.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T00:45:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "哪怕最后没有把孩子留在身边，他也终于不再只是那个最后一个离开舞池的人 (评论: 夜店小子)",
    "link": "https://movie.douban.com/review/17979576/",
    "excerpt": "等咚.🌈评论: 夜店小子 (https://movie.douban.com/subject/37496381/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
    "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937974904.jpg",
    "pubDate": "2026-12-31T00:26:53.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "新片评论丨跨年档都闪开，别挡着林教头快活吃酒！ (评论: 林冲：风雪山神庙)",
-   "link": "https://movie.douban.com/review/17979523/",
-   "excerpt": "福雷斯特·冈普评论: 林冲：风雪山神庙 (https://movie.douban.com/subject/37215145/) 评价: 力荐 {\"blocks\":[{\"key\":\"epnb1\",\"text\":\"昨天着急忙慌看了《林冲：风雪山神庙》的点映，主要是因为《沙丘3》复活了，一下就给林教头的特效厅挤没了。本来由于跟《沙丘3...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938284073.jpg",
-   "pubDate": "2026-12-30T21:16:32.000Z",
    "source": "豆瓣影评",
    "cat": "book",
    "lang": "zh",
@@ -672,28 +694,6 @@
    "taste": 0
   },
   {
-   "title": "中国音数协游戏博物馆2027年购票参观指南",
-   "link": "https://www.yystv.cn/p/14828",
-   "excerpt": "在 2027 年，中国音数协游戏博物馆将持续为公众带来包括游戏试玩、主题展览在内多种不同形式的展览、活动，欢迎上海以及全国的玩家朋友在新的一年持续对我们保持关注。 位于上海市徐汇区的中国音数协游戏博物馆，是目前国内规模最大的专业电子游戏博物馆。馆内收藏游戏机、电脑、软件、书刊等实物逾 18000 件，设置有常设展区与主题展区，展览面积约1500 m²。 其中常设展展出约 1100 件藏品，分为“电子游戏的起源”“主机游戏的兴起”“电脑游戏的繁荣”“中国游戏的发展”四部分，每个展区包含多个主题单元，并搭配总计20 处",
-   "image": "https://alioss.yystv.cn/doc/14828/73332093ffceea2d5728496243904ba4.jpg_mw680water",
-   "pubDate": "2026-12-30T16:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "我们玩了《叫魂》的新DEMO——没有“跳杀”，但足够怵人",
-   "link": "https://www.yystv.cn/p/14832",
-   "excerpt": "前段时间，我们在上海见到了独立游戏团队子时熄灯工作室，并且跟两位主创聊过他们的第一款游戏《叫魂》的幕后故事。 而在前段时间B站举办的游先看活动上，我们体验到了《叫魂》此次放出的试玩版内容「兴荣」篇，提前感受到了千禧年前后白水县仙女镇的诡异氛围。 试玩版部分从一处宾馆外开始。雨夜时分的冷清环境，催促着玩家赶快走进亮着大灯的宾馆大厅。 相信对于大多数玩家来说，游戏给人的第一观感应该是胶片质感的画面给游戏加分不少。用上了UE5的《叫魂》在画面表现力这方面做得确实不错，雨水落在玻璃上的痕迹、门把手上的锈色污渍，以及大厅内摆",
-   "image": "https://alioss.yystv.cn/doc/14832/bc443ea7863982091a097df9d11f4fa3.png_mw680water",
-   "pubDate": "2026-12-30T16:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "读纳博科夫是我的guilty pleasure (评论: 纳博科夫短篇小说全集)",
    "link": "https://book.douban.com/review/17973339/",
    "excerpt": "圈圈儿评论: 纳博科夫短篇小说全集 (https://book.douban.com/subject/27079433/) 评价: 力荐 {\"blocks\":[{\"key\":\"5cmbo\",\"text\":\"作为一个爱伦坡深度爱好者，我觉得纳博科夫的洛丽塔根本就不是在描述真正的欲望，而是在玩弄一些叙事的把戏。只不过这个东西又和今时日的恋童癖的欲望琴瑟和鸣了。这不是真正的欲望。不是活物。话...",
@@ -703,17 +703,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "将“光”投影在“幕布”上，变成一种欺骗 (评论: 小奥德萨)",
-   "link": "https://movie.douban.com/review/17978966/",
-   "excerpt": "欧评论: 小奥德萨 (https://movie.douban.com/subject/1295183/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"Reuben \\u8fdb\\u5165\\u...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2874336480.jpg",
-   "pubDate": "2026-12-30T11:43:23.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "骗婚，加婆婆各种瞧不起贬低，然后还要女主原谅感恩感化婆婆这个人渣是吗？ (评论: 美顺与长生)",
@@ -843,6 +832,17 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+  },
+  {
+   "title": "玩得越久，《三国志：王道天下》越让我觉得“不一样”",
+   "link": "https://www.yystv.cn/p/14834",
+   "excerpt": "感觉不对，那就对了。 上个月《三国志：王道天下》（以下简称《三王》）在广州塔开定档品鉴会时，主办方设了个写扇子的小摊位，我要了把扇子，题了“换了人间”四个字。 我个人的一点小心思在于：B站的《三国：谋定天下》之前，手游SLG，尤其是三国SLG品类，竞争一直激烈，但游戏的底层玩法逻辑始终大差不差。而《三国：谋定天下》的出现，相当程度改变了玩家对这类游戏又肝又氪的印象，同时也影响了大批后来的手游SLG产品——有这样的战绩在前，难免对同是一家的《三王》抱有期待，想要看看它又能如何改换三国SLG的竞争格局。 从商业成绩看，",
+   "image": "https://alioss.yystv.cn/doc/14834/40822085662728fcd1e335b318656414.jpg_mw680water",
+   "pubDate": "2026-12-31T12:00:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": -38
   },
   {
    "title": "一次证伪的叙事（附：书名译法、整体文风，一页翻译的问题） (评论: 被噤声的音乐)",

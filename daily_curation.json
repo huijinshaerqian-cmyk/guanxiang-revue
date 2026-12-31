@@ -3,6 +3,71 @@
   "issues": [
     {
       "issue": "第 31 期",
+      "date": "2027-01-01",
+      "editorNote": "新岁启封之际，本期《观象》驻足于理性反思与感性具象的交汇处：从疾病隐喻的解构到作画线条的激进突进，我们试图在制度症候与光影构图中，重构属于当代精神的辩证张力。",
+      "quote": {
+        "text": "艺术是哲学的唯一真实而永恒的工具，同时也是它的凭证，它向哲学不断表明概念所无法展现的东西。",
+        "by": "谢林《先验唯心论体系》"
+      },
+      "items": [
+        {
+          "tag": "学院伦理",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "诊断之蔽与学院冷漠：未被临床命名的精神困境",
+          "origTitle": "Struggling Students Without Diagnoses",
+          "summary": "现代学院体制日益沉溺于将主体的痛苦转化为标准化的临床诊断证明，从而建立起一套官僚化的关照特权。然而，大量深陷存在主义虚无与学业重负却未获医学标签的学生，正被学术共同体的冷漠所遗弃。本文切入当代大学的伦理断层，揭示了将同理心让渡给精神医学诊断权力的体制异化，呼吁重构非制度化的倾听与人际关怀。",
+          "url": "https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/"
+        },
+        {
+          "tag": "身体政治",
+          "source": "Noema Magazine",
+          "lang": "en",
+          "zhTitle": "拒绝沦为战场的肉身：解构“抗癌战争”的军事隐喻",
+          "origTitle": "Don’t Draft Me Into The War On Cancer",
+          "summary": "延续桑塔格对疾病隐喻的批判，本文反思了当代医学话语中无处不在的“向癌症宣战”修辞。军事化叙事将患病肉身强行编入征伐沙场，不仅把复杂的细胞突变异化为外在敌对力量，更对患者施加了必须“勇敢战斗”的道德绑架。文章主张卸下悲壮的进攻姿态，重拾现象学维度的病痛感知与同情，探寻与脆弱肉身和解的生命哲学。",
+          "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer"
+        },
+        {
+          "tag": "艺术史",
+          "source": "豆瓣最受欢迎书评",
+          "lang": "zh",
+          "zhTitle": "威尼斯的光色交响：从湿气中升起的现代感官哲学",
+          "origTitle": "水城之光：文艺复兴时期的威尼斯艺术如此与众不同 (评论: 文艺复兴时期的威尼斯艺术)",
+          "summary": "威尼斯画派之所以能在文艺复兴盛期与佛罗伦萨的理性素描分庭抗礼，关键在于其将海风、水雾与日暮提炼为一种独立的色彩形而上学。本书评通过重访提香、乔尔乔内与委罗内塞的笔触，剖析了威尼斯艺术如何挣脱严苛的透视法几何禁锢，转而让弥漫的空气感与油彩质感在画布上重塑人类的知觉经验，为近现代视觉美学奠定了感性基石。",
+          "url": "https://book.douban.com/review/17978541/"
+        },
+        {
+          "tag": "作画批评",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "撕裂样板的尖锐狂想：五十岚海与TRIGGER的作画革命",
+          "origTitle": "Kai Ikarashi & Studio TRIGGER Flip the Script: Cyberpunk Edgerunners 2 Production Notes",
+          "summary": "面对前作巨大的流行范式与赛博朋克类型的流俗规训，五十岚海率领TRIGGER团队在《赛博朋克：边缘行者2》中施展了决绝的风格倒戈。作画批评聚焦于其粗粝原始的笔触、极具张力的变形与异质化的剪辑节奏。这不再是一场谄媚观众的视效狂欢，而是一次通过极端化的手绘表现主义，对资本主义数码影像同质化展开的身体性逆袭。",
+          "url": "https://blog.sakugabooru.com/2026/12/31/cyberpunk-edgerunners-2-production-notes/"
+        },
+        {
+          "tag": "电影批评",
+          "source": "Real Sound 映画部",
+          "lang": "ja",
+          "zhTitle": "破除拟态的分断：宇野维正2026年度十佳中的现实症候",
+          "origTitle": "宇野維正の「2026年 年間ベスト映画TOP10」 見せかけの分断から逃れるために",
+          "summary": "著名批评家宇野维正推出其2026年度十佳电影选单，核心直指后真相时代由算法制造的虚假对立与情感隔离。在评述这一年的影像谱系时，宇野敏锐地指出，优秀的作者电影正通过沉着的形式探索，瓦解那些浮于表面的政治正确与舆论分歧。影像在此不再是宣泄怨怼的扩音器，而是穿透意识形态迷障、重构公共性对话的感性契机。",
+          "url": "https://realsound.jp/movie/2026/12/post-2632641.html"
+        },
+        {
+          "tag": "影像美学",
+          "source": "MUBI Notebook · 影像美学",
+          "lang": "en",
+          "zhTitle": "视听幽灵与形式诗学：MUBI Notebook 2026年度文选",
+          "origTitle": "Essential Reads of 2026",
+          "summary": "MUBI Notebook精选的年度批评文集，呈现了一幅抵抗算法平庸化的迷影地形图。从大片制作的工业肌理到边缘独立影像的形式探险，评论家们以细致的文本细读，重申了电影作为纯粹视听语言的自主性。这不仅是对2026年全球影像生产的深度总结，更是一场捍卫电影批评作为独特文体与审美抵抗形式的理论操演。",
+          "url": "https://mubi.com/en/notebook/posts/essential-reads-of-2026"
+        }
+      ]
+    },
+    {
+      "issue": "第 31 期",
       "date": "2026-12-31",
       "editorNote": "辞旧迎新之际，理性与幻象的张力尤甚。本期《观象》驻足于自我消解的影像深渊与技术黄昏的临界线，试图在破损的现实与激进的形式探索之间，重构批判的灵光。",
       "quote": {
@@ -1883,71 +1948,6 @@
           "origTitle": "当千年古城扬州，变身为游戏痛城“广陵”",
           "summary": "最近刷到《如鸢》玩家们的旅游打卡帖，总是会看见这样一句话：“扬州是一座巨大的《如鸢》痛城”。 这是因为11月21日至12月6日期间，闪魂×《如鸢》正在扬州的非遗珍宝馆开展线下联动快闪活动。而游戏中玩家的设定是“广陵王”，封地广陵，对应现实就是当代的扬州。 扬州也就顺理成章地成为了各位“殿下”旅游的目的地之一。 这一次，不少玩家把扬州非遗珍宝馆选作抵达后的第一站。非遗珍宝馆位于核心景点东关街附近，离瘦西湖也不远，主要服务中老年人和学校社会教育，随着与《如鸢》的几次联动，扬州漆器、玉雕非遗这些中国传统文化也慢慢走进了大众视野。 11月21日，闪魂×《如鸢》快闪活动开幕首日的预约名额，早已被抢订一空。喜欢的游戏、与非遗结合的卡牌企划，再加",
           "url": "https://www.yystv.cn/p/14690"
-        }
-      ]
-    },
-    {
-      "issue": "第 04 期",
-      "date": "2026-12-02",
-      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
-      "quote": {
-        "text": "没有一样文化文献不同时也是野蛮的文献。",
-        "by": "瓦尔特·本雅明 · 《历史哲学论纲》"
-      },
-      "items": [
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "lang": "en",
-          "zhTitle": "Job Opening: Postdoctoral Position in History of Philosophy: BRIDGE (University of Milan)",
-          "origTitle": "Job Opening: Postdoctoral Position in History of Philosophy: BRIDGE (University of Milan)",
-          "summary": "Applications are open for the first of several postdoctoral positions on BRIDGE (Between Rationalism and Idealism: Developments of German Enlightenment …",
-          "url": "https://www.hegelpd.it/job-opening-postdoctoral-position-in-history-of-philosophy-bridge-university-of-milan/"
-        },
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "lang": "en",
-          "zhTitle": "CfA: “Comedy between Aesthetics and Politics: Hegel and Post-Hegelian Thought” (Online, 19 March 2027)",
-          "origTitle": "CfA: “Comedy between Aesthetics and Politics: Hegel and Post-Hegelian Thought” (Online, 19 March 2027)",
-          "summary": "We are glad to announce the Call for Abstracts for the online workshop Comedy between Aesthetics and Politics: Hegel and …",
-          "url": "https://www.hegelpd.it/cfa-comedy-between-aesthetics-and-politics-hegel-and-post-hegelian-thought-online-19-march-2027/"
-        },
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "Daily Nous · 国际哲学界",
-          "lang": "en",
-          "zhTitle": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
-          "origTitle": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
-          "summary": "Victor Li, a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers […] The post Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP appeared first on Daily Nous .",
-          "url": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Sakuga Blog · 日本动画作画批评",
-          "lang": "en",
-          "zhTitle": "Animation Study: Mitsuo Iso, How The World Comes Into View",
-          "origTitle": "Animation Study: Mitsuo Iso, How The World Comes Into View",
-          "summary": "What allows Mitsuo Iso’s animation to synthesize physical phenomena so effectively, while also being so emotionally evocative? Professional animator and critic yohan studies the small choices within his sequences that allow them to click together as some of the most compelling animation out there. Written by yohan, edi",
-          "url": "https://blog.sakugabooru.com/2026/12/01/animation-study-mitsuo-iso-how-the-world-comes-into-view/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Sakuga Blog · 日本动画作画批评",
-          "lang": "en",
-          "zhTitle": "Shiboyugi: Playing Death Games to Put Food on the Table Interview Translation – Souta Ueno x Noriyoshi Konuma",
-          "origTitle": "Shiboyugi: Playing Death Games to Put Food on the Table Interview Translation – Souta Ueno x Noriyoshi Konuma",
-          "summary": "To complement our write-up about Shiboyugi, we bring you the translation of an interview where its one-of-a-kind director Souta Ueno chats with sound director Noriyoshi Konuma about their unique thought processes and creative methods. Interview originally published by Comic Natalie, available over here. Original text a",
-          "url": "https://blog.sakugabooru.com/2026/04/10/shiboyugi-interview-souta-ueno-noriyoshi-konuma/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Full Frontal · 动画深度访谈",
-          "lang": "en",
-          "zhTitle": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
-          "origTitle": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
-          "summary": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
-          "url": "https://fullfrontal.moe/oshi-no-ko/"
         }
       ]
     }
