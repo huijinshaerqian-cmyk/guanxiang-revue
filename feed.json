@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31T17:52:28.971Z",
+ "generatedAt": "2026-12-31T23:32:52.228Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": 10,
-  "豆瓣影评": 6,
+  "豆瓣书评": "fail: HTTP 403",
+  "豆瓣影评": "fail: HTTP 403",
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -40,6 +40,19 @@
    "taste": 105,
    "zhTitle": "新版本：《Verifiche》：海德格尔和/in/on翻译（LV.1-2/2026）",
    "zhExcerpt": "我们很高兴地宣布推出新一期的《Verifiche》（LV.1-2/2026）海德格尔和/in/on Translation，由 Luca 编辑……"
+  },
+  {
+   "title": "Philosophers Comment on the US Attack on Cuba",
+   "link": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
+   "excerpt": "Over at Philosophy Goes to War, Graham Parsons (Vassar) is hosting a series of posts by philosophers on the US attack on Cuba. So far, […] The post Philosophers Comment on the US Attack on Cuba appeared first on Daily Nous .",
+   "image": "https://dailynous.com/wp-content/uploads/2016/01/trump-2.jpg",
+   "pubDate": "2026-12-31T19:10:02.000Z",
+   "source": "Daily Nous 哲学界",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 65,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "Philosophers Against Malaria 2026: Competition Results",
@@ -120,19 +133,6 @@
    "zhExcerpt": "请使用本文的评论部分分享有关 2026 年夏季大学生哲学课程的信息。如果您正在组织这样的[...]大学生哲学暑期课程 – 2027 年首先出现在 Daily Nous 上。"
   },
   {
-   "title": "Philosophy Summer Programs for High School Students – 2027",
-   "link": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-high-school-students-2027/",
-   "excerpt": "Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for high school students. If you are organizing […] The post Philosophy Summer Programs for High School Students – 2027 appeared first on Daily Nous .",
-   "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-high-school-1024x731.jpg",
-   "pubDate": "2026-12-29T15:57:57.000Z",
-   "source": "Daily Nous 哲学界",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "高中生哲学暑期课程 – 2027",
-   "zhExcerpt": "请使用本文的评论部分分享有关 2027 年夏季高中生哲学课程的信息。如果您正在组织 [...] 高中生哲学暑期课程 – 2027 年首先出现在 Daily Nous 上。"
-  },
-  {
    "title": "Seminar: Federico Orsini, Roberto Morani (Florence, 12 January 2027)",
    "link": "https://www.hegelpd.it/seminar-federico-orsini-roberto-morani-florence-12-january-2027/",
    "excerpt": "We are glad to annouce that Federico Orsini (Universidade Federal de Lavras) and Roberto Morani (University of Florence) will give …",
@@ -183,6 +183,32 @@
    "taste": 61
   },
   {
+   "title": "『相棒』及川光博はなぜ“特別”なのか？ スマートな知性と包容力が導く“新たな神戸尊”",
+   "link": "https://realsound.jp/movie/2027/01/post-2633087.html",
+   "excerpt": "『相棒 season25』元日SPから及川光博演じる神戸尊が“6代目”として約14年ぶりに復帰。歴代相棒唯一の警察庁復帰組である彼の知性に加え、近年培った柔らかな人間味にも注目が集まる。",
+   "image": "https://realsound.jp/wp-content/uploads/2027/01/20270101-aibou-02.jpeg",
+   "pubDate": "2026-12-31T22:30:37.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Netflix映画『シティーハンター2』2027年4月10日配信へ 鈴木亮平×森田望智の元旦アートも",
+   "link": "https://realsound.jp/movie/2027/01/post-2631266.html",
+   "excerpt": "鈴木亮平主演のNetflix映画『シティーハンター2』が、2027年4月10日よりNetflixにて世界独占配信されることが決定。あわせて本作初のビジュアルとなる元旦アートが公開された。 2025年に40周年を迎え、",
+   "image": "",
+   "pubDate": "2026-12-31T22:00:54.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
    "title": "专访《原子之心》团队CEO：在小厂用大作证明自己不是“诈骗”之后",
    "link": "https://www.yystv.cn/p/14831",
    "excerpt": "回头来看，《原子之心》的开发故事几乎可以直接拿来拍爽文短剧。 2018年，在《原子之心》放出首支预告片之后，游戏凭着极具辨识度的苏式美学与堪比一线3A大作的画面质感收获诸多关注，但与此同时，开发商Mundfish收到了更多的质疑——作为一家此前名不见经传的游戏公司，就没什么人相信他们真能做出这样一个各方面看起来都接近3A水准的游戏。 《原子之心》最初预告片段 甚至在2019年初，海外论坛上还出现过一篇颇为轰动的爆料帖，信誓旦旦地宣称《原子之心》根本没有成型的玩法设计，所谓的实机预告只是在引擎里摆拍渲染出来的假把式。",
@@ -192,6 +218,19 @@
    "cat": "criticism",
    "lang": "zh",
    "taste": 45
+  },
+  {
+   "title": "柳楽優弥はなぜ『九条の大罪』にここまでハマったのか “悪徳弁護士”から滲み出る温かさ",
+   "link": "https://realsound.jp/movie/2027/01/post-2633476.html",
+   "excerpt": "1月8日に全国公開される『映画 九条の大罪』に先駆け、1月1日から3夜連続でNetflixシリーズ『九条の大罪』がTBSにて地上波初放送される。本作で、半グレ、ヤクザ、前科持ちといった社会の裏側を生きる依頼人の案件ばか",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261231-kujo-04.jpeg",
+   "pubDate": "2026-12-31T20:30:06.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
@@ -312,45 +351,6 @@
    "excerpt": "映画『デューン 砂の惑星PART3』が公開中だ。 本作は、フランク・ハーバートによる同名小説を原作とする『デューン 砂の惑星』シリーズの完結作。『スター・ウォーズ』をはじめとする数々の作品に影響を与えたとされ、長らく",
    "image": "",
    "pubDate": "2026-12-31T03:00:07.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "平井伊都子の「2026年 年間ベスト海外ドラマTOP10」 独立映画とTVシリーズが補い合う時代",
-   "link": "https://realsound.jp/movie/2026/12/post-2622018.html",
-   "excerpt": "リアルサウンド映画部のレギュラー執筆陣が、年末まで日替わりで発表する2026年の年間ベスト企画。映画、国内ドラマ、海外ドラマ、アニメの4つのカテゴリーに分け、国内ドラマの場合は、放送・配信で発表された作品から、執筆者が",
-   "image": "https://realsound.jp/wp-content/uploads/2025/09/20250914-emmy-08-158x85.jpeg",
-   "pubDate": "2026-12-31T02:30:47.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "芦田愛菜が“国民的俳優”ぶりを見せつけた2026年 『南田南』で実力は決定的に",
-   "link": "https://realsound.jp/movie/2026/12/post-2632832.html",
-   "excerpt": "韓国ドラマをリメイクした『南田南弁護士は天才肌』で主演の芦田愛菜は、繊細かつダイナミックな圧巻の演技で国民的俳優としての実力を示した。",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261230-asida-01-702x468.jpeg",
-   "pubDate": "2026-12-30T22:30:19.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "芦田爱奈在2026年《南田南》中展现了“国民演员”的实力",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『孤独のグルメ』はなぜ大晦日の風物詩になったのか？ 松重豊が届ける変わらぬ幸福感",
-   "link": "https://realsound.jp/movie/2026/12/post-2632779.html",
-   "excerpt": "今年もまた、『孤独のグルメ』で年を越せる。本日12月31日22時から『孤独のグルメ2026大晦日スペシャル大晦日拝命10周年、邪馬台国からタイ国へ』（テレ東系）が放送される。2012年に放送が開始されてから14年、「大",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261230-kodokuno-01.jpeg",
-   "pubDate": "2026-12-30T20:30:34.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
