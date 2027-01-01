@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31T23:32:52.228Z",
+ "generatedAt": "2027-01-01T06:47:59.682Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
-  "豆瓣书评": "fail: HTTP 403",
-  "豆瓣影评": "fail: HTTP 403",
+  "豆瓣书评": 10,
+  "豆瓣影评": 6,
   "巴哈姆特 GNN": 5,
   "Anime News Network": 5,
   "Sakuga Blog": 6,
@@ -51,7 +51,7 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
+   "zhTitle": "哲学家评论美国袭击古巴",
    "zhExcerpt": ""
   },
   {
@@ -172,15 +172,82 @@
    "zhExcerpt": "《明日火花》重写了动画的基本层次结构，采用 BG 艺术风格，通过混乱的故事来传达其主题。让我们稍微探索一下，同时也深入探讨京阿尼的下一部作品：《RuriDragon》和《Umi ga Hashiru》的状态"
   },
   {
-   "title": "第四章 “末法”思想与政治哲学 (评论: 丸山眞男講義録〈第4冊〉日本政治思想史 1964)",
-   "link": "https://book.douban.com/review/17973795/",
-   "excerpt": "Peregrinus评论: 丸山眞男講義録〈第4冊〉日本政治思想史 1964 (https://book.douban.com/subject/24889267/) 评价: 力荐 {\"blocks\":[{\"key\":\"a7h52\",\"text\":\"佛教的否定逻辑在历史哲学上的表现，是基于正、像、末的时代区分的末法观；作为在精神的次元上承受并表现从平安末期到镰仓时代的巨大时代转换的范畴，“末法之世”“末世”的说法，在广泛阶层的人们的感觉中扎下根来。对世间...",
-   "image": "https://img9.doubanio.com/view/subject/m/public/s26928394.jpg",
-   "pubDate": "2026-12-26T22:03:11.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 61
+   "title": "In Memoriam",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+   "excerpt": "To those who left us in 2026",
+   "image": "",
+   "pubDate": "2027-01-01T04:50:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": "致2026年离开我们的人们"
+  },
+  {
+   "title": "LONA Original Anime's 1st 4 Minutes Streamed",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+   "excerpt": "Anime by Wit Studio debuts in April with stream by HIDIVE",
+   "image": "",
+   "pubDate": "2027-01-01T03:01:40.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『LONA』第1話冒頭約3分の本編映像公開 野木亜紀子「実写でできないことをしよう」",
+   "link": "https://realsound.jp/movie/2027/01/post-2631295.html",
+   "excerpt": "2027年4月より放送される、野木亜紀子が原案・脚本を手がけるオリジナルTVアニメーション『LONA』の第1話本編冒頭映像（アバン映像）と新場面写真が公開された。 本作は、『アンナチュラル』（TBS系）、、映画『ラス",
+   "image": "",
+   "pubDate": "2027-01-01T03:00:57.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": "野木亚希子编剧、编剧的原创电视动画《LONA》第一集的开场视频（AVAN视频）和新场景照片已公开，该动画将于2027年4月起播出。本作品根据《非自然》（TBS）和电影《最后》改编"
+  },
+  {
+   "title": "『40までにしたい10のこと』はなぜ熱い支持を集めた？ 風間俊介と庄司浩平の繊細な名演",
+   "link": "https://realsound.jp/movie/2027/01/post-2631087.html",
+   "excerpt": "マミタによる人気BLコミックを原作とし、2025年7月期にテレビ東京系「ドラマ24」枠で放送された『40までにしたい10のこと』。深夜枠ながら毎話のようにSNSでトレンド入りを果たし、TVerのお気に入り登録数や配信ラ",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20270101-40madeni-01.jpeg",
+   "pubDate": "2027-01-01T02:30:53.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Former NMB48 Idol Sayaka Yamamoto Announces Marriage",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358",
+   "excerpt": "Singer announced her marriage hours before New Year's rolled in",
+   "image": "",
+   "pubDate": "2026-12-31T23:40:01.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
+   "excerpt": "3 main leads return with Keiichirō Shiraki directing sequel",
+   "image": "",
+   "pubDate": "2026-12-31T23:08:29.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "『相棒』及川光博はなぜ“特別”なのか？ スマートな知性と包容力が導く“新たな神戸尊”",
@@ -246,58 +313,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362",
-   "excerpt": "Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki",
-   "image": "",
-   "pubDate": "2026-12-31T16:56:36.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
-   "excerpt": "Teaser visual, returning staff revealed",
-   "image": "",
-   "pubDate": "2026-12-31T15:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Fate/Extra Record Game Unveils Opening Sequence, Theme Song",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359",
-   "excerpt": "1st of 3 <i>Fate/EXTRA Record: Kishinami Hakuno wa Wakarsetai</i> anime shorts also streamed",
-   "image": "",
-   "pubDate": "2026-12-31T14:45:36.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
-   "excerpt": "\"Yoimonogatari: Mayoi Snail\" unveils teaser trailer",
-   "image": "",
-   "pubDate": "2026-12-31T13:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "手繪互動繪本《阿卡西》登陸 Steam 平台 把故事裡的字拖出來就會變成真的",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=317771",
    "excerpt": "獨立工作室 Yayapipi Studio 自製的手繪互動繪本《阿卡西（Akashic）》於今（31）日登上 Steam 平台，把故事裡的藍色字拖出來，就變成真的動物和道具。 《阿卡西》是一款由 AI 驅動的互動式繪本遊戲，融合了 Roguelite 元素與角色....",
@@ -322,19 +337,6 @@
    "zhExcerpt": ""
   },
   {
-   "title": "宇野維正の「2026年 年間ベスト映画TOP10」 見せかけの分断から逃れるために",
-   "link": "https://realsound.jp/movie/2026/12/post-2632641.html",
-   "excerpt": "リアルサウンド映画部のレギュラー執筆陣が、年末まで日替わりで発表する2026年の年間ベスト企画。映画、国内ドラマ、海外ドラマ、アニメの4つのカテゴリーに分け、映画の場合は、2026年に日本で公開・配信された作品から、執筆者が独自の観点で10作品をセレクトする。第16回の選者は、映画ジャーナリストの宇野維正。",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261231-uno-best-02.jpeg",
-   "pubDate": "2026-12-31T08:30:33.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "《零境·入侵》已获游戏版号 确认参展第40届广州萤火虫",
    "link": "https://www.gcores.com/articles/224256",
    "excerpt": "昨日，由 Streetlamp Studio 研发的3D横版动作肉鸽游戏《零境·入侵》（SlashZero）正式获得游戏版号，国内发行筹备工作有序推进中。同时游戏将亮相第40届萤火虫动漫游戏嘉年华广州站。展会期间，玩家可前往广州琶洲·保利世贸博览馆3层5号馆U02-12独立游戏区体验游戏，并参与展位互动，领取菲娜、尼克斯全新双闪徽章及「权能」主题贴纸等限量周边。 《零境·入侵》参展第40届萤火虫官方海报 现场试玩：从地面打到空中，试出自己的连招 在《零境·入侵》中，玩家将化身「时间骇客」，穿梭于不同时间线，在赛博朋",
@@ -344,19 +346,6 @@
    "cat": "criticism",
    "lang": "zh",
    "taste": 40
-  },
-  {
-   "title": "『デューン 砂の惑星PART3』オリジナルグッズを抽選で計10名様にプレゼント",
-   "link": "https://realsound.jp/movie/2026/12/post-2633075.html",
-   "excerpt": "映画『デューン 砂の惑星PART3』が公開中だ。 本作は、フランク・ハーバートによる同名小説を原作とする『デューン 砂の惑星』シリーズの完結作。『スター・ウォーズ』をはじめとする数々の作品に影響を与えたとされ、長らく",
-   "image": "",
-   "pubDate": "2026-12-31T03:00:07.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
   },
   {
    "title": "Animation Study: Yasunori Miyazawa, When The Body Moves First",
@@ -372,22 +361,33 @@
    "zhExcerpt": "今天，我们介绍动画师兼评论家 yohan 的另一项研究：审视宫泽康典看似飘忽不定却始终深思熟虑的作品，他对身体和形式的抽象在当下令人兴奋，并在回顾时令人满意地契合到位。"
   },
   {
-   "title": "【速报 | 已译毕】施特劳斯&克罗波西《政治哲学史》（第三版） (评论: History of Political Philosophy)",
-   "link": "https://book.douban.com/review/17962522/",
-   "excerpt": "遽暗洲際评论: History of Political Philosophy (https://book.douban.com/subject/1419405/) 评价: 力荐 {\"blocks\":[{\"key\":\"903g3\",\"text\":\"速报：施特劳斯与克罗波西编著的《政治哲学史》（第三版）已经由Gemini Hydrogen翻译完成，封面制作利用Codex 6.3 Astra。做有一版正统封面，一版变体...",
-   "image": "https://img2.doubanio.com/view/subject/m/public/s1432251.jpg",
-   "pubDate": "2026-12-19T05:06:51.000Z",
+   "title": "清朝10岁孩子都抽烟 (评论: 晚清见闻录：西方人眼中的清代风俗)",
+   "link": "https://book.douban.com/review/17980406/",
+   "excerpt": "麒麟评论: 晚清见闻录：西方人眼中的清代风俗 (https://book.douban.com/subject/39146530/) 评价: 力荐 {\"blocks\":[{\"key\":\"9l07j\",\"text\":\"一本令人爱不释手的书 读了一下午，很有趣\",\"type\":\"unstyled\",\"depth\":0,\"inline...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35780477.jpg",
+   "pubDate": "2026-12-31T09:51:38.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
-   "taste": 61
+   "taste": 16
   },
   {
-   "title": "水城之光：文艺复兴时期的威尼斯艺术如此与众不同 (评论: 文艺复兴时期的威尼斯艺术)",
-   "link": "https://book.douban.com/review/17978541/",
-   "excerpt": "十点翻片儿评论: 文艺复兴时期的威尼斯艺术 (https://book.douban.com/subject/36490799/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
-   "image": "https://img2.doubanio.com/view/subject/m/public/s34603101.jpg",
-   "pubDate": "2026-12-30T06:34:12.000Z",
+   "title": "日本《东洋学报》书评 (评论: 昂贵的和平)",
+   "link": "https://book.douban.com/review/17980152/",
+   "excerpt": "兔子晴评论: 昂贵的和平 (https://book.douban.com/subject/37339192/) 评价: 力荐 {\"blocks\":[{\"key\":\"780kp\",\"text\":\"原载于《东洋学报》108卷3号，2026年12月，63-70页。\\nhttps://toyo-bunko.repo.nii.ac.jp/records/2001090\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleR...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35227816.jpg",
+   "pubDate": "2026-12-31T07:44:46.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
+   "title": "【转载】我们如何理解语言——罗伯特·弗罗斯特和他的诗 (评论: 弗罗斯特文集)",
+   "link": "https://book.douban.com/review/17979628/",
+   "excerpt": "狸貓柯尔尼科夫评论: 弗罗斯特文集 (https://book.douban.com/subject/36609564/) 评价: 力荐 {\"blocks\":[{\"key\":\"278qf\",\"text\":\"作者：何思锦\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{\"page\":0}},{\"ke...",
+   "image": "https://img9.doubanio.com/view/subject/m/public/s35512125.jpg",
+   "pubDate": "2026-12-31T01:38:23.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
@@ -407,11 +407,11 @@
    "zhExcerpt": "我们很高兴地通知您《自然与自由》一书的发行。寻找关系..."
   },
   {
-   "title": "德里达：险象环生的胡塞尔《第五沉思》（译） (评论: Du même à l'autre)",
-   "link": "https://book.douban.com/review/17976970/",
-   "excerpt": "十目果评论: Du même à l'autre (https://book.douban.com/subject/37104396/) 评价: 力荐 {\"blocks\":[{\"key\":\"ftcdc\",\"text\":\"出处：Jacques Derrida, Du même à l’autre : Deux cours sur Husserl, 1963, éd. Raphaël Authier et Édou...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s34998449.jpg",
-   "pubDate": "2026-12-29T03:56:33.000Z",
+   "title": "水城之光：文艺复兴时期的威尼斯艺术如此与众不同 (评论: 文艺复兴时期的威尼斯艺术)",
+   "link": "https://book.douban.com/review/17978541/",
+   "excerpt": "十点翻片儿评论: 文艺复兴时期的威尼斯艺术 (https://book.douban.com/subject/36490799/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
+   "image": "https://img2.doubanio.com/view/subject/m/public/s34603101.jpg",
+   "pubDate": "2026-12-30T06:34:12.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
@@ -496,6 +496,50 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "德里达：险象环生的胡塞尔《第五沉思》（译） (评论: Du même à l'autre)",
+   "link": "https://book.douban.com/review/17976970/",
+   "excerpt": "十目果评论: Du même à l'autre (https://book.douban.com/subject/37104396/) 评价: 力荐 {\"blocks\":[{\"key\":\"ftcdc\",\"text\":\"出处：Jacques Derrida, Du même à l’autre : Deux cours sur Husserl, 1963, éd. Raphaël Authier et Édou...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s34998449.jpg",
+   "pubDate": "2026-12-29T03:56:33.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
+   "title": "机核主播“关系网”",
+   "link": "https://www.gcores.com/articles/224284",
+   "excerpt": "先叠个甲 ：本文纯属娱乐向数据统计。 播客的主持关系，只反映栏目排班、分工和凑局，完全不代表线下真实关系。 图一乐，切勿过度解读！ 平时听机核电台到一定数量，多少有一些朦胧的体感，比如感觉四十二哪儿都能聊，某些主播似乎从来没有一起录过节目，或者有哪位录的越来越少了（并没有特指希易欧）。 这两天用机核公开的API接口，把从 2010 年 5 月第一期 GADIO 到 2026 年底 的所有官方播客元数据拉了下来，用Antigravity搓了个项目，把播客主播的共同出场数据可视化成了（伪）主播关系网，不少是一致结论（错",
+   "image": "https://image.gcores.com/ce7e571b0fd9c2a1d1e12b6ca7ab3514-2201-1589.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2027-01-01T02:09:48.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "Epic喜加一：《收获日3》免费领",
+   "link": "https://www.gcores.com/articles/224279",
+   "excerpt": "Epic 游戏商城为玩家带来了最新的福利喜加一活动。即日起至1月8日凌晨12时，玩家可领取《收获日3》。 <《收获日3》免费领> 《收获日3》是一款支持1至4人合作的第一人称射击游戏，也是终极的抢劫幻想，故事发生在世界上最具标志性的城市。悄无声息地消失，或在枪林弹雨中杀出重围，无论哪种方式，你都能带着战利品全身而退。",
+   "image": "https://image.gcores.com/20592d87a98fce1efc361336e9a6a3bb-2000-1125.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2027-01-01T02:08:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "Take-Two申请《GTA 6》“SixM”商标",
+   "link": "https://www.gcores.com/articles/224270",
+   "excerpt": "据 Dexerto 报道，Take-Two 已在美国和英国申请“SixM”商标，内容涉及《GTA 6》中的 GTA 角色扮演服务，包括多人服务器托管、模组工具和用户生成内容。申请文件表示，SixM 可提供“零售服务和在线零售服务”，允许玩家购买“扩展包和软件捆绑包”、虚拟商品及虚拟环境。 业内人士指出，相关内容与 GTA RP 主平台 FiveM 现有的服务器托管、模组和用户生成内容服务相似。R星母公司 Take-Two 首席执行官 Strauss Zelnick 此前曾表示，公司在玩家群体中的商业化探索「还只是触",
+   "image": "https://image.gcores.com/e0eec5c0d5c3042571d9c613598f5f16-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2027-01-01T01:15:00.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "萝卜空手而来，西蒙独揽安利之王！｜《安利之王》第7期",
    "link": "https://www.gcores.com/radios/224006",
    "excerpt": "本期时间轴制作：天行 安无可利，新年快乐",
@@ -503,6 +547,17 @@
    "pubDate": "2026-12-31T15:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "电影手册评 (评论: 沙丘3)",
+   "link": "https://movie.douban.com/review/17980885/",
+   "excerpt": "树上躺着默而索评论: 沙丘3 (https://movie.douban.com/subject/36787273/) 评价: 很差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u539f\\u6587\\u6765\\u81...",
+   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937021716.jpg",
+   "pubDate": "2026-12-31T14:35:35.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -624,50 +679,6 @@
    "pubDate": "2026-12-31T06:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "游戏媒体会说实话么……",
-   "link": "https://www.gcores.com/videos/224244",
-   "excerpt": "大家好，机核旗下新账号 【核意味HYW】 就这样跟大家见面了……非常好奇同事们平时做商单是否真诚，于是决定考验一下人性……",
-   "image": "https://image.gcores.com/598a94e86ccf1bbadcebe7c7e94f9e90-2560-1440.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T04:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "“一个人就是工作室”：《天国：拯救 II》总监公布使用AI打造的开放世界RPG原型",
-   "link": "https://www.gcores.com/articles/224186",
-   "excerpt": "据 Dexerto 报道，《天国：拯救 II》总监 Daniel Vávra 近日在 X 上公开了一款以英格兰湖区为舞台的开放世界 RPG 原型截图。他表示，自己在 AI 的协助下独自花了约3周时间做出了这个原型。 Vávra 在虚幻引擎中使用了 Anthropic 旗下的 AI 模型 Claude，也从商店购买了由美术师制作的素材。据悉，游戏地图面积已达64平方公里。Vávra 称，AI 只用了10分钟就解决了森林光照缺乏层次感的问题，而开发《天国：拯救 II》时团队花了几个月才解决同样的问题。 Vávra 今年",
-   "image": "https://image.gcores.com/4e88435b989e27aa4ec0976463b2041e-596-335.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T01:35:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "Steam周销量排行榜:《EA SPORTS FC 27》登顶|2026年12月第4周",
-   "link": "https://www.gcores.com/articles/224175",
-   "excerpt": "V 社于今日公布了2026年12月最新一期的 Steam 全球销量排行榜。一如既往，榜单排除免费游戏常青树，从而带来更好的游戏及硬件选购参考。本周的排行榜中，《EA SPORTS FC 27》强势登顶，《艾尔登法环》紧随其后。详情如下： 1.《EA SPORTS FC 27》 2.《艾尔登法环》 3.《使命召唤：现代战争 4》 4.《赛博朋克2077》 5.《博德之门3》 6.《荒野大镖客 救赎2》 7.《逃离塔科夫》 8.《极限竞速：地平线6》 9.《Bodycam》 10.《生化危机9：安魂曲》",
-   "image": "https://image.gcores.com/fda521473c53e4c769223121efaecb54-560-315.gif?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T01:20:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "哪怕最后没有把孩子留在身边，他也终于不再只是那个最后一个离开舞池的人 (评论: 夜店小子)",
-   "link": "https://movie.douban.com/review/17979576/",
-   "excerpt": "等咚.🌈评论: 夜店小子 (https://movie.douban.com/subject/37496381/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937974904.jpg",
-   "pubDate": "2026-12-31T00:26:53.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -797,17 +808,6 @@
    "zhExcerpt": "每个人都会权衡风险，无论是微不足道的风险还是改变生活的风险。这是一种更好的方法来理解什么是风险 - 作者：Duncan Pritchard 在 Aeon 上阅读"
   },
   {
-   "title": "为了无能，我们需要多少种能力：意大利差异/限度及其限度/差异 (评论: 论无能)",
-   "link": "https://book.douban.com/review/17964180/",
-   "excerpt": "天然作用子结构评论: 论无能 (https://book.douban.com/subject/37511275/) 评价: 力荐 {\"blocks\":[{\"key\":\"fh3lv\",\"text\":\"意大利差异是一群在术语和基本模型上差异极小的思想家。它的最简状态如下：世界上的任何个体都具有潜能，但与亚里士多德的经典模式不同，这一潜能不会随着个体的实现而耗尽。相反，这一潜能永远是饱满的，与其实现相分离的。在这个意义上，不能说“个体无非是它...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35693463.jpg",
-   "pubDate": "2026-12-20T04:31:41.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
    "title": "Penny, here",
    "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
    "excerpt": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
@@ -834,17 +834,6 @@
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
   },
   {
-   "title": "玩得越久，《三国志：王道天下》越让我觉得“不一样”",
-   "link": "https://www.yystv.cn/p/14834",
-   "excerpt": "感觉不对，那就对了。 上个月《三国志：王道天下》（以下简称《三王》）在广州塔开定档品鉴会时，主办方设了个写扇子的小摊位，我要了把扇子，题了“换了人间”四个字。 我个人的一点小心思在于：B站的《三国：谋定天下》之前，手游SLG，尤其是三国SLG品类，竞争一直激烈，但游戏的底层玩法逻辑始终大差不差。而《三国：谋定天下》的出现，相当程度改变了玩家对这类游戏又肝又氪的印象，同时也影响了大批后来的手游SLG产品——有这样的战绩在前，难免对同是一家的《三王》抱有期待，想要看看它又能如何改换三国SLG的竞争格局。 从商业成绩看，",
-   "image": "https://alioss.yystv.cn/doc/14834/40822085662728fcd1e335b318656414.jpg_mw680water",
-   "pubDate": "2026-12-31T12:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": -38
-  },
-  {
    "title": "一次证伪的叙事（附：书名译法、整体文风，一页翻译的问题） (评论: 被噤声的音乐)",
    "link": "https://book.douban.com/review/17959679/",
    "excerpt": "Charles Rosen评论: 被噤声的音乐 (https://book.douban.com/subject/37835737/) 评价: {\"entityMap\": {\"0\": {\"type\": \"SEPARATOR\", \"data\": {}, \"mutability\": \"IMM...",
@@ -854,6 +843,17 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
+  },
+  {
+   "title": "玩得越久，《三国志：王道天下》越让我觉得“不一样”",
+   "link": "https://www.yystv.cn/p/14834",
+   "excerpt": "感觉不对，那就对了。 上个月《三国志：王道天下》（以下简称《三王》）在广州塔开定档品鉴会时，主办方设了个写扇子的小摊位，我要了把扇子，题了“换了人间”四个字。 我个人的一点小心思在于：B站的《三国：谋定天下》之前，手游SLG，尤其是三国SLG品类，竞争一直激烈，但游戏的底层玩法逻辑始终大差不差。而《三国：谋定天下》的出现，相当程度改变了玩家对这类游戏又肝又氪的印象，同时也影响了大批后来的手游SLG产品——有这样的战绩在前，难免对同是一家的《三王》抱有期待，想要看看它又能如何改换三国SLG的竞争格局。 从商业成绩看，",
+   "image": "https://alioss.yystv.cn/doc/14834/40822085662728fcd1e335b318656414.jpg_mw680water",
+   "pubDate": "2026-12-31T12:00:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": -38
   }
  ]
 }
