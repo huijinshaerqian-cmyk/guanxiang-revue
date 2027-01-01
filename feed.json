@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:47:59.682Z",
+ "generatedAt": "2027-01-01T16:39:15.570Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
   {
@@ -172,27 +172,118 @@
    "zhExcerpt": "《明日火花》重写了动画的基本层次结构，采用 BG 艺术风格，通过混乱的故事来传达其主题。让我们稍微探索一下，同时也深入探讨京阿尼的下一部作品：《RuriDragon》和《Umi ga Hashiru》的状态"
   },
   {
-   "title": "In Memoriam",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
-   "excerpt": "To those who left us in 2026",
+   "title": "Voice Actor Lynn Announces Marriage",
+   "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+   "excerpt": "Voice of <i>Gundam: The Witch From Mercury's</i> Miorine announced her marriage… but not to Suletta's voice Kana Ichinose",
    "image": "",
-   "pubDate": "2027-01-01T04:50:00.000Z",
+   "pubDate": "2027-01-01T16:18:40.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
    "taste": 40,
    "zhTitle": "",
-   "zhExcerpt": "致2026年离开我们的人们"
+   "zhExcerpt": ""
   },
   {
-   "title": "LONA Original Anime's 1st 4 Minutes Streamed",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
-   "excerpt": "Anime by Wit Studio debuts in April with stream by HIDIVE",
+   "title": "Voice Actor Maki Kawase Announces Marriage",
+   "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+   "excerpt": "Voice of Zombie Land Saga's Junko Konno announced her marriage in handwritten letter",
    "image": "",
-   "pubDate": "2027-01-01T03:01:40.000Z",
+   "pubDate": "2027-01-01T16:05:36.000Z",
    "source": "Anime News Network",
    "cat": "news",
    "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+   "excerpt": "<i>Portraits of Delusion</i>, <i>Born Guilty</i>, <i>A Man's Man</i> will stream on Disney+, Hulu in U.S.",
+   "image": "",
+   "pubDate": "2027-01-01T15:15:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team",
+   "link": "https://www.animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+   "excerpt": "The wait is almost over - <i>White Album 2</i>'s remaster is coming!",
+   "image": "",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『スター・ウォーズ』50年の軌跡 ユアン・マクレガー＆森川智之ナレーションの特別映像",
+   "link": "https://realsound.jp/movie/2027/01/post-2633712.html",
+   "excerpt": "『スター・ウォーズ』シリーズの50周年を記念し、50年の軌跡をたどる特別映像が全世界で公開された。 1977年にアメリカで公開された劇場映画『スター・ウォーズ』は、後に『スター・ウォーズ エピソード4／新たなる希望』",
+   "image": "",
+   "pubDate": "2027-01-01T14:45:20.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Currency Reform Webtoon Gets Live-Action Series",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355",
+   "excerpt": "Story follows man whose life falls apart over small sum of money",
+   "image": "",
+   "pubDate": "2027-01-01T14:15:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "2027年の映画初めにぴったりの一本 『陽だまりの歌が聴こえる』の“ベタさ”が気持ちいい",
+   "link": "https://realsound.jp/movie/2027/01/post-2633671.html",
+   "excerpt": "リアルサウンド映画部の編集スタッフが週替りでお届けする「週末映画館でこれ観よう！」。毎週末にオススメ映画・特集上映をご紹介。今週は、新年早々風邪を引いた玉置が『陽だまりの歌が聴こえる』をプッシュします。 『陽だまりの歌",
+   "image": "https://realsound.jp/wp-content/uploads/2027/01/20270101-hidamari-99-331x468.jpeg",
+   "pubDate": "2027-01-01T13:00:59.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『スター・ウォーズ：アソーカ』S2本予告＆ポスター公開 アナキンが突きつける新たな試練",
+   "link": "https://realsound.jp/movie/2027/01/post-2633695.html",
+   "excerpt": "ディズニープラスにて1月20日より初回2話が日米同時独占配信される実写オリジナルドラマシリーズ『スター・ウォーズ：アソーカ』シーズン2の本予告とポスタービジュアルが公開された。 本作は、ジョージ・ルーカスが生み出した",
+   "image": "",
+   "pubDate": "2027-01-01T12:20:32.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "『VIVANT』に沸いた1年はテレビドラマに何を残したか 2026年ドラマ大賞座談会【後編】",
+   "link": "https://realsound.jp/movie/2027/01/post-2633440.html",
+   "excerpt": "テレビから配信まで、色とりどりのドラマが生まれた2026年。リアルサウンド映画部初の企画「2026年ドラマ大賞」選定座談会の後編をお届けする。前編の最優秀作品賞・脚本賞・若手脚本家の現在地に続き、後編では以下の5部門ベ",
+   "image": "",
+   "pubDate": "2027-01-01T08:30:34.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
    "taste": 40,
    "zhTitle": "",
    "zhExcerpt": ""
@@ -208,7 +299,7 @@
    "lang": "ja",
    "taste": 40,
    "zhTitle": "",
-   "zhExcerpt": "野木亚希子编剧、编剧的原创电视动画《LONA》第一集的开场视频（AVAN视频）和新场景照片已公开，该动画将于2027年4月起播出。本作品根据《非自然》（TBS）和电影《最后》改编"
+   "zhExcerpt": ""
   },
   {
    "title": "『40までにしたい10のこと』はなぜ熱い支持を集めた？ 風間俊介と庄司浩平の繊細な名演",
@@ -216,58 +307,6 @@
    "excerpt": "マミタによる人気BLコミックを原作とし、2025年7月期にテレビ東京系「ドラマ24」枠で放送された『40までにしたい10のこと』。深夜枠ながら毎話のようにSNSでトレンド入りを果たし、TVerのお気に入り登録数や配信ラ",
    "image": "https://realsound.jp/wp-content/uploads/2026/12/20270101-40madeni-01.jpeg",
    "pubDate": "2027-01-01T02:30:53.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Former NMB48 Idol Sayaka Yamamoto Announces Marriage",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358",
-   "excerpt": "Singer announced her marriage hours before New Year's rolled in",
-   "image": "",
-   "pubDate": "2026-12-31T23:40:01.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
-   "excerpt": "3 main leads return with Keiichirō Shiraki directing sequel",
-   "image": "",
-   "pubDate": "2026-12-31T23:08:29.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『相棒』及川光博はなぜ“特別”なのか？ スマートな知性と包容力が導く“新たな神戸尊”",
-   "link": "https://realsound.jp/movie/2027/01/post-2633087.html",
-   "excerpt": "『相棒 season25』元日SPから及川光博演じる神戸尊が“6代目”として約14年ぶりに復帰。歴代相棒唯一の警察庁復帰組である彼の知性に加え、近年培った柔らかな人間味にも注目が集まる。",
-   "image": "https://realsound.jp/wp-content/uploads/2027/01/20270101-aibou-02.jpeg",
-   "pubDate": "2026-12-31T22:30:37.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "Netflix映画『シティーハンター2』2027年4月10日配信へ 鈴木亮平×森田望智の元旦アートも",
-   "link": "https://realsound.jp/movie/2027/01/post-2631266.html",
-   "excerpt": "鈴木亮平主演のNetflix映画『シティーハンター2』が、2027年4月10日よりNetflixにて世界独占配信されることが決定。あわせて本作初のビジュアルとなる元旦アートが公開された。 2025年に40周年を迎え、",
-   "image": "",
-   "pubDate": "2026-12-31T22:00:54.000Z",
    "source": "Real Sound 映画部",
    "cat": "intl",
    "lang": "ja",
@@ -287,32 +326,6 @@
    "taste": 45
   },
   {
-   "title": "柳楽優弥はなぜ『九条の大罪』にここまでハマったのか “悪徳弁護士”から滲み出る温かさ",
-   "link": "https://realsound.jp/movie/2027/01/post-2633476.html",
-   "excerpt": "1月8日に全国公開される『映画 九条の大罪』に先駆け、1月1日から3夜連続でNetflixシリーズ『九条の大罪』がTBSにて地上波初放送される。本作で、半グレ、ヤクザ、前科持ちといった社会の裏側を生きる依頼人の案件ばか",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261231-kujo-04.jpeg",
-   "pubDate": "2026-12-31T20:30:06.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
-   "link": "https://www.animenewsnetwork.com/review/chimney-town/frozen-in-time/anime-film/.244288",
-   "excerpt": "I’m not ashamed to say I spent the last twenty minutes of this supposed children’s movie sobbing my heart out.",
-   "image": "",
-   "pubDate": "2026-12-31T17:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
    "title": "手繪互動繪本《阿卡西》登陸 Steam 平台 把故事裡的字拖出來就會變成真的",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=317771",
    "excerpt": "獨立工作室 Yayapipi Studio 自製的手繪互動繪本《阿卡西（Akashic）》於今（31）日登上 Steam 平台，把故事裡的藍色字拖出來，就變成真的動物和道具。 《阿卡西》是一款由 AI 驅動的互動式繪本遊戲，融合了 Roguelite 元素與角色....",
@@ -322,19 +335,6 @@
    "cat": "news",
    "lang": "zh",
    "taste": 40
-  },
-  {
-   "title": "リアルサウンド映画部編集スタッフが選ぶ、「2026年 年間ベスト映画TOP10」",
-   "link": "https://realsound.jp/movie/2026/12/post-2632655.html",
-   "excerpt": "リアルサウンド映画部の年末恒例企画、年間ベスト（映画・国内ドラマ・海外ドラマ・アニメ）が出揃った。全18人の選者の個性が光る中、編集部でもベスト映画を選出。2026年に公開・配信された作品の中から、リアルサウンド映画部",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261231-rank-hensyubu-02.jpeg",
-   "pubDate": "2026-12-31T10:30:25.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
   },
   {
    "title": "《零境·入侵》已获游戏版号 确认参展第40届广州萤火虫",
@@ -507,13 +507,68 @@
    "taste": 16
   },
   {
-   "title": "机核主播“关系网”",
-   "link": "https://www.gcores.com/articles/224284",
-   "excerpt": "先叠个甲 ：本文纯属娱乐向数据统计。 播客的主持关系，只反映栏目排班、分工和凑局，完全不代表线下真实关系。 图一乐，切勿过度解读！ 平时听机核电台到一定数量，多少有一些朦胧的体感，比如感觉四十二哪儿都能聊，某些主播似乎从来没有一起录过节目，或者有哪位录的越来越少了（并没有特指希易欧）。 这两天用机核公开的API接口，把从 2010 年 5 月第一期 GADIO 到 2026 年底 的所有官方播客元数据拉了下来，用Antigravity搓了个项目，把播客主播的共同出场数据可视化成了（伪）主播关系网，不少是一致结论（错",
-   "image": "https://image.gcores.com/ce7e571b0fd9c2a1d1e12b6ca7ab3514-2201-1589.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2027-01-01T02:09:48.000Z",
+   "title": "《哈利·波特》新剧观后闲聊，核市奇谭Vol.133",
+   "link": "https://www.gcores.com/radios/224007",
+   "excerpt": "本期时间轴制作：老斧子 本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！",
+   "image": "https://image.gcores.com/f62900ec51673e7e7ccf737941a5fa38-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2027-01-01T15:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "【電玩瘋】838 集 2027 年 Switch 主機 13 款期待遊戲《The Duskbloods》《星之卡比 躍然世界》等",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317773",
+   "excerpt": "本週巴哈姆特電玩瘋將帶來預定於 2027 年發售的 Switch 與 Switch 2 期待遊戲陣容特輯，包含讓刀劍男士化身教練陪伴鍛鍊《健身拳擊 刀劍亂舞 出陣！鍛鍊本丸》、與宇宙忍者展開生死對決《密特羅德 絕境嗜生》、收錄系列史上最多任務《地球防衛軍 6 for Nintendo Switch 2》、經典雙....",
+   "image": "",
+   "pubDate": "2027-01-01T13:00:01.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "《咒術迴戰》動畫播出 5 週年紀念快閃店 1/8 登台 ED 風格與紀念商品登場",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317772",
+   "excerpt": "為紀念動畫《咒術迴戰》播出 5 週年，「《咒術迴戰》動畫播出 5 週年紀念快閃店」將於 2027 年 1 月 8 日至 1 月 17 日在台北登場。本次特別以動畫第一季片尾曲（ED）的經典風格為主題，打造充滿街頭潮流氛圍的紀念快閃店。 本次快閃店將展出動畫第一季....",
+   "image": "",
+   "pubDate": "2027-01-01T10:00:01.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "钻咖和她的朋友们，2026年都在读什么？",
+   "link": "https://www.yystv.cn/p/14835",
+   "excerpt": "钻咖写在前面的话 ： 又是一年。对我来说，每年一到十二月，我就开始期待和琢磨着今年要为游研社的读者朋友们推荐点什么书。 这已经成了一种挺温暖的期待，参与推书的各位想来也都这么想。2027年，希望大家坏消息少，好消息多，平静而安稳的日子越来越多。在这些日子里，也都要有好书可读。 附： 2025年书单 2024年书单 2023年书单 钻咖 《十一个时区之旅》 卡普钦斯基是我最喜欢的非虚构作家，没有之一。 这本书我之前买过两遍，译名各不一样，每次买的时候心中都充满“原来他的书我还有一本没看过”的喜悦；到今年，它又换了个译",
+   "image": "https://alioss.yystv.cn/doc/14835/006d160aa7496e250438e0b66d9455b5.jpg_mw680water",
+   "pubDate": "2027-01-01T09:25:00.000Z",
+   "source": "游研社",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "人之所以成为人的内在性 (评论: 镜子)",
+   "link": "https://movie.douban.com/review/17981801/",
+   "excerpt": "Privacy.Young评论: 镜子 (https://movie.douban.com/subject/1299248/) 评价: 力荐 {\"blocks\":[{\"key\":\"5vbok\",\"text\":\" 《镜子》是塔可夫斯基最受认可的一部作品，当然啦，也是他在影迷群体中最具争议的一部。那有关《镜子》这部电影最大的争议是什么呢？相信有一种声音各位应该是屡见不鲜啦，...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2327630533.jpg",
+   "pubDate": "2027-01-01T08:23:14.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "科幻剧入侵！好看！ (评论: 我们生活在南京)",
+   "link": "https://movie.douban.com/review/17981771/",
+   "excerpt": "momo评论: 我们生活在南京 (https://movie.douban.com/subject/36403370/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938725688.jpg",
+   "pubDate": "2027-01-01T08:00:41.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -551,17 +606,6 @@
    "taste": 0
   },
   {
-   "title": "电影手册评 (评论: 沙丘3)",
-   "link": "https://movie.douban.com/review/17980885/",
-   "excerpt": "树上躺着默而索评论: 沙丘3 (https://movie.douban.com/subject/36787273/) 评价: 很差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u539f\\u6587\\u6765\\u81...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937021716.jpg",
-   "pubDate": "2026-12-31T14:35:35.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "2026年，我们的年度游戏是它们",
    "link": "https://www.yystv.cn/p/14833",
    "excerpt": "各位读者朋友好，又到了一年的末尾。 熟悉我们的朋友应该还记得，每年年底，游研社编辑部都会做一次年度游戏分享，从2019年至今，这已经是第八年了。和往常一样，我们无意像主流游戏评奖那样给作品分出胜负，更多是借着几款大家念念不忘的游戏，分享这一年来关于游戏与行业的感悟。 回看2026年，游戏行业的风向变化得格外剧烈。这是既漫长又短暂的一年。漫长在于，你很难想象去年这个时候，大家还在用GPT-5；仅仅一年过去，AI的影响早已穿透了社会，即便是再古老笨重的行业，也没能避开这轮冲击，更别提相对更前沿的游戏业。 短暂的则是时间",
@@ -584,6 +628,17 @@
    "taste": 0
   },
   {
+   "title": "2026全球动漫年终盘点丨这一年，动漫世界发生了什么？",
+   "link": "https://www.gcores.com/radios/224295",
+   "excerpt": "这期太厉害了，你就听吧～ 新年快乐！",
+   "image": "https://image.gcores.com/b4d82a46-23c7-4cf1-8216-5e53360b7083-1280-1280.jpeg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2026-12-31T11:18:39.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "《落櫻散華抄 Re: Member》公開七位女主角戀愛玩法與全新「BOSS 積分挑戰」",
    "link": "https://gnn.gamer.com.tw/detail.php?sn=317770",
    "excerpt": "神嵐遊戲今（31）日公開《落櫻散華抄 Re: Member》戀愛養成與卡牌戰鬥玩法「BOSS 積分挑戰」，每週更換對手，共設十種難度。 【以下內容為廠商提供資料原文】 「新年快樂！」四個字早就打好了，游標卻還停在訊息的最後一行。趁著跨年倒數，要不要再多問她一句「新學期....",
@@ -600,28 +655,6 @@
    "excerpt": "一名購買《FINAL FANTASY XIV 繁體中文版》的玩家，因將角色取名為「偷摸她雞得死」，被宇峻奧汀認定名稱有性暗示並要求他更名，這名玩家拒絕後遭停權 3 天且在官網公告，氣得一狀告上法院，求償 48 萬元，並要求移除官網處分公告。新北地方法院 29 日宣判，法官審理認定遊戲廠商對遊戲環境與角色名稱有一....",
    "image": "",
    "pubDate": "2026-12-31T10:31:48.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "《三國：謀定天下》攜手「錢都日式涮涮鍋」推出限定聯名鍋物 元旦限定福利活動於遊戲內登場",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317766",
-   "excerpt": "《三國：謀定天下》將於 2027 年 1 月 1 日（五）至 1 月 31 日（日）與知名火鍋品牌「錢都日式涮涮鍋」（以下簡稱錢都）展開為期一個月的聯動合作，在全台錢都門市同步推出聯名鍋物「主公大口食肉鍋」。 遊戲內同步上線「緣啟新歲」元旦限定福利活動，「天駟巡霄」馬年主題珍稀外觀也限時回....",
-   "image": "",
-   "pubDate": "2026-12-31T10:05:40.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "巴哈姆特 GNN 2026 年度十大動漫新聞回顧",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317764",
-   "excerpt": "轉眼間已經是 2026 年的尾聲，又到了要為一年總結的時刻。在即將畫下句點的 2026 年中，還記得有那些令你印象深刻的新聞嗎？巴哈姆特 GNN 編輯部今年也特別回頭檢視整年度所有的新聞報導，從中根據點閱數、話題性、影響力等指標，挑選出 PC / TV / 手機 / 動漫畫 4 大領域的年度十大新聞，與大家一起回....",
-   "image": "",
-   "pubDate": "2026-12-31T10:00:06.000Z",
    "source": "巴哈姆特 GNN",
    "cat": "news",
    "lang": "zh",
@@ -661,43 +694,10 @@
    "taste": 0
   },
   {
-   "title": "改编剧都该按照这个标准来 (评论: 我们生活在南京)",
-   "link": "https://movie.douban.com/review/17980267/",
-   "excerpt": "吃好喝好还不胖评论: 我们生活在南京 (https://movie.douban.com/subject/36403370/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u4f5c\\u4e3a\\u4e00\\u4e...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938725688.jpg",
-   "pubDate": "2026-12-31T08:43:58.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "只有法国人能写出来这样的故事？！深度解析《光与影：33号远征队》剧情设计 | 玩的核WonderCores",
-   "link": "https://www.gcores.com/videos/224235",
-   "excerpt": "距离《光与影：33号远征队》拿下年度游戏已经过了一年了，但我们玩完游戏那股后劲还是久久没有消散。 一个看起来波澜壮阔的远征故事，为什么最后落回到了家长里短？为什么这个游戏的剧情只有法国人能写得出来？一个画家沉迷画界的故事，又和19世纪的法国有着怎样的共振？ 今天这期视频，欧洲语言本科生带你深度解析《光与影：33号远征队》的剧情设计，希望你看完也能被它那种法式浪漫所打动！ 如果你喜欢我们的视频，别忘了一键三连！新年快乐！",
-   "image": "https://image.gcores.com/6e097c443b57a171020eb29f83e22d52-1672-940.JPG?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T06:00:00.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "2027无限次观展，游戏博物馆VIP年票正式开售！",
    "link": "https://www.yystv.cn/p/14830",
    "excerpt": "为方便大家在一年中多次来馆参观，体验持续更新的展览与活动，2026年12月29日，中国音数协游戏博物馆正式推出年票。 中国音数协游戏博物馆年票 年票售价 288元/人 年票权益 享受365天内无限次参观博物馆常设展； 任选4张实体纪念票根（可选《女神异闻录》）； 博物馆年票限定实体卡； 博物馆帆布包+集章册； 线下商店95折； 前两百名购买的观众可获得博物馆2027年月历一份。 年票购买及使用须知 年票有效期 年票自购买付款当日起生效，有效期为365天，具体有效期由购票小程序自动计算。 使用范围 年票有效期内，持票",
    "image": "https://alioss.yystv.cn/doc/14830/7127082a5c1ab9aeee421f267a464f89.jpg_mw680water",
-   "pubDate": "2026-12-30T16:00:00.000Z",
-   "source": "游研社",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "“可以玩的游戏史”上新！多款经典游戏元旦起开放体验！",
-   "link": "https://www.yystv.cn/p/14829",
-   "excerpt": "吹响时光之笛、开启圣杯战争，中国音数协游戏博物馆将在元旦更新“可以玩的游戏史”互动点位。 2026年的日历即将撕下最后一页，就在2027年元旦之际，中国音数协游戏博物馆将对常设展内“可以玩的游戏史”中四处互动项目作出更新，接下来就来看看是哪四款游戏和大家迎接2027吧！ 《塞尔达传说：时光之笛》（N64） 《塞尔达传说：时光之笛》讲述了主角林克穿越时空，在孩童与青年的姿态间转换，从黑暗中拯救世界的故事。这款游戏为日后3D游戏打下了许多基础，其中包括镜头控制的处理，3D空间的谜题设计，以及注视锁定的功能等。可以说，没",
-   "image": "https://alioss.yystv.cn/doc/14829/5d0de036b5ddcb7eecb7645d331e6cd6.png_mw680water",
    "pubDate": "2026-12-30T16:00:00.000Z",
    "source": "游研社",
    "cat": "criticism",
@@ -808,19 +808,6 @@
    "zhExcerpt": "每个人都会权衡风险，无论是微不足道的风险还是改变生活的风险。这是一种更好的方法来理解什么是风险 - 作者：Duncan Pritchard 在 Aeon 上阅读"
   },
   {
-   "title": "Penny, here",
-   "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
-   "excerpt": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
-   "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
-   "pubDate": "2026-12-23T11:01:00.000Z",
-   "source": "Aeon 思想",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 0,
-   "zhTitle": "佩妮，在这里",
-   "zhExcerpt": "在加利福尼亚州的狂野海岸，一位自由奔放的九十多岁老人用波斯诗歌和即兴钢琴迎接晚年 - 由 Aeon 在 Aeon 上观看视频"
-  },
-  {
    "title": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
    "link": "https://fullfrontal.moe/oshi-no-ko/",
    "excerpt": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
@@ -832,6 +819,19 @@
    "taste": 20,
    "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
    "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+  },
+  {
+   "title": "Penny, here",
+   "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+   "excerpt": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+   "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
+   "pubDate": "2026-12-23T11:01:00.000Z",
+   "source": "Aeon 思想",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 0,
+   "zhTitle": "佩妮，在这里",
+   "zhExcerpt": "在加利福尼亚州的狂野海岸，一位自由奔放的九十多岁老人用波斯诗歌和即兴钢琴迎接晚年 - 由 Aeon 在 Aeon 上观看视频"
   },
   {
    "title": "一次证伪的叙事（附：书名译法、整体文风，一页翻译的问题） (评论: 被噤声的音乐)",

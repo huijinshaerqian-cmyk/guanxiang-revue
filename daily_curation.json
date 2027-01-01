@@ -3,6 +3,71 @@
   "issues": [
     {
       "issue": "第 31 期",
+      "date": "2027-01-02",
+      "editorNote": "在世界陷入地缘裂隙与拟像重构的今日，《观象》尝试以观念论的澄明反思强权秩序与内在精神，并在动画线条的跃动中，捕捉超越物理表象的先验真实。",
+      "quote": {
+        "text": "艺术作品不仅是自觉的活动，而且是无意识力量的交织；在艺术中，主观与客观的同一性达到了无限的显现。",
+        "by": "F.W.J. 谢林，《先验唯心论体系》"
+      },
+      "items": [
+        {
+          "tag": "政治哲学",
+          "source": "Daily Nous · 国际哲学界",
+          "lang": "en",
+          "zhTitle": "帝国强权与正义边界：当代伦理学对古巴受袭事件的哲学剖析",
+          "origTitle": "Philosophers Comment on the US Attack on Cuba",
+          "summary": "面对当代地缘政治中霸权力量的重燃，哲学家们再度聚焦于正义战争理论的规范性边界。文章汇集了前沿伦理学者对美国干涉古巴行动的严厉审视，批判了以“人道与秩序”为掩护的新帝国主义修辞。学者们指出，国家主权、暴力豁免与国际法治正经历深刻的本体论危机，哲学的介入旨在穿透意识形态迷雾，拷问强权政治背后的道德虚妄。",
+          "url": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/"
+        },
+        {
+          "tag": "语言哲学",
+          "source": "豆瓣最受欢迎书评",
+          "lang": "zh",
+          "zhTitle": "歧义之网与世界的敞开：弗罗斯特诗学中的语言本体论",
+          "origTitle": "【转载】我们如何理解语言——罗伯特·弗罗斯特和他的诗 (评论: 弗罗斯特文集)",
+          "summary": "本文从现代语言哲学的维度重新审视罗伯特·弗罗斯特的诗作，揭示出语言绝非仅是工具性的表意载体，而是在歧义与隐喻的张力中自我开显的世界图景。通过对诗性构词与声音形式的细读，书评阐明了弗罗斯特如何在极简的日常话语中构筑不可言说的存在深度，使诗歌成为主体反思自身局限、抵御现代工具理性同化的终极精神处所。",
+          "url": "https://book.douban.com/review/17979628/"
+        },
+        {
+          "tag": "电影现象学",
+          "source": "豆瓣热门影评",
+          "lang": "zh",
+          "zhTitle": "镜像之深渊：塔可夫斯基与主体内在性的时间雕刻",
+          "origTitle": "人之所以成为人的内在性 (评论: 镜子)",
+          "summary": "塔可夫斯基的《镜子》不仅是一部自传性影像，更是通向海德格尔式“此在”的电影现象学实验。影评深入剖析了电影中非线性时间、潜意识记忆与物质世界重叠的视觉机制。作者指出，影片引发的理解焦虑恰恰源于其剥离了因果叙事的骨架，直接将观众抛入主体内在性与无常历史的剧烈冲突中，实现了对精神真实最深沉的召唤与复活。",
+          "url": "https://movie.douban.com/review/17981801/"
+        },
+        {
+          "tag": "作画批评",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "运动与物性的拟制：矶光雄作画中世界如何显现",
+          "origTitle": "Animation Study: Mitsuo Iso, How The World Comes Into View",
+          "summary": "作为日本动画史上最具革命性的作画大师，矶光雄不仅革新了全原画的动作表现，更在微观时间轴上重塑了力学与重力的感觉经验。本篇作画批评深入拆解了其分镜与原画节奏的内在逻辑，揭示出他如何通过反常态的迟滞、惯性形变与空间微颤，将冷峻的物理现实升华为具有强烈情绪穿透力的影像现象，让观众在虚构中触碰到世界实存。",
+          "url": "https://blog.sakugabooru.com/2026/12/01/animation-study-mitsuo-iso-how-the-world-comes-into-view/"
+        },
+        {
+          "tag": "动画批评",
+          "source": "Sakuga Blog · 日本动画作画批评",
+          "lang": "en",
+          "zhTitle": "虚构与考据的辩证法：评《天幕的贾杜加尔》的视觉修辞",
+          "origTitle": "Jaadugar: A Witch In Mongolia Production Notes #01-06 – Historically Accurate Animation Meets Compelling Artifice",
+          "summary": "历史题材动画往往受困于文献写实与艺术虚构的断裂，而《天幕的贾杜加尔》在作画与美术上找到了极具启发性的平衡点。评论指出，制作团队通过对蒙古帝国的严谨民族学还原，奠定了坚实的物质真实；同时，又借助动画特有的表意变形与夸张修辞构建戏剧假定性，生动展现了女性智性力量如何在宏大异质帝国的缝隙中顽强涌现。",
+          "url": "https://blog.sakugabooru.com/2026/08/07/jaadugar-production-notes-01-06/"
+        },
+        {
+          "tag": "御宅批评",
+          "source": "Full Frontal · 动画深度访谈",
+          "lang": "en",
+          "zhTitle": "拟像、误解与偶像神话：从《我推的孩子》看沟通的媒介悲剧",
+          "origTitle": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
+          "summary": "赤坂明与横枪萌果在访谈中揭开了当代御宅文化最核心的症候：现代偶像产业如何将“沟通的不可达”商品化为极致的虚构情感。批评指出，《我推的孩子》剥离了泛滥的萌系幻想，直面信息资本主义下主体间性的异化。粉丝的狂热与受众的臆造，恰恰映射出鲍德里亚所言的超真实深渊——沟通愈受阻断，被投射的偶像拟像愈发崇高神圣。",
+          "url": "https://fullfrontal.moe/oshi-no-ko/"
+        }
+      ]
+    },
+    {
+      "issue": "第 31 期",
       "date": "2027-01-01",
       "editorNote": "新岁启封之际，本期《观象》驻足于理性反思与感性具象的交汇处：从疾病隐喻的解构到作画线条的激进突进，我们试图在制度症候与光影构图中，重构属于当代精神的辩证张力。",
       "quote": {
@@ -1883,71 +1948,6 @@
           "origTitle": "「アートからエンタメまで全部取り込むのが新潟です」- 新潟国際アニメーション映画祭プログラムディレクター・数土直志インタビュー",
           "summary": "The post 「アートからエンタメまで全部取り込むのが新潟です」- 新潟国際アニメーション映画祭プログラムディレクター・数土直志インタビュー appeared first on fullfrontal.moe .",
           "url": "https://fullfrontal.moe/suudo-jp/"
-        }
-      ]
-    },
-    {
-      "issue": "第 05 期",
-      "date": "2026-12-03",
-      "editorNote": "本期深潜聚焦德国观念论与哲学前沿、经典书评以及日本动画作画与文化批评（所有外语条目已自动译为中文，点击直达正文）。",
-      "quote": {
-        "text": "在虚假的生活里，不存在正确的生活。",
-        "by": "阿多诺 · 《最低限度的道德》"
-      },
-      "items": [
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "lang": "en",
-          "zhTitle": "Workshop: “Political Philosophy: Desire and Drives in German Classical Philosophy” (Antwerp, 27 November 2026)",
-          "origTitle": "Workshop: “Political Philosophy: Desire and Drives in German Classical Philosophy” (Antwerp, 27 November 2026)",
-          "summary": "We are pleased to give notice of the workshop Political Philosophy: Desire and Drives in German Classical Philosophy, which will …",
-          "url": "https://www.hegelpd.it/workshop-political-philosophy-desire-and-drives-in-german-classical-philosophy-antwerp-27-november-2026/"
-        },
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "HegelPd · 帕多瓦黑格尔研究中心",
-          "lang": "en",
-          "zhTitle": "Lectures: Antonios Kalatzis (Florence, 25-26-27 November, 2026)",
-          "origTitle": "Lectures: Antonios Kalatzis (Florence, 25-26-27 November, 2026)",
-          "summary": "We are glad to announce that Antonios Kalatzis (National and Kapodistrian University of Athens), will give three lectures on November …",
-          "url": "https://www.hegelpd.it/lectures-antonios-kalatzis-florence-25-26-27-november-2027/"
-        },
-        {
-          "tag": "哲学 · 思想与书评",
-          "source": "Daily Nous · 国际哲学界",
-          "lang": "en",
-          "zhTitle": "Pitt HPS’s AI Policy",
-          "origTitle": "Pitt HPS’s AI Policy",
-          "summary": "To help with our discussion of philosophy department AI policies, I share below the current draft of the AI policy of the Department of History […] The post Pitt HPS’s AI Policy appeared first on Daily Nous .",
-          "url": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Full Frontal · 动画深度访谈",
-          "lang": "en",
-          "zhTitle": "『イデオン』はエゴの死 ー 新潟国際アニメーション映画祭』で富野由悠季のインタビュー",
-          "origTitle": "『イデオン』はエゴの死 ー 新潟国際アニメーション映画祭』で富野由悠季のインタビュー",
-          "summary": "The post 『イデオン』はエゴの死 ー 新潟国際アニメーション映画祭』で富野由悠季のインタビュー appeared first on fullfrontal.moe .",
-          "url": "https://fullfrontal.moe/%e5%af%8c%e9%87%8e%e7%94%b1%e6%82%a0%e5%ad%a3/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "Full Frontal · 动画深度访谈",
-          "lang": "en",
-          "zhTitle": "映画祭は出会いと発見 -新潟国際アニメーション映画祭ジェネラルプロデューサー真木太郎インタビュー",
-          "origTitle": "映画祭は出会いと発見 -新潟国際アニメーション映画祭ジェネラルプロデューサー真木太郎インタビュー",
-          "summary": "The post 映画祭は出会いと発見 -新潟国際アニメーション映画祭ジェネラルプロデューサー真木太郎インタビュー appeared first on fullfrontal.moe .",
-          "url": "https://fullfrontal.moe/maki-taro/"
-        },
-        {
-          "tag": "动画批评 · 影像美学",
-          "source": "游研社",
-          "lang": "zh",
-          "zhTitle": "当千年古城扬州，变身为游戏痛城“广陵”",
-          "origTitle": "当千年古城扬州，变身为游戏痛城“广陵”",
-          "summary": "最近刷到《如鸢》玩家们的旅游打卡帖，总是会看见这样一句话：“扬州是一座巨大的《如鸢》痛城”。 这是因为11月21日至12月6日期间，闪魂×《如鸢》正在扬州的非遗珍宝馆开展线下联动快闪活动。而游戏中玩家的设定是“广陵王”，封地广陵，对应现实就是当代的扬州。 扬州也就顺理成章地成为了各位“殿下”旅游的目的地之一。 这一次，不少玩家把扬州非遗珍宝馆选作抵达后的第一站。非遗珍宝馆位于核心景点东关街附近，离瘦西湖也不远，主要服务中老年人和学校社会教育，随着与《如鸢》的几次联动，扬州漆器、玉雕非遗这些中国传统文化也慢慢走进了大众视野。 11月21日，闪魂×《如鸢》快闪活动开幕首日的预约名额，早已被抢订一空。喜欢的游戏、与非遗结合的卡牌企划，再加",
-          "url": "https://www.yystv.cn/p/14690"
         }
       ]
     }
