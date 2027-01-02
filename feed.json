@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:03:06.298Z",
+ "generatedAt": "2027-01-02T13:37:24.611Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": "fail: fetch failed"
+  "HegelPd 黑格尔研究": 4
  },
  "items": [
   {
@@ -159,6 +159,32 @@
    "zhExcerpt": "我们很高兴地宣布 Gregory Moss（香港中文大学）将发表题为……的演讲"
   },
   {
+   "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+   "excerpt": "1st season of visual novel series launched on MangaGamer, Steam on April 9; 2nd season on July 30",
+   "image": "",
+   "pubDate": "2027-01-02T12:15:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": "视觉小说系列第一季于 4 月 9 日在 MangaGamer、Steam 上推出；第二季7月30日播出"
+  },
+  {
+   "title": "Voice Actor Aimi Tanaka Announces Marriage",
+   "link": "https://www.animenewsnetwork.com/interest/2027-01-02/voice-actor-aimi-tanaka-announces-marriage/.245393",
+   "excerpt": "Voice of Himouto! Umaru-chan's title lead makes announcement as the new year settles in",
+   "image": "",
+   "pubDate": "2027-01-02T11:44:44.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
    "title": "Sparks of Tomorrow’s Challenge To Layer Hierarchy And KyoAni’s 2027 Productions",
    "link": "https://blog.sakugabooru.com/2026/12/28/sparks-of-tomorrow-and-kyoani-2027-productions/",
    "excerpt": "Sparks of Tomorrow rewrote anime’s fundamental layer hierarchy, with a BG art-forward style that channeled its themes through a chaotic story. Let’s explore it a bit, while also delving into the state of KyoAni’s next productions: RuriDragon and Umi ga Hashiru",
@@ -170,6 +196,71 @@
    "taste": 60,
    "zhTitle": "明天层层挑战的火花和京阿尼的 2027 年作品",
    "zhExcerpt": "《明日火花》重写了动画的基本层次结构，采用 BG 艺术风格，通过混乱的故事来传达其主题。让我们稍微探索一下，同时也深入探讨京阿尼的下一部作品：《RuriDragon》和《Umi ga Hashiru》的状态"
+  },
+  {
+   "title": "川口春奈、見上愛、吉岡里帆、黒木華らの名演を振り返る 2026年を彩った女性俳優たち",
+   "link": "https://realsound.jp/movie/2027/01/post-2633672.html",
+   "excerpt": "この2026年も、俳優たちが生み出す感動的な瞬間にいくつも出会ってきた。それはこの苦しい現実から少しだけ逃避できる時間であり、身近にいる大切な誰かや、きっとどこかにいるのであろう誰かに思いを馳せる時間でもあった。俳優と",
+   "image": "https://realsound.jp/wp-content/uploads/2027/01/20270101-haiyubest-05-702x468.jpeg",
+   "pubDate": "2027-01-02T10:30:33.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/finnish-creator-enewald-the-white-witch-runs-beneath-a-starless-sky-manga-launches-in-comic-zenon/.245353",
+   "excerpt": "1st chapter launched in English, Japanese on December 25",
+   "image": "",
+   "pubDate": "2027-01-02T10:15:00.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "伊藤英明、日曜劇場『Mr.MYSTERY?』第2話以降に犯人役で出演 「俳優として刺激的」",
+   "link": "https://realsound.jp/movie/2027/01/post-2633778.html",
+   "excerpt": "1月17日より放送がスタートする柳楽優弥主演のTBS日曜劇場『Mr.MYSTERY?』に、伊藤英明が第2話以降の犯人役ゲストとして出演することが発表された。 本作は、「警視庁・被害者サポート担当係」に所属する主人公・",
+   "image": "https://realsound.jp/wp-content/uploads/2027/01/20270102-mystery-01-331x468.jpeg",
+   "pubDate": "2027-01-02T08:30:29.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Crunchyroll Reveals English Dub Cast, Staff for The Fledgling Demon Lord's Starter Shop Anime",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389",
+   "excerpt": "1st episode of simulcast dub starring Brandon Allan Majella available now",
+   "image": "",
+   "pubDate": "2027-01-02T08:05:37.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
+  },
+  {
+   "title": "Walking in Your Tracks Boys-Love Manga Gets Live-Action Series",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/walking-in-your-tracks-boys-love-manga-gets-live-action-series/.245388",
+   "excerpt": "Story centers on wheelchair user who meets newbie caregiver",
+   "image": "",
+   "pubDate": "2027-01-02T07:34:23.000Z",
+   "source": "Anime News Network",
+   "cat": "news",
+   "lang": "en",
+   "taste": 40,
+   "zhTitle": "",
+   "zhExcerpt": ""
   },
   {
    "title": "『九条の大罪』地上波初放送！ 柳楽優弥×松村北斗が問いかける法と道徳の境界線",
@@ -224,97 +315,6 @@
    "zhExcerpt": "为纪念富士电视台《北之国》播出45周年，将于1月2日至3日播出四部特别剧。 《来自北国》是一部24集连续剧，于1981年至1982年播出，编剧于2026年去世。"
   },
   {
-   "title": "菊池風磨が“不発屋”の歌手に 『うたおや』主人公・風間五郎のステージ衣装ビジュアル公開",
-   "link": "https://realsound.jp/movie/2027/01/post-2628921.html",
-   "excerpt": "1月13日から日本テレビ系で放送がスタートするtimeleszの菊池風磨主演ドラマ『うたおや』より、菊池演じる歌手・風間五郎のステージ衣装ビジュアルが公開された。 本作は、横須賀を舞台にした人情ホームドラマ。地元でし",
-   "image": "https://realsound.jp/wp-content/uploads/2026/12/20261225-utaoya-01-702x468.jpeg",
-   "pubDate": "2027-01-01T21:00:19.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "菊池风麻成为《Fudatsuya》的歌手《Utaoya》主角风间吾郎舞台服装视觉公开",
-   "zhExcerpt": "由菊池风真主演的 Timelesz 电视剧《歌谣屋》中，由菊池饰演的歌手风间五郎的舞台服装视觉图已公开，该剧将于 1 月 13 日在日本电视台播出。该作品是以横须贺为背景的人文家庭剧。当地的"
-  },
-  {
-   "title": "吉沢亮はなぜ『国宝』の喜久雄そのものになれた？ “陽”と“陰”を行き来する凄み",
-   "link": "https://realsound.jp/movie/2027/01/post-2633127.html",
-   "excerpt": "2夜連続放送される映画『国宝』の主演・吉沢亮を絶賛。俊介（横浜流星）との愛憎や孤独な喜久雄の50年を生々しく体現し、華やかな“陽”と狂気の“陰”を演じ分ける役者としての凄みと美しさを解説する。",
-   "image": "https://realsound.jp/wp-content/uploads/2027/01/20270102-kokuhou-02.jpeg",
-   "pubDate": "2027-01-01T20:30:50.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "吉泽亮是如何成为国宝菊夫的？ “阳”与“阴”来回的奇妙",
-   "zhExcerpt": "他高度赞扬了即将连续两晚播出的电影《国家宝藏》的主演吉泽亮。他淋漓尽致地体现了菊夫与俊介（横滨流星饰）的爱恨情仇以及他50年的孤独，诠释了一个既能扮演华丽的“阳”又能扮演疯狂的“阴”的演员的伟大和美丽。"
-  },
-  {
-   "title": "Blue Box Season 2 ‒ Episode 12",
-   "link": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
-   "excerpt": "We can just let these kids enjoy their happy Valentine's day together and assume that everything is going to work out just fine in the end.",
-   "image": "",
-   "pubDate": "2027-01-01T18:30:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "蓝盒子第 2 季 – 第 12 集",
-   "zhExcerpt": "我们可以让这些孩子一起享受快乐的情人节，并假设一切最终都会顺利。"
-  },
-  {
-   "title": "Shonen Racket Volumes 1-3 Manga Review",
-   "link": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
-   "excerpt": "A stellar sports story that treats amnesia with the weight it deserves, and not as a trope.",
-   "image": "",
-   "pubDate": "2027-01-01T17:00:00.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "《少年球拍》第 1-3 卷漫画评论",
-   "zhExcerpt": "这是一个出色的体育故事，它以应有的分量来对待健忘症，而不是作为一种比喻。"
-  },
-  {
-   "title": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki",
-   "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
-   "excerpt": "Voice of Jujutsu Kaisen's Yūji Itadori announced his marriage on New Year's Day",
-   "image": "",
-   "pubDate": "2027-01-01T16:50:43.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "配音演员榎木纯也宣布与东京电视台播音员竹崎由香结婚",
-   "zhExcerpt": "柔术海战之声板取雄二元旦宣布结婚"
-  },
-  {
-   "title": "Voice Actor Lynn Announces Marriage",
-   "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
-   "excerpt": "Voice of <i>Gundam: The Witch From Mercury's</i> Miorine announced her marriage… but not to Suletta's voice Kana Ichinose",
-   "image": "",
-   "pubDate": "2027-01-01T16:18:40.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "配音演员林恩宣布结婚",
-   "zhExcerpt": "《高达：来自水星的魔女》的配音米奥林宣布结婚……但不是与苏莱塔的配音一之濑佳奈"
-  },
-  {
-   "title": "Voice Actor Maki Kawase Announces Marriage",
-   "link": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
-   "excerpt": "Voice of Zombie Land Saga's Junko Konno announced her marriage in handwritten letter",
-   "image": "",
-   "pubDate": "2027-01-01T16:05:36.000Z",
-   "source": "Anime News Network",
-   "cat": "news",
-   "lang": "en",
-   "taste": 40,
-   "zhTitle": "配音演员河濑真希宣布结婚",
-   "zhExcerpt": "《僵尸之地传奇之声》的绀野顺子在手写信中宣布结婚"
-  },
-  {
    "title": "专访《原子之心》团队CEO：在小厂用大作证明自己不是“诈骗”之后",
    "link": "https://www.yystv.cn/p/14831",
    "excerpt": "回头来看，《原子之心》的开发故事几乎可以直接拿来拍爽文短剧。 2018年，在《原子之心》放出首支预告片之后，游戏凭着极具辨识度的苏式美学与堪比一线3A大作的画面质感收获诸多关注，但与此同时，开发商Mundfish收到了更多的质疑——作为一家此前名不见经传的游戏公司，就没什么人相信他们真能做出这样一个各方面看起来都接近3A水准的游戏。 《原子之心》最初预告片段 甚至在2019年初，海外论坛上还出现过一篇颇为轰动的爆料帖，信誓旦旦地宣称《原子之心》根本没有成型的玩法设计，所谓的实机预告只是在引擎里摆拍渲染出来的假把式。",
@@ -337,15 +337,17 @@
    "taste": 40
   },
   {
-   "title": "《零境·入侵》已获游戏版号 确认参展第40届广州萤火虫",
-   "link": "https://www.gcores.com/articles/224256",
-   "excerpt": "昨日，由 Streetlamp Studio 研发的3D横版动作肉鸽游戏《零境·入侵》（SlashZero）正式获得游戏版号，国内发行筹备工作有序推进中。同时游戏将亮相第40届萤火虫动漫游戏嘉年华广州站。展会期间，玩家可前往广州琶洲·保利世贸博览馆3层5号馆U02-12独立游戏区体验游戏，并参与展位互动，领取菲娜、尼克斯全新双闪徽章及「权能」主题贴纸等限量周边。 《零境·入侵》参展第40届萤火虫官方海报 现场试玩：从地面打到空中，试出自己的连招 在《零境·入侵》中，玩家将化身「时间骇客」，穿梭于不同时间线，在赛博朋",
-   "image": "https://image.gcores.com/abe4040981b8dbe1937b07c318a667a5-460-215.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "pubDate": "2026-12-31T07:06:22.000Z",
-   "source": "机核 GCORES",
-   "cat": "criticism",
-   "lang": "zh",
-   "taste": 40
+   "title": "New Release: Giorgio Erle, “Natura e libertà. Alla ricerca di una relazione etica nella “Naturphilosophie” di Hegel” (Bibliopolis 2026)",
+   "link": "https://www.hegelpd.it/new-release-giorgio-erle-natura-e-liberta-alla-ricerca-di-una-relazione-etica-nella-naturphilosophie-di-hegel-bibliopolis-2026/",
+   "excerpt": "We are glad to give notice of the release of the volume Natura e libertà. Alla ricerca di una relazione …",
+   "image": "",
+   "pubDate": "2026-12-17T09:37:50.000Z",
+   "source": "HegelPd 黑格尔研究",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 65,
+   "zhTitle": "新发布：Giorgio Erle，“自然与自由。在黑格尔的“自然哲学”中寻找伦理关系（Bibliopolis 2026）",
+   "zhExcerpt": "我们很高兴地通知您《自然与自由》一书的发行。寻找关系..."
   },
   {
    "title": "Animation Study: Yasunori Miyazawa, When The Body Moves First",
@@ -359,19 +361,6 @@
    "taste": 60,
    "zhTitle": "动画研究：宫泽康典，当身体先动时",
    "zhExcerpt": "今天，我们介绍动画师兼评论家 yohan 的另一项研究：审视宫泽康典看似飘忽不定却始终深思熟虑的作品，他对身体和形式的抽象在当下令人兴奋，并在回顾时令人满意地契合到位。"
-  },
-  {
-   "title": "New Release: Giorgio Erle, “Natura e libertà. Alla ricerca di una relazione etica nella “Naturphilosophie” di Hegel” (Bibliopolis 2026)",
-   "link": "https://www.hegelpd.it/new-release-giorgio-erle-natura-e-liberta-alla-ricerca-di-una-relazione-etica-nella-naturphilosophie-di-hegel-bibliopolis-2026/",
-   "excerpt": "We are glad to give notice of the release of the volume Natura e libertà. Alla ricerca di una relazione …",
-   "image": "",
-   "pubDate": "2026-12-17T09:37:50.000Z",
-   "source": "HegelPd 黑格尔研究",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "新发布：Giorgio Erle，“自然与自由。在黑格尔的“自然哲学”中寻找伦理关系（Bibliopolis 2026）",
-   "zhExcerpt": "我们很高兴地通知您《自然与自由》一书的发行。寻找关系..."
   },
   {
    "title": "清朝10岁孩子都抽烟 (评论: 晚清见闻录：西方人眼中的清代风俗)",
@@ -401,17 +390,6 @@
    "excerpt": "狸貓柯尔尼科夫评论: 弗罗斯特文集 (https://book.douban.com/subject/36609564/) 评价: 力荐 {\"blocks\":[{\"key\":\"278qf\",\"text\":\"作者：何思锦\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{\"page\":0}},{\"ke...",
    "image": "https://img9.doubanio.com/view/subject/m/public/s35512125.jpg",
    "pubDate": "2026-12-31T01:38:23.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
-  },
-  {
-   "title": "水城之光：文艺复兴时期的威尼斯艺术如此与众不同 (评论: 文艺复兴时期的威尼斯艺术)",
-   "link": "https://book.douban.com/review/17978541/",
-   "excerpt": "十点翻片儿评论: 文艺复兴时期的威尼斯艺术 (https://book.douban.com/subject/36490799/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
-   "image": "https://img2.doubanio.com/view/subject/m/public/s34603101.jpg",
-   "pubDate": "2026-12-30T06:34:12.000Z",
    "source": "豆瓣书评",
    "cat": "book",
    "lang": "zh",
@@ -496,6 +474,39 @@
    "zhExcerpt": "后电影节是邂逅与发现——对新泻国际动画电影节总制片人真木太郎的采访首发于fullfrontal.moe。"
   },
   {
+   "title": "水城之光：文艺复兴时期的威尼斯艺术如此与众不同 (评论: 文艺复兴时期的威尼斯艺术)",
+   "link": "https://book.douban.com/review/17978541/",
+   "excerpt": "十点翻片儿评论: 文艺复兴时期的威尼斯艺术 (https://book.douban.com/subject/36490799/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"origin\": false, \"id\": \"1...",
+   "image": "https://img2.doubanio.com/view/subject/m/public/s34603101.jpg",
+   "pubDate": "2026-12-30T06:34:12.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
+  },
+  {
+   "title": "【電玩瘋】手機週報《搖曳露營△ 大家一起嗨翻天！露營大作戰！》、《維修物語》與《銀河遠征隊》等遊戲",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317774",
+   "excerpt": "巴哈姆特電玩瘋本週介紹共 9 款手機遊戲，包含橫向動作過關遊戲《鱷魚偵探布羅格》台、人氣電視動畫《搖曳露營△》改編遊戲新作《搖曳露營△ 大家一起嗨翻天！露營大作戰！》、怪獸卡車競速遊戲《High Riders - 越野賽車》、懷舊電子物件維修店鋪模擬遊戲《維修物語》、單人卡牌狼人 &times; 牌組構築冒險新....",
+   "image": "",
+   "pubDate": "2027-01-02T12:00:01.000Z",
+   "source": "巴哈姆特 GNN",
+   "cat": "news",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "找一款今年最遗憾的游戏，你选谁？【视频播客音频版】",
+   "link": "https://www.gcores.com/radios/224342",
+   "excerpt": "欢迎回到“核电波”！作为2026年最后一期节目，我们聊聊去年玩到的感觉遗憾的游戏。感谢大伙的支持，我们今年继续畅聊游戏！ 本期主播：Nadya / 西蒙 / Ryoma",
+   "image": "https://image.gcores.com/6b1af52835d5a73fddefb67d3cc01962-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+   "pubDate": "2027-01-02T11:22:04.000Z",
+   "source": "机核 GCORES",
+   "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "德里达：险象环生的胡塞尔《第五沉思》（译） (评论: Du même à l'autre)",
    "link": "https://book.douban.com/review/17976970/",
    "excerpt": "十目果评论: Du même à l'autre (https://book.douban.com/subject/37104396/) 评价: 力荐 {\"blocks\":[{\"key\":\"ftcdc\",\"text\":\"出处：Jacques Derrida, Du même à l’autre : Deux cours sur Husserl, 1963, éd. Raphaël Authier et Édou...",
@@ -525,6 +536,17 @@
    "pubDate": "2027-01-01T15:00:00.000Z",
    "source": "机核 GCORES",
    "cat": "criticism",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
+   "title": "1976年下的陈三九已经有了超前的现代女性意识 (评论: 芳名三九)",
+   "link": "https://movie.douban.com/review/17982416/",
+   "excerpt": "丫丫评论: 芳名三九 (https://movie.douban.com/subject/37402769/) 评价: 推荐 {\"entityMap\": {\"0\": {\"type\": \"SUBJECT\", \"data\": {\"url\": \"https://movie.d...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937030129.jpg",
+   "pubDate": "2027-01-01T14:26:43.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -567,28 +589,6 @@
    "excerpt": "Privacy.Young评论: 镜子 (https://movie.douban.com/subject/1299248/) 评价: 力荐 {\"blocks\":[{\"key\":\"5vbok\",\"text\":\" 《镜子》是塔可夫斯基最受认可的一部作品，当然啦，也是他在影迷群体中最具争议的一部。那有关《镜子》这部电影最大的争议是什么呢？相信有一种声音各位应该是屡见不鲜啦，...",
    "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2327630533.jpg",
    "pubDate": "2027-01-01T08:23:14.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "科幻剧入侵！好看！ (评论: 我们生活在南京)",
-   "link": "https://movie.douban.com/review/17981771/",
-   "excerpt": "momo评论: 我们生活在南京 (https://movie.douban.com/subject/36403370/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"IMAGE\", \"data\": {\"caption\": \"\", \"id\": \"138...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938725688.jpg",
-   "pubDate": "2027-01-01T08:00:41.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "奶口国产科幻 (评论: 我们生活在南京)",
-   "link": "https://movie.douban.com/review/17981656/",
-   "excerpt": "yurilsomY评论: 我们生活在南京 (https://movie.douban.com/subject/36403370/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u56fd\\u4ea7\\u79d1\\u5...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938725688.jpg",
-   "pubDate": "2027-01-01T06:07:54.000Z",
    "source": "豆瓣影评",
    "cat": "book",
    "lang": "zh",
@@ -661,17 +661,6 @@
    "taste": 0
   },
   {
-   "title": "《FF XIV》繁中版玩家角色取名「偷摸她雞得死」遭停權怒告廠商求償 48 萬 判決結果出爐",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317768",
-   "excerpt": "一名購買《FINAL FANTASY XIV 繁體中文版》的玩家，因將角色取名為「偷摸她雞得死」，被宇峻奧汀認定名稱有性暗示並要求他更名，這名玩家拒絕後遭停權 3 天且在官網公告，氣得一狀告上法院，求償 48 萬元，並要求移除官網處分公告。新北地方法院 29 日宣判，法官審理認定遊戲廠商對遊戲環境與角色名稱有一....",
-   "image": "",
-   "pubDate": "2026-12-31T10:31:48.000Z",
-   "source": "巴哈姆特 GNN",
-   "cat": "news",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
    "title": "3GA颁奖典礼已盛大开启",
    "link": "https://www.gcores.com/videos/224203",
    "excerpt": "【前置叠甲 / 非正式组委会声明】 本活动由一群普通玩家自建、非盈利、纯用爱发电， 与机核官方无任何隶属或合作关系 ；文中涉及的社区文化、电台名言与“金机奖”等称呼，仅作同好之间的玩梗与致敬。 我们长期坚持“ 不权威、不专业、不客观 ”的三不原则，最终结果仅代表参与玩家的个人喜好，不具备任何行业参考价值。 网站与影片中涉及的素材版权均归原作者及厂商所有，仅作交流分享；如涉不妥，请联系我们立即修改或下架。 网页是业余选手现学现卖搓的，片子是草台班子下班使用AI硬肝的，如有Bug或粗糙之处，先给各位老哥滑跪磕一个。 一",
@@ -725,6 +714,17 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
+  },
+  {
+   "title": "骗婚，加婆婆各种瞧不起贬低，然后还要女主原谅感恩感化婆婆这个人渣是吗？ (评论: 美顺与长生)",
+   "link": "https://movie.douban.com/review/17977570/",
+   "excerpt": "安定评论: 美顺与长生 (https://movie.douban.com/subject/36640248/) 评价: 很差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u6211\\u662f\\u771f\\u6...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938489689.jpg",
+   "pubDate": "2026-12-29T11:59:31.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
   },
   {
    "title": "骗婚不是爱情，歌颂才是恶意 (评论: 美顺与长生)",
@@ -782,6 +782,19 @@
    "taste": 16
   },
   {
+   "title": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
+   "link": "https://fullfrontal.moe/oshi-no-ko/",
+   "excerpt": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
+   "image": "https://fullfrontal.moe/wp-content/uploads/2020/05/0BC1950C-A4D6-4F72-B32C-7ADD093E49A3-1024x576.png",
+   "pubDate": "2024-12-13T14:24:34.000Z",
+   "source": "Full Frontal",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 20,
+   "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
+   "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+  },
+  {
    "title": "Gatorville",
    "link": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
    "excerpt": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
@@ -808,17 +821,15 @@
    "zhExcerpt": "每个人都会权衡风险，无论是微不足道的风险还是改变生活的风险。这是一种更好的方法来理解什么是风险 - 作者：Duncan Pritchard 在 Aeon 上阅读"
   },
   {
-   "title": "Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari",
-   "link": "https://fullfrontal.moe/oshi-no-ko/",
-   "excerpt": "The post Oshi no Ko & (Mis)Communication – Short Interview with Aka Akasaka and Mengo Yokoyari appeared first on fullfrontal.moe .",
-   "image": "https://fullfrontal.moe/wp-content/uploads/2020/05/0BC1950C-A4D6-4F72-B32C-7ADD093E49A3-1024x576.png",
-   "pubDate": "2024-12-13T14:24:34.000Z",
-   "source": "Full Frontal",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 20,
-   "zhTitle": "Oshi no Ko & (Mis)Communication – 对 Aka Akasaka 和 Mengo Yokoyari 的简短采访",
-   "zhExcerpt": "Oshi no Ko & (Mis)Communication – 赤坂 Aka 和 Yokoyari Mengo 的简短采访首先出现在 fullfrontal.moe 上。"
+   "title": "一次证伪的叙事（附：书名译法、整体文风，一页翻译的问题） (评论: 被噤声的音乐)",
+   "link": "https://book.douban.com/review/17959679/",
+   "excerpt": "Charles Rosen评论: 被噤声的音乐 (https://book.douban.com/subject/37835737/) 评价: {\"entityMap\": {\"0\": {\"type\": \"SEPARATOR\", \"data\": {}, \"mutability\": \"IMM...",
+   "image": "https://img3.doubanio.com/view/subject/m/public/s35763502.jpg",
+   "pubDate": "2026-12-17T12:23:41.000Z",
+   "source": "豆瓣书评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 16
   },
   {
    "title": "Penny, here",
@@ -832,17 +843,6 @@
    "taste": 0,
    "zhTitle": "佩妮，在这里",
    "zhExcerpt": "在加利福尼亚州的狂野海岸，一位自由奔放的九十多岁老人用波斯诗歌和即兴钢琴迎接晚年 - 由 Aeon 在 Aeon 上观看视频"
-  },
-  {
-   "title": "一次证伪的叙事（附：书名译法、整体文风，一页翻译的问题） (评论: 被噤声的音乐)",
-   "link": "https://book.douban.com/review/17959679/",
-   "excerpt": "Charles Rosen评论: 被噤声的音乐 (https://book.douban.com/subject/37835737/) 评价: {\"entityMap\": {\"0\": {\"type\": \"SEPARATOR\", \"data\": {}, \"mutability\": \"IMM...",
-   "image": "https://img3.doubanio.com/view/subject/m/public/s35763502.jpg",
-   "pubDate": "2026-12-17T12:23:41.000Z",
-   "source": "豆瓣书评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 16
   },
   {
    "title": "玩得越久，《三国志：王道天下》越让我觉得“不一样”",
