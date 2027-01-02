@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:33:20.827Z",
+ "generatedAt": "2027-01-02T06:03:06.298Z",
  "sources": {
   "机核 GCORES": 9,
   "游研社": 5,
@@ -12,7 +12,7 @@
   "Real Sound 映画部": 6,
   "Daily Nous 哲学界": 6,
   "Aeon 思想": 3,
-  "HegelPd 黑格尔研究": 4
+  "HegelPd 黑格尔研究": "fail: fetch failed"
  },
  "items": [
   {
@@ -64,8 +64,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "哲学家抗击疟疾 2026：竞赛结果",
+   "zhExcerpt": "The fundraising competition among philosophy departments to raise funds to fight malaria, launched at the start of this month, has come to an end. Malte [...] 哲学家对抗疟疾 2026：竞赛结果首先出现在 Daily Nous 上。"
   },
   {
    "title": "Mini-Heap",
@@ -77,8 +77,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 65,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "迷你堆",
+   "zhExcerpt": "最近添加到链接堆...迷你堆帖子通常会在链接堆中累积多个新项目时出现，链接堆是来自 [...] 的项目集合。迷你堆帖子首先出现在 Daily Nous 上。"
   },
   {
    "title": "Kai Ikarashi & Studio TRIGGER Flip the Script: Cyberpunk Edgerunners 2 Production Notes",
@@ -90,8 +90,8 @@
    "cat": "intl",
    "lang": "en",
    "taste": 60,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "Kai Ikarashi 和 Studio TRIGGER 翻转脚本：《赛博朋克 Edgerunners 2》制作说明",
+   "zhExcerpt": "Kai Ikarashi 和 TRIGGER 团队并没有遵循《赛博朋克：Edgerunners》精简且易于上手的模板，而是制作了一款完全不同的续作。 Rawer, more stylistically diverse, and sharp in every sense of the word.这很可能不是"
   },
   {
    "title": "Philosophy Summer Programs 2027",
@@ -172,6 +172,19 @@
    "zhExcerpt": "《明日火花》重写了动画的基本层次结构，采用 BG 艺术风格，通过混乱的故事来传达其主题。让我们稍微探索一下，同时也深入探讨京阿尼的下一部作品：《RuriDragon》和《Umi ga Hashiru》的状态"
   },
   {
+   "title": "『九条の大罪』地上波初放送！ 柳楽優弥×松村北斗が問いかける法と道徳の境界線",
+   "link": "https://realsound.jp/movie/2027/01/post-2633108.html",
+   "excerpt": "地上波初放送される柳楽優弥主演『九条の大罪』を解説。裏社会や弱者を弁護する型破りな弁護士を通じ、人権や利益原則のジレンマに踏み込み、法と道徳の境界や「正義とは何か」を正面から問う骨太な作品だ。",
+   "image": "https://realsound.jp/wp-content/uploads/2026/12/20270102-sinsofkujo-02.jpeg",
+   "pubDate": "2027-01-02T02:30:08.000Z",
+   "source": "Real Sound 映画部",
+   "cat": "intl",
+   "lang": "ja",
+   "taste": 40,
+   "zhTitle": "《九条大罪》将首次在地面电视上播出！柳乐优弥 x 松村北斗质疑法律与道德的界限",
+   "zhExcerpt": "解说柳乐优弥主演的地面电视首次播出的《九条大神》。这是一部通过一位非传统律师为黑社会和弱者辩护的故事，探讨了人权和利益原则的困境，并直面法律与道德的界限以及“什么是正义？”的有力作品。"
+  },
+  {
    "title": "朝ドラ『ブラッサム』第66話、珠（石橋静河）を待っていた思わぬ報告",
    "link": "https://realsound.jp/movie/2027/01/post-2633693.html",
    "excerpt": "NHK連続テレビ小説『ブラッサム』。1月4日放送の第66話では、珠（石橋静河）が俊子（伊東蒼）らから思わぬ報告を受ける。 NHK連続テレビ小説第115作目となる本作は、明治、大正、昭和を駆け抜け自由を求め続けた作家・",
@@ -181,8 +194,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "早间剧《花》第66集，等待小玉（石桥志泽）的意外报告",
+   "zhExcerpt": "NHK电视剧《花开》。 1月4日播出的第66集中，小玉（石桥静香饰）收到俊子（伊藤青饰）等人的意外报告。 This work, which is the 115th NHK serial TV novel, is about the author who continued to seek freedom through the Meiji, Taisho, and Showa periods."
   },
   {
    "title": "吉沢亮、『国宝』地上波初放送に向けてコメント 「新しい年の幕開けにふさわしい映画」",
@@ -194,8 +207,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "吉泽亮评价《国家宝藏》地面首播“适合开年的电影”",
+   "zhExcerpt": "电影《国宝》将于 1 月 2 日至 3 日连续两晚在日本电视台播出，明星吉泽亮的采访评论已公开。该作品改编自吉田秀一的同名小说，描绘了歌舞伎世界的光与影，以及两个为艺术献身的男人的生活。"
   },
   {
    "title": "『北の国から』SP4作が一挙放送！ 時代を超えて胸を打つ“純”吉岡秀隆の青春と挫折の記録",
@@ -207,8 +220,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "《来自北国》SP4作品同步播出！记录了“纯粹”的吉冈秀隆的青春与挫折，触动了千古的心。",
+   "zhExcerpt": "为纪念富士电视台《北之国》播出45周年，将于1月2日至3日播出四部特别剧。 《来自北国》是一部24集连续剧，于1981年至1982年播出，编剧于2026年去世。"
   },
   {
    "title": "菊池風磨が“不発屋”の歌手に 『うたおや』主人公・風間五郎のステージ衣装ビジュアル公開",
@@ -220,8 +233,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "菊池风麻成为《Fudatsuya》的歌手《Utaoya》主角风间吾郎舞台服装视觉公开",
+   "zhExcerpt": "由菊池风真主演的 Timelesz 电视剧《歌谣屋》中，由菊池饰演的歌手风间五郎的舞台服装视觉图已公开，该剧将于 1 月 13 日在日本电视台播出。该作品是以横须贺为背景的人文家庭剧。当地的"
   },
   {
    "title": "吉沢亮はなぜ『国宝』の喜久雄そのものになれた？ “陽”と“陰”を行き来する凄み",
@@ -233,8 +246,8 @@
    "cat": "intl",
    "lang": "ja",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "吉泽亮是如何成为国宝菊夫的？ “阳”与“阴”来回的奇妙",
+   "zhExcerpt": "他高度赞扬了即将连续两晚播出的电影《国家宝藏》的主演吉泽亮。他淋漓尽致地体现了菊夫与俊介（横滨流星饰）的爱恨情仇以及他50年的孤独，诠释了一个既能扮演华丽的“阳”又能扮演疯狂的“阴”的演员的伟大和美丽。"
   },
   {
    "title": "Blue Box Season 2 ‒ Episode 12",
@@ -246,8 +259,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "蓝盒子第 2 季 – 第 12 集",
+   "zhExcerpt": "我们可以让这些孩子一起享受快乐的情人节，并假设一切最终都会顺利。"
   },
   {
    "title": "Shonen Racket Volumes 1-3 Manga Review",
@@ -259,8 +272,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "《少年球拍》第 1-3 卷漫画评论",
+   "zhExcerpt": "这是一个出色的体育故事，它以应有的分量来对待健忘症，而不是作为一种比喻。"
   },
   {
    "title": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki",
@@ -272,8 +285,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "配音演员榎木纯也宣布与东京电视台播音员竹崎由香结婚",
+   "zhExcerpt": "柔术海战之声板取雄二元旦宣布结婚"
   },
   {
    "title": "Voice Actor Lynn Announces Marriage",
@@ -285,8 +298,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "配音演员林恩宣布结婚",
+   "zhExcerpt": "《高达：来自水星的魔女》的配音米奥林宣布结婚……但不是与苏莱塔的配音一之濑佳奈"
   },
   {
    "title": "Voice Actor Maki Kawase Announces Marriage",
@@ -298,21 +311,8 @@
    "cat": "news",
    "lang": "en",
    "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
-  },
-  {
-   "title": "『スター・ウォーズ』50年の軌跡 ユアン・マクレガー＆森川智之ナレーションの特別映像",
-   "link": "https://realsound.jp/movie/2027/01/post-2633712.html",
-   "excerpt": "『スター・ウォーズ』シリーズの50周年を記念し、50年の軌跡をたどる特別映像が全世界で公開された。 1977年にアメリカで公開された劇場映画『スター・ウォーズ』は、後に『スター・ウォーズ エピソード4／新たなる希望』",
-   "image": "",
-   "pubDate": "2027-01-01T14:45:20.000Z",
-   "source": "Real Sound 映画部",
-   "cat": "intl",
-   "lang": "ja",
-   "taste": 40,
-   "zhTitle": "",
-   "zhExcerpt": ""
+   "zhTitle": "配音演员河濑真希宣布结婚",
+   "zhExcerpt": "《僵尸之地传奇之声》的绀野顺子在手写信中宣布结婚"
   },
   {
    "title": "专访《原子之心》团队CEO：在小厂用大作证明自己不是“诈骗”之后",
@@ -361,6 +361,19 @@
    "zhExcerpt": "今天，我们介绍动画师兼评论家 yohan 的另一项研究：审视宫泽康典看似飘忽不定却始终深思熟虑的作品，他对身体和形式的抽象在当下令人兴奋，并在回顾时令人满意地契合到位。"
   },
   {
+   "title": "New Release: Giorgio Erle, “Natura e libertà. Alla ricerca di una relazione etica nella “Naturphilosophie” di Hegel” (Bibliopolis 2026)",
+   "link": "https://www.hegelpd.it/new-release-giorgio-erle-natura-e-liberta-alla-ricerca-di-una-relazione-etica-nella-naturphilosophie-di-hegel-bibliopolis-2026/",
+   "excerpt": "We are glad to give notice of the release of the volume Natura e libertà. Alla ricerca di una relazione …",
+   "image": "",
+   "pubDate": "2026-12-17T09:37:50.000Z",
+   "source": "HegelPd 黑格尔研究",
+   "cat": "intl",
+   "lang": "en",
+   "taste": 65,
+   "zhTitle": "新发布：Giorgio Erle，“自然与自由。在黑格尔的“自然哲学”中寻找伦理关系（Bibliopolis 2026）",
+   "zhExcerpt": "我们很高兴地通知您《自然与自由》一书的发行。寻找关系..."
+  },
+  {
    "title": "清朝10岁孩子都抽烟 (评论: 晚清见闻录：西方人眼中的清代风俗)",
    "link": "https://book.douban.com/review/17980406/",
    "excerpt": "麒麟评论: 晚清见闻录：西方人眼中的清代风俗 (https://book.douban.com/subject/39146530/) 评价: 力荐 {\"blocks\":[{\"key\":\"9l07j\",\"text\":\"一本令人爱不释手的书 读了一下午，很有趣\",\"type\":\"unstyled\",\"depth\":0,\"inline...",
@@ -381,19 +394,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "New Release: Giorgio Erle, “Natura e libertà. Alla ricerca di una relazione etica nella “Naturphilosophie” di Hegel” (Bibliopolis 2026)",
-   "link": "https://www.hegelpd.it/new-release-giorgio-erle-natura-e-liberta-alla-ricerca-di-una-relazione-etica-nella-naturphilosophie-di-hegel-bibliopolis-2026/",
-   "excerpt": "We are glad to give notice of the release of the volume Natura e libertà. Alla ricerca di una relazione …",
-   "image": "",
-   "pubDate": "2026-12-17T09:37:50.000Z",
-   "source": "HegelPd 黑格尔研究",
-   "cat": "intl",
-   "lang": "en",
-   "taste": 65,
-   "zhTitle": "新发布：Giorgio Erle，“自然与自由。在黑格尔的“自然哲学”中寻找伦理关系（Bibliopolis 2026）",
-   "zhExcerpt": "我们很高兴地通知您《自然与自由》一书的发行。寻找关系..."
   },
   {
    "title": "【转载】我们如何理解语言——罗伯特·弗罗斯特和他的诗 (评论: 弗罗斯特文集)",
@@ -507,6 +507,17 @@
    "taste": 16
   },
   {
+   "title": "【我们生活在南京：巨慢的节奏之下，是一场盛大的科幻棋局！】 (评论: 我们生活在南京)",
+   "link": "https://movie.douban.com/review/17982500/",
+   "excerpt": "九阙评论: 我们生活在南京 (https://movie.douban.com/subject/36403370/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"\", \"text\": \"\\u8fd9\\u90e8\\u5267\\u66...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938725688.jpg",
+   "pubDate": "2027-01-01T15:10:34.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "《哈利·波特》新剧观后闲聊，核市奇谭Vol.133",
    "link": "https://www.gcores.com/radios/224007",
    "excerpt": "本期时间轴制作：老斧子 本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！",
@@ -573,6 +584,17 @@
    "taste": 0
   },
   {
+   "title": "奶口国产科幻 (评论: 我们生活在南京)",
+   "link": "https://movie.douban.com/review/17981656/",
+   "excerpt": "yurilsomY评论: 我们生活在南京 (https://movie.douban.com/subject/36403370/) 评价: 推荐 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u56fd\\u4ea7\\u79d1\\u5...",
+   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938725688.jpg",
+   "pubDate": "2027-01-01T06:07:54.000Z",
+   "source": "豆瓣影评",
+   "cat": "book",
+   "lang": "zh",
+   "taste": 0
+  },
+  {
    "title": "Epic喜加一：《收获日3》免费领",
    "link": "https://www.gcores.com/articles/224279",
    "excerpt": "Epic 游戏商城为玩家带来了最新的福利喜加一活动。即日起至1月8日凌晨12时，玩家可领取《收获日3》。 <《收获日3》免费领> 《收获日3》是一款支持1至4人合作的第一人称射击游戏，也是终极的抢劫幻想，故事发生在世界上最具标志性的城市。悄无声息地消失，或在枪林弹雨中杀出重围，无论哪种方式，你都能带着战利品全身而退。",
@@ -613,17 +635,6 @@
    "pubDate": "2026-12-31T14:15:00.000Z",
    "source": "游研社",
    "cat": "criticism",
-   "lang": "zh",
-   "taste": 0
-  },
-  {
-   "title": "神的崩塌，荒凉沉重的清算 (评论: 沙丘3)",
-   "link": "https://movie.douban.com/review/17980569/",
-   "excerpt": "Protostell_评论: 沙丘3 (https://movie.douban.com/subject/36787273/) 评价: 力荐 {\"entityMap\": {\"0\": {\"type\": \"SEPARATOR\", \"data\": {}, \"mutability\": null...",
-   "image": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937021716.jpg",
-   "pubDate": "2026-12-31T11:40:16.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
    "lang": "zh",
    "taste": 0
   },
@@ -714,17 +725,6 @@
    "cat": "book",
    "lang": "zh",
    "taste": 16
-  },
-  {
-   "title": "骗婚，加婆婆各种瞧不起贬低，然后还要女主原谅感恩感化婆婆这个人渣是吗？ (评论: 美顺与长生)",
-   "link": "https://movie.douban.com/review/17977570/",
-   "excerpt": "安定评论: 美顺与长生 (https://movie.douban.com/subject/36640248/) 评价: 很差 {\"entityMap\": {}, \"blocks\": [{\"key\": \"1\", \"text\": \"\\u6211\\u662f\\u771f\\u6...",
-   "image": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938489689.jpg",
-   "pubDate": "2026-12-29T11:59:31.000Z",
-   "source": "豆瓣影评",
-   "cat": "book",
-   "lang": "zh",
-   "taste": 0
   },
   {
    "title": "骗婚不是爱情，歌颂才是恶意 (评论: 美顺与长生)",
